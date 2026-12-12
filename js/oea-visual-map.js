@@ -304,6 +304,11 @@
     'pollution report': 'assets/terms/pollution-report.svg',
     'drain cover': 'assets/terms/drain-cover.svg',
     'shore notification': 'assets/terms/shore-notification.svg'
+    'initial incident report': 'assets/terms/initial-incident-report.svg',
+    'casualty status': 'assets/terms/casualty-status.svg',
+    'initial notification': 'assets/terms/initial-notification.svg',
+    'situation update': 'assets/terms/situation-update.svg',
+    'assistance request': 'assets/terms/assistance-request.svg'
   });
 
   function normalize(value) {
