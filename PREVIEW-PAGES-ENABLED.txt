@@ -1,0 +1,1 @@
+GitHub Pages source was enabled manually on 2026-12-12. This commit triggers the isolated V4 preview deployment workflow. The production repository main branch remains untouched.
