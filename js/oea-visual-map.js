@@ -6,10 +6,12 @@
   if (window.OEAVisualMapperInstalled) return;
   window.OEAVisualMapperInstalled = true;
 
-  // Vocabulary images must be exact, reviewed photographic assets.
-  // Do not use generic crew/document/radar/engine-room pictures as substitutes.
-  // Add a term here only after its dedicated image has been checked and bundled locally.
-  const TERM_IMAGES = Object.create(null);
+  // Exact vocabulary visuals: original offline diagrams, not generic scene substitutes.
+  // Add mappings only when the visual directly teaches the named term.
+  const TERM_IMAGES = Object.freeze({
+    'department assignment': 'assets/terms/department-assignment.svg',
+    'reporting line': 'assets/terms/reporting-line.svg'
+  });
 
   function normalize(value) {
     return String(value || '').toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
