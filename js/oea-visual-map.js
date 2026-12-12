@@ -58,7 +58,12 @@
     'alarm acknowledgement': 'assets/terms/alarm-acknowledgement.svg',
     'defective repeater': 'assets/terms/defective-repeater.svg',
     'signal loss': 'assets/terms/signal-loss.svg',
-    'backup circuit': 'assets/terms/backup-circuit.svg'
+    'backup circuit': 'assets/terms/backup-circuit.svg',
+    'read-back': 'assets/terms/read-back.svg',
+    'closed-loop response': 'assets/terms/closed-loop-response.svg',
+    'course alteration': 'assets/terms/course-alteration.svg',
+    'speed reduction request': 'assets/terms/speed-reduction-request.svg',
+    'order execution': 'assets/terms/order-execution.svg'
   });
 
   function normalize(value) {
