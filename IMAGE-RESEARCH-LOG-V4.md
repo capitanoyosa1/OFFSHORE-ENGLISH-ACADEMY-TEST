@@ -45,3 +45,26 @@ Two original, offline-ready SVG teaching diagrams have now been created and adde
 These are original OEA teaching diagrams, not copied IMO artwork. Their captions explicitly state that real roles/reporting arrangements vary by vessel, manning and company SMS. Exact vocabulary mappings were added in `js/oea-visual-map.js`, and both SVG files were added to the service-worker core cache under cache version `oea-course-v4-specific-term-images-20261212c`.
 
 The two diagrams are now installed in the repository, but browser rendering and offline behavior still require validation through the GitHub Actions preview and a mobile-device check. No external photographs have yet been downloaded and bundled.
+
+## Further candidates and visual additions — 2026-12-12
+
+### Crew rank
+Additional merchant-marine insignia references:
+- [British Merchant Navy Chief Officer epaulette](https://commons.wikimedia.org/wiki/File:British_Merchant_Navy_Chief_Officer_Rank.jpg) — CC BY-SA 4.0; author SouthcottC; attribution and share-alike apply.
+- [Belgian Merchant Marine Master epaulettes](https://commons.wikimedia.org/wiki/File:Merchant_marine_master.png) — CC BY-SA 4.0.
+- [French Merchant Marine Chief Mate epaulettes](https://commons.wikimedia.org/wiki/File:French_merchant_marine_chief_mate.png) — CC BY-SA 4.0.
+- [British Merchant Navy Chief Engineer epaulette](https://commons.wikimedia.org/wiki/File:Chief_Engineer.jpg) — CC BY-SA 4.0.
+An original OEA educational SVG, `assets/terms/crew-rank.svg`, has been added and mapped to "crew rank". It is an explicitly illustrative comparison, not a photograph or an authoritative insignia standard. Its caption warns that stripe patterns vary by flag and company.
+
+### Crew complement
+- [Merchant vessel Al Marjan crew with U.S. Navy boarding team](https://commons.wikimedia.org/wiki/File:US_Navy_071202-N-6069T-005_Crew_members_from_merchant_vessel_Al_Marjan_meet_with_a_boarding_team_from_the_U.S._Navy_dock_landing_ship_USS_Whidbey_Island_(LSD_41).jpg) — official U.S. Navy photo, public domain in the United States; includes non-crew boarding personnel, so it must not be presented as the ship's entire complement.
+- [Crew of unidentified ship, 1900](https://commons.wikimedia.org/wiki/File:Crew_of_unidentified_ship,_1900_(MOHAI_7067).jpg) — historical crew portrait.
+An original OEA educational SVG, `assets/terms/crew-complement.svg`, has been added and mapped. It explains the idea of a crew complement by department, not a real headcount or photograph.
+
+### Current mapping and offline cache
+The exact-term map now contains four terms: crew rank, crew complement, department assignment and reporting line. The service-worker cache version is `oea-course-v4-specific-term-images-20261212d` and includes all four SVGs.
+
+### Still outstanding
+- Vessel call sign: public-domain photo candidate is identified, but its binary has not been downloaded/bundled. No exact-term mapping has been added.
+- Real photographs: no new external photo binary has yet been added to the repository. The four current visuals are original instructional diagrams.
+- Browser/mobile rendering and offline validation remain outstanding.
