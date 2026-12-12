@@ -168,7 +168,12 @@
     'lockout device': 'assets/terms/lockout-device.svg',
     'technician service report': 'assets/terms/technician-service-report.svg',
     'function test': 'assets/terms/function-test.svg',
-    'spare-parts request': 'assets/terms/spare-parts-request.svg'
+    'spare-parts request': 'assets/terms/spare-parts-request.svg',
+    'manufacturer's part number': 'assets/terms/manufacturers-part-number.svg',
+    'minimum stock quantity': 'assets/terms/minimum-stock-quantity.svg',
+    'critical spare': 'assets/terms/critical-spare.svg',
+    'delivery lead time': 'assets/terms/delivery-lead-time.svg',
+    'technical datasheet': 'assets/terms/technical-datasheet.svg'
   });
 
   function normalize(value) {
