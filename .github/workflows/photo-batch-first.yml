@@ -1,0 +1,104 @@
+name: Add first licensed maritime photo batch
+
+on:
+  push:
+    branches:
+      - v4-preview-staging-2026-12-12
+    paths:
+      - .github/workflows/photo-batch-first.yml
+
+permissions:
+  contents: write
+
+jobs:
+  add-first-photo-batch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out preview branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - name: Download and validate first two CC0 merchant-marine photos
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+
+          assets = [
+              {
+                  "path": "assets/terms/underway-fast-giant.jpg",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/OSV_Fast_Giant.jpg",
+                  "label": "OSV Fast Giant",
+              },
+              {
+                  "path": "assets/terms/offshore-supply-vessel-harvey-condor.jpg",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/OSV_Harvey_Condor.jpg",
+                  "label": "OSV Harvey Condor",
+              },
+          ]
+
+          for item in assets:
+              req = Request(item["url"], headers={"User-Agent": "OffshoreEnglishAcademy/1.0 (licensed educational asset import)"})
+              with urlopen(req, timeout=45) as response:
+                  data = response.read(8 * 1024 * 1024 + 1)
+                  content_type = response.headers.get("Content-Type", "").lower()
+              if len(data) > 8 * 1024 * 1024:
+                  raise SystemExit(f'{item["label"]}: file exceeds 8 MiB safety limit')
+              if not content_type.startswith("image/jpeg"):
+                  raise SystemExit(f'{item["label"]}: unexpected content type {content_type!r}')
+              if len(data) < 30000 or not data.startswith(b"\xff\xd8\xff") or not data.endswith(b"\xff\xd9"):
+                  raise SystemExit(f'{item["label"]}: invalid or incomplete JPEG')
+              target = Path(item["path"])
+              target.parent.mkdir(parents=True, exist_ok=True)
+              target.write_bytes(data)
+              print(f'Validated {item["label"]}: {len(data)} bytes -> {target}')
+          PY
+
+      - name: Register source, author and CC0 license
+        run: |
+          cat > assets/terms/PHOTO-SOURCES-CC0-2026-12-12.csv <<'EOF'
+          term,image_file,caption,author,source_page,original_file_url,license,visual_review
+          underway,underway-fast-giant.jpg,"Offshore supply vessel Fast Giant underway in the Gulf of Mexico",GuavaTrain,https://commons.wikimedia.org/wiki/File:OSV_Fast_Giant.jpg,https://upload.wikimedia.org/wikipedia/commons/a/a4/OSV_Fast_Giant.jpg,"CC0 1.0 Universal Public Domain Dedication","Photo visually reviewed: civilian offshore supply vessel underway; no military vessel/personnel"
+          offshore supply vessel,offshore-supply-vessel-harvey-condor.jpg,"Offshore supply vessel Harvey Condor underway in Port Fourchon",GuavaTrain,https://commons.wikimedia.org/wiki/File:OSV_Harvey_Condor.jpg,https://upload.wikimedia.org/wikipedia/commons/4/45/OSV_Harvey_Condor.jpg,"CC0 1.0 Universal Public Domain Dedication","Photo visually reviewed: civilian offshore supply vessel; no military vessel/personnel"
+          EOF
+
+      - name: Map the exact terms and precache both photos offline
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          mapper = Path("js/oea-visual-map.js")
+          text = mapper.read_text(encoding="utf-8")
+          old = "    'underway': 'assets/terms/underway.svg',"
+          new = "    'underway': 'assets/terms/underway-fast-giant.jpg',\n    'offshore supply vessel': 'assets/terms/offshore-supply-vessel-harvey-condor.jpg',"
+          if old not in text:
+              raise SystemExit("Expected existing 'underway' mapping was not found; refusing to guess-edit the mapper.")
+          text = text.replace(old, new, 1)
+          mapper.write_text(text, encoding="utf-8")
+
+          sw = Path("sw.js")
+          text = sw.read_text(encoding="utf-8")
+          marker = '  "./assets/terms/underway.svg",'
+          additions = marker + '\n  "./assets/terms/underway-fast-giant.jpg",\n  "./assets/terms/offshore-supply-vessel-harvey-condor.jpg",'
+          if marker not in text:
+              raise SystemExit("Expected service-worker term asset entry was not found; refusing to guess-edit the cache list.")
+          text = text.replace(marker, additions, 1)
+          text = text.replace(
+              'const CACHE = "oea-course-v4-audio-scene-lock-20261212i";',
+              'const CACHE = "oea-course-v4-photo-batch-1-20261212";',
+              1
+          )
+          sw.write_text(text, encoding="utf-8")
+          PY
+
+      - name: Commit verified first batch to preview branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/terms/underway-fast-giant.jpg assets/terms/offshore-supply-vessel-harvey-condor.jpg assets/terms/PHOTO-SOURCES-CC0-2026-12-12.csv js/oea-visual-map.js sw.js
+          git diff --cached --quiet && { echo "No changes to commit."; exit 0; }
+          git commit -m "Add first two verified CC0 merchant-marine term photos"
+          git push origin "HEAD:${{ github.ref_name }}"
