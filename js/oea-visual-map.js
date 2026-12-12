@@ -198,7 +198,12 @@
     'procurement officer': 'assets/terms/procurement-officer.svg',
     'lead time': 'assets/terms/lead-time.svg',
     'stock level': 'assets/terms/stock-level.svg',
-    'shipment reference': 'assets/terms/shipment-reference.svg'
+    'shipment reference': 'assets/terms/shipment-reference.svg',
+    'customs clearance': 'assets/terms/customs-clearance.svg',
+    'dispatch advice': 'assets/terms/dispatch-advice.svg',
+    'consignment note': 'assets/terms/consignment-note.svg',
+    'goods received note (grn)': 'assets/terms/goods-received-note-grn.svg',
+    'delivery schedule': 'assets/terms/delivery-schedule.svg'
   });
 
   function normalize(value) {
