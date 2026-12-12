@@ -278,7 +278,12 @@
     'lifebuoy self-igniting light': 'assets/terms/lifebuoy-self-igniting-light.svg',
     'lifebuoy smoke signal': 'assets/terms/lifebuoy-smoke-signal.svg',
     'lookout bearing': 'assets/terms/lookout-bearing.svg',
-    'recovery sling': 'assets/terms/recovery-sling.svg'
+    'recovery sling': 'assets/terms/recovery-sling.svg',
+    'bilge alarm': 'assets/terms/bilge-alarm.svg',
+    'watertight door': 'assets/terms/watertight-door.svg',
+    'flooding rate': 'assets/terms/flooding-rate.svg',
+    'damage-control team': 'assets/terms/damage-control-team.svg',
+    'casualty report': 'assets/terms/casualty-report.svg'
   });
 
   function normalize(value) {
