@@ -48,7 +48,12 @@
     'authorization status': 'assets/terms/authorization-status.svg',
     'permission to proceed': 'assets/terms/permission-to-proceed.svg',
     'standby position': 'assets/terms/standby-position.svg',
-    'operational limit': 'assets/terms/operational-limit.svg'
+    'operational limit': 'assets/terms/operational-limit.svg',
+    'helm order': 'assets/terms/helm-order.svg',
+    'conning officer': 'assets/terms/conning-officer.svg',
+    'rudder angle indicator': 'assets/terms/rudder-angle-indicator.svg',
+    'engine telegraph': 'assets/terms/engine-telegraph.svg',
+    'steering gear alarm': 'assets/terms/steering-gear-alarm.svg'
   });
 
   function normalize(value) {
