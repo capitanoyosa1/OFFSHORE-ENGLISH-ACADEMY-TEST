@@ -138,7 +138,12 @@
     'wave period': 'assets/terms/wave-period.svg',
     'current direction': 'assets/terms/current-direction.svg',
     'visibility restriction': 'assets/terms/visibility-restriction.svg',
-    'weather observation': 'assets/terms/weather-observation.svg'
+    'weather observation': 'assets/terms/weather-observation.svg',
+    'holding position': 'assets/terms/holding-position.svg',
+    'approach suspension': 'assets/terms/approach-suspension.svg',
+    'stand-off distance': 'assets/terms/stand-off-distance.svg',
+    'manoeuvring clearance': 'assets/terms/manoeuvring-clearance.svg',
+    'transfer readiness': 'assets/terms/transfer-readiness.svg'
   });
 
   function normalize(value) {
