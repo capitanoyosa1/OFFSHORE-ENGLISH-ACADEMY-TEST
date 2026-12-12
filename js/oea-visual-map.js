@@ -233,7 +233,12 @@
     'deck loudspeaker': 'assets/terms/deck-loudspeaker.svg',
     'general emergency alarm': 'assets/terms/general-emergency-alarm.svg',
     'muster list': 'assets/terms/muster-list.svg',
-    'assembly station': 'assets/terms/assembly-station.svg'
+    'assembly station': 'assets/terms/assembly-station.svg',
+    'evacuation route': 'assets/terms/evacuation-route.svg',
+    'roll-call sheet': 'assets/terms/roll-call-sheet.svg',
+    'station bill': 'assets/terms/station-bill.svg',
+    'passenger briefing': 'assets/terms/passenger-briefing.svg',
+    'all-stations call': 'assets/terms/all-stations-call.svg'
   });
 
   function normalize(value) {
