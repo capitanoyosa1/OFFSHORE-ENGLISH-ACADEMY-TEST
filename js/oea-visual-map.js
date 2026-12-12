@@ -208,7 +208,12 @@
     'technical specification': 'assets/terms/technical-specification.svg',
     'budget approval': 'assets/terms/budget-approval.svg',
     'overdue shipment': 'assets/terms/overdue-shipment.svg',
-    'revised eta': 'assets/terms/revised-eta.svg'
+    'revised eta': 'assets/terms/revised-eta.svg',
+    'warehouse release note': 'assets/terms/warehouse-release-note.svg',
+    'vessel delivery window': 'assets/terms/vessel-delivery-window.svg',
+    'shore-base inventory': 'assets/terms/shore-base-inventory.svg',
+    'goods receipt inspection': 'assets/terms/goods-receipt-inspection.svg',
+    'transport arrangement': 'assets/terms/transport-arrangement.svg'
   });
 
   function normalize(value) {
