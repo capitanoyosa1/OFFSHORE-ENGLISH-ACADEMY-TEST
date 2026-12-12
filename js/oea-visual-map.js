@@ -319,6 +319,11 @@
     'tag-line handling': 'assets/terms/tag-line-handling.svg',
     'cargo basket': 'assets/terms/cargo-basket.svg',
     'lifting frame': 'assets/terms/lifting-frame.svg'
+    'lashing rod': 'assets/terms/lashing-rod.svg',
+    'turnbuckle': 'assets/terms/turnbuckle.svg',
+    'dunnage block': 'assets/terms/dunnage-block.svg',
+    'cargo net': 'assets/terms/cargo-net.svg',
+    'deck strength': 'assets/terms/deck-strength.svg'
   });
 
   function normalize(value) {
