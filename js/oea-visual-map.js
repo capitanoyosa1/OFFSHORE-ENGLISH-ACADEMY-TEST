@@ -218,7 +218,12 @@
     'action owner': 'assets/terms/action-owner.svg',
     'minutes of meeting': 'assets/terms/minutes-of-meeting.svg',
     'decision log': 'assets/terms/decision-log.svg',
-    'follow-up deadline': 'assets/terms/follow-up-deadline.svg'
+    'follow-up deadline': 'assets/terms/follow-up-deadline.svg',
+    'formal salutation': 'assets/terms/formal-salutation.svg',
+    'email subject line': 'assets/terms/email-subject-line.svg',
+    'carbon copy recipient': 'assets/terms/carbon-copy-recipient.svg',
+    'acknowledgement of receipt': 'assets/terms/acknowledgement-of-receipt.svg',
+    'supporting documentation': 'assets/terms/supporting-documentation.svg'
   });
 
   function normalize(value) {
