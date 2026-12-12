@@ -229,11 +229,11 @@ function installExamExit(){
  if(!exam||!exam.children.length||exam.dataset.oeaExit==='1')return;
  exam.dataset.oeaExit='1';
  const row=document.createElement('div');row.className='oea-exit-row';
- row.innerHTML='<button type="button" class="action oea-exit" id="oeaExitExam">EXIT EXAM · DISCARD ATTEMPT</button>';
+ row.innerHTML='<button type="button" class="action oea-exit" id="oeaExitExam">SAVE & EXIT EXAM</button>';
  exam.insertBefore(row,exam.firstChild);
 }
 function exitExam(){
- if(!confirm('Exit this exam? All answers in this unfinished attempt will be discarded. You will return to the lesson material and must start a new attempt. Previously completed lessons and earned ship parts will remain.'))return;
+ if(typeof saveCurrentCheckpoint==='function'&&!saveCurrentCheckpoint(false)){if(!confirm('The exam could not be saved on this device. Exit and discard this attempt anyway?'))return;}else if(!confirm('Your unfinished exam answers will be saved on this device. You can continue this same attempt later. Exit the exam now?'))return;
  const exam=$('#examContent');if(exam){exam.replaceChildren();delete exam.dataset.oeaExit;}
  // Clear the private lexical exam data as well as the legacy window property.
  if(typeof currentExamData!=='undefined')currentExamData=null;
@@ -386,6 +386,7 @@ function addSessionControls(){
  $('#oeaSessionContinue').addEventListener('click',resumeSavedSession);
  $('#oeaSessionRestart').addEventListener('click',restartSessionScope);
  document.addEventListener('input',e=>{if(e.target.closest('#lesson'))saveCurrentCheckpoint(false);});
+ document.addEventListener('click',e=>{if(e.target.closest('[data-l]'))setTimeout(()=>{const lesson=$('#lesson');if(lesson){lesson.dataset.oeaRestored='1';restoreCurrentCheckpoint();}},140);});
  document.addEventListener('change',e=>{if(e.target.closest('#lesson'))saveCurrentCheckpoint(false);});
  document.addEventListener('click',e=>{if(e.target.closest('[data-l]')||e.target.closest('[data-show]'))saveCurrentCheckpoint(false);},true);
  window.addEventListener('beforeunload',()=>saveCurrentCheckpoint(false));
