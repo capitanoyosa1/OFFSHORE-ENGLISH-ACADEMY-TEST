@@ -1,4 +1,4 @@
-name: Retry second licensed maritime photo batch
+name: Import verified maritime photo batch two
 
 on:
   push:
@@ -11,74 +11,74 @@ permissions:
   contents: write
 
 jobs:
-  add-second-photo-batch:
+  import-two-photos:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out preview branch
+      - name: Checkout preview branch
         uses: actions/checkout@v4
         with:
           ref: ${{ github.ref_name }}
           fetch-depth: 0
 
-      - name: Download and validate three CC0 merchant-marine photographs
+      - name: Download and validate two CC0 merchant-marine photos
         shell: bash
         run: |
           python3 - <<'PY'
           from pathlib import Path
           from urllib.request import Request, urlopen
-from urllib.error import HTTPError, URLError
-import time
+          from urllib.error import HTTPError, URLError
+          import time
 
           assets = [
-              {
-                  "path": "assets/terms/dp-vessel-hos-black-rock.jpg",
-                  "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/OSV_HOS_Black_Rock.jpg",
-                  "label": "HOS Black Rock on dynamic positioning",
-              },
-              {
-                  "path": "assets/terms/maneuvering-c-rambler.jpg",
-                  "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/OSV_C-Rambler.jpg",
-                  "label": "C-Rambler maneuvering",
-              },
-              {
-                  "path": "assets/terms/entering-port-avery-island.jpg",
-                  "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/OSV_Avery_Island_at_C-Port_2.jpg",
-                  "label": "Avery Island entering port",
-              },
+              ("assets/terms/dp-vessel-hos-black-rock.jpg",
+               "https://commons.wikimedia.org/wiki/Special:Redirect/file/OSV_HOS_Black_Rock.jpg",
+               "HOS Black Rock on dynamic positioning"),
+              ("assets/terms/maneuvering-c-rambler.jpg",
+               "https://commons.wikimedia.org/wiki/Special:Redirect/file/OSV_C-Rambler.jpg",
+               "C-Rambler maneuvering"),
           ]
 
-          for item in assets:
-              req = Request(item["url"], headers={"User-Agent": "OffshoreEnglishAcademy/1.0 (licensed educational asset import)"})
-              with urlopen(req, timeout=45) as response:
-                  data = response.read(8 * 1024 * 1024 + 1)
-                  content_type = response.headers.get("Content-Type", "").lower()
-              if len(data) > 8 * 1024 * 1024:
-                  raise SystemExit(f'{item["label"]}: file exceeds 8 MiB safety limit')
-              if not content_type.startswith("image/jpeg"):
-                  raise SystemExit(f'{item["label"]}: unexpected content type {content_type!r}')
-              if len(data) < 30000 or not data.startswith(b"\xff\xd8\xff"):
-                  raise SystemExit(f'{item["label"]}: invalid or incomplete JPEG')
-              target = Path(item["path"])
+          for path, url, label in assets:
+              req = Request(url, headers={"User-Agent": "OffshoreEnglishAcademy/1.0 (educational asset import)"})
+              for attempt in range(6):
+                  try:
+                      with urlopen(req, timeout=60) as response:
+                          data = response.read(8 * 1024 * 1024 + 1)
+                          content_type = response.headers.get("Content-Type", "").lower()
+                      break
+                  except HTTPError as error:
+                      if error.code not in (429, 500, 502, 503, 504) or attempt == 5:
+                          raise
+                      wait = 12 * (attempt + 1)
+                      print(f"HTTP {error.code}; waiting {wait}s before retry")
+                      time.sleep(wait)
+                  except URLError:
+                      if attempt == 5:
+                          raise
+                      time.sleep(12 * (attempt + 1))
+              if len(data) > 8 * 1024 * 1024 or len(data) < 30000:
+                  raise SystemExit(f"{label}: invalid file size ({len(data)} bytes)")
+              if not content_type.startswith("image/jpeg") or not data.startswith(b"\\xff\\xd8\\xff"):
+                  raise SystemExit(f"{label}: response is not a valid JPEG ({content_type})")
+              target = Path(path)
               target.parent.mkdir(parents=True, exist_ok=True)
               target.write_bytes(data)
-              print(f'Validated {item["label"]}: {len(data)} bytes -> {target}')
+              print(f"Validated {label}: {len(data)} bytes")
           PY
 
-      - name: Map exact terms and precache photographs offline
+      - name: Map exact terms and add offline cache entries
         run: |
           python3 - <<'PY'
           from pathlib import Path
-
           mapper = Path("js/oea-visual-map.js")
           text = mapper.read_text(encoding="utf-8")
           marker = "    'crew rank': 'assets/terms/crew-rank-officers.jpg',"
           additions = """    'dynamic positioning': 'assets/terms/dp-vessel-hos-black-rock.jpg',
               'maneuvering': 'assets/terms/maneuvering-c-rambler.jpg',
-              'entering port': 'assets/terms/entering-port-avery-island.jpg',
           """ + marker
           if marker not in text:
-              raise SystemExit("Expected mapper insertion point was not found; refusing to guess-edit.")
-          if "'dynamic positioning': 'assets/terms/dp-vessel-hos-black-rock.jpg'" not in text:
+              raise SystemExit("Visual-map insertion point missing")
+          if "dp-vessel-hos-black-rock.jpg" not in text:
               text = text.replace(marker, additions, 1)
           mapper.write_text(text, encoding="utf-8")
 
@@ -87,33 +87,29 @@ import time
           marker = '  "./assets/terms/offshore-supply-vessel-harvey-condor.jpg",'
           additions = marker + '''
             "./assets/terms/dp-vessel-hos-black-rock.jpg",
-            "./assets/terms/maneuvering-c-rambler.jpg",
-            "./assets/terms/entering-port-avery-island.jpg",'''
+            "./assets/terms/maneuvering-c-rambler.jpg",'''
           if marker not in text:
-              raise SystemExit("Expected service-worker insertion point was not found; refusing to guess-edit.")
+              raise SystemExit("Service-worker insertion point missing")
           if "dp-vessel-hos-black-rock.jpg" not in text:
               text = text.replace(marker, additions, 1)
           text = text.replace(
               'const CACHE = "oea-course-v4-photo-batch-1-20261212";',
-              'const CACHE = "oea-course-v4-photo-batch-2-20261212";',
-              1
-          )
+              'const CACHE = "oea-course-v4-photo-batch-2-20261212";', 1)
           sw.write_text(text, encoding="utf-8")
           PY
 
-      - name: Append source and license records
+      - name: Append photo source and license records
         run: |
           cat >> assets/terms/PHOTO-SOURCES-CC0-2026-12-12.csv <<'EOF'
           dynamic positioning,dp-vessel-hos-black-rock.jpg,"Offshore supply vessel HOS Black Rock on dynamic positioning in the Gulf of Mexico",GuavaTrain,https://commons.wikimedia.org/wiki/File:OSV_HOS_Black_Rock.jpg,https://commons.wikimedia.org/wiki/Special:Redirect/file/OSV_HOS_Black_Rock.jpg,"CC0 1.0 Universal Public Domain Dedication","Wikimedia Commons file page identifies a civilian platform supply vessel on DP; own-work photograph; no military vessel/personnel"
           maneuvering,maneuvering-c-rambler.jpg,"Offshore supply vessel C-Rambler maneuvering on Bayou Lafourche in Port Fourchon",GuavaTrain,https://commons.wikimedia.org/wiki/File:OSV_C-Rambler.jpg,https://commons.wikimedia.org/wiki/Special:Redirect/file/OSV_C-Rambler.jpg,"CC0 1.0 Universal Public Domain Dedication","Wikimedia Commons file page identifies a civilian offshore supply vessel maneuvering; own-work photograph; no military vessel/personnel"
-          entering port,entering-port-avery-island.jpg,"Offshore supply vessel Avery Island emerging from a slip at Port Fourchon",GuavaTrain,https://commons.wikimedia.org/wiki/File:OSV_Avery_Island_at_C-Port_2.jpg,https://commons.wikimedia.org/wiki/Special:Redirect/file/OSV_Avery_Island_at_C-Port_2.jpg,"CC0 1.0 Universal Public Domain Dedication","Wikimedia Commons file page identifies a civilian offshore supply vessel emerging from a port slip; own-work photograph; no military vessel/personnel"
           EOF
 
-      - name: Commit second verified batch to preview branch
+      - name: Commit verified two-photo batch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/terms/dp-vessel-hos-black-rock.jpg assets/terms/maneuvering-c-rambler.jpg assets/terms/entering-port-avery-island.jpg assets/terms/PHOTO-SOURCES-CC0-2026-12-12.csv js/oea-visual-map.js sw.js
-          git diff --cached --quiet && { echo "No changes to commit."; exit 0; }
+          git add assets/terms/dp-vessel-hos-black-rock.jpg assets/terms/maneuvering-c-rambler.jpg assets/terms/PHOTO-SOURCES-CC0-2026-12-12.csv js/oea-visual-map.js sw.js
+          git diff --cached --quiet && exit 0
           git commit -m "Add second batch of CC0 merchant-marine term photos"
           git push origin "HEAD:${{ github.ref_name }}"
