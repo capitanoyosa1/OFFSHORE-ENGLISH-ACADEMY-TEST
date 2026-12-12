@@ -1,4 +1,5 @@
 name: Publish Offshore English Academy V4 preview
+# Re-publish the latest staging commit after verified photo asset imports.
 
 on:
   push:
