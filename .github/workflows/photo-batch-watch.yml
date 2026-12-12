@@ -1,0 +1,97 @@
+name: Import verified merchant-marine bridge watch photo
+
+on:
+  push:
+    branches:
+      - v4-preview-staging-2026-12-12
+    paths:
+      - .github/workflows/photo-batch-watch.yml
+
+permissions:
+  contents: write
+
+jobs:
+  import-watch-photo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout preview branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - name: Download and validate CC0 bridge photograph
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError, URLError
+          import time
+
+          url = "https://commons.wikimedia.org/wiki/Special:Redirect/file/Officer_in_the_Bridge_of_a_Cruise_Ship%2C_2025.jpg"
+          req = Request(url, headers={"User-Agent": "OffshoreEnglishAcademy/1.0 (educational asset import)"})
+          data = None
+          for attempt in range(6):
+              try:
+                  with urlopen(req, timeout=60) as response:
+                      data = response.read(12 * 1024 * 1024 + 1)
+                      content_type = response.headers.get("Content-Type", "").lower()
+                  break
+              except HTTPError as error:
+                  if error.code not in (429, 500, 502, 503, 504) or attempt == 5:
+                      raise
+                  time.sleep(30 * (attempt + 1))
+              except URLError:
+                  if attempt == 5:
+                      raise
+                  time.sleep(30 * (attempt + 1))
+          if data is None or len(data) < 30000 or len(data) > 12 * 1024 * 1024:
+              raise SystemExit("Bridge watch photo: invalid image size")
+          if not content_type.startswith("image/jpeg") or not data.startswith(b"\\xff\\xd8\\xff"):
+              raise SystemExit(f"Invalid JPEG response ({content_type})")
+          target = Path("assets/terms/watch-merchant-bridge-officer.jpg")
+          target.parent.mkdir(parents=True, exist_ok=True)
+          target.write_bytes(data)
+          print(f"Validated bridge watch photograph: {len(data)} bytes")
+          PY
+
+      - name: Map watch term and add offline cache entry
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          mapper = Path("js/oea-visual-map.js")
+          text = mapper.read_text(encoding="utf-8")
+          old = "    'watch': 'assets/terms/watch.svg',"
+          new = "    'watch': 'assets/terms/watch-merchant-bridge-officer.jpg',"
+          if old not in text:
+              raise SystemExit("Existing watch mapping not found")
+          text = text.replace(old, new, 1)
+          mapper.write_text(text, encoding="utf-8")
+
+          sw = Path("sw.js")
+          text = sw.read_text(encoding="utf-8")
+          marker = '  "./assets/terms/alongside-fast-hauler-fast-tiger.jpg",'
+          if marker not in text:
+              raise SystemExit("Service-worker insertion point missing")
+          if "watch-merchant-bridge-officer.jpg" not in text:
+              text = text.replace(marker, marker + '\\n  "./assets/terms/watch-merchant-bridge-officer.jpg",', 1)
+          import re
+          text = re.sub(r'const CACHE = "[^"]+";', 'const CACHE = "oea-course-v4-photo-watch-20261212";', text, count=1)
+          sw.write_text(text, encoding="utf-8")
+          PY
+
+      - name: Append CC0 source and license record
+        run: |
+          cat >> assets/terms/PHOTO-SOURCES-CC0-2026-12-12.csv <<'EOF'
+          watch,watch-merchant-bridge-officer.jpg,"Officer on the bridge of a civilian cruise ship",Julian Lupyan,https://commons.wikimedia.org/wiki/File:Officer_in_the_Bridge_of_a_Cruise_Ship,_2025.jpg,https://commons.wikimedia.org/wiki/Special:Redirect/file/Officer_in_the_Bridge_of_a_Cruise_Ship%2C_2025.jpg,"CC0 1.0 Universal Public Domain Dedication","Wikimedia Commons file page identifies a civilian cruise-ship bridge officer; own-work photograph; CC0 confirmed; no military vessel/personnel"
+          EOF
+
+      - name: Commit verified bridge watch photograph
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/terms/watch-merchant-bridge-officer.jpg assets/terms/PHOTO-SOURCES-CC0-2026-12-12.csv js/oea-visual-map.js sw.js
+          git diff --cached --quiet && exit 0
+          git commit -m "Add CC0 merchant-marine bridge watch photo"
+          git push origin "HEAD:${{ github.ref_name }}"
