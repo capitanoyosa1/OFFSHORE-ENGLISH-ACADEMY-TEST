@@ -293,7 +293,12 @@
     'contact damage': 'assets/terms/contact-damage.svg',
     'watertight integrity': 'assets/terms/watertight-integrity.svg',
     'impact assessment': 'assets/terms/impact-assessment.svg',
-    'collision alarm response': 'assets/terms/collision-alarm-response.svg'
+    'collision alarm response': 'assets/terms/collision-alarm-response.svg',
+    'casualty assessment': 'assets/terms/casualty-assessment.svg',
+    'medical locker': 'assets/terms/medical-locker.svg',
+    'telemedical advice': 'assets/terms/telemedical-advice.svg',
+    'stretcher securing strap': 'assets/terms/stretcher-securing-strap.svg',
+    'medical log entry': 'assets/terms/medical-log-entry.svg'
   });
 
   function normalize(value) {
