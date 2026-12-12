@@ -37,11 +37,11 @@ function addCSS(){
  .oea-assistant img{width:112px;height:132px;object-fit:contain;object-position:center bottom;border-radius:8px;background:#102d43}
  .oea-speaking-bubble{display:none;position:fixed;right:12px;bottom:14px;z-index:30;width:min(340px,calc(100vw - 24px));background:#102d43;color:#fff;border:1px solid #66879a;border-radius:12px;padding:9px;box-shadow:0 8px 28px #0018;gap:9px;align-items:center}
  .oea-speaking-bubble.show{display:flex}
- .oea-speaking-bubble img{width:118px;height:82px;flex:0 0 118px;object-fit:cover;border-radius:7px;background:#18394f}
+ .oea-speaking-bubble img{width:112px;height:132px;max-height:30vh;flex:0 0 112px;object-fit:contain;object-position:center;background:transparent;border-radius:7px}
  .oea-speaking-bubble span{display:block;font-size:12px;line-height:1.4;max-height:84px;overflow:auto}
  .oea-speaking-bubble b{display:block;color:#e6b85c;font-size:10px;letter-spacing:.5px;margin-bottom:4px}
  .oea-speaking-bubble.term-mode{border-color:#e6b85c}
- @media(max-width:420px){.oea-speaking-bubble{right:8px;bottom:8px;width:calc(100vw - 16px)}.oea-speaking-bubble img{width:100px;height:72px;flex-basis:100px}}
+ @media(max-width:420px){.oea-speaking-bubble{right:8px;bottom:8px;width:calc(100vw - 16px)}.oea-speaking-bubble img{width:96px;height:112px;max-height:28vh;flex-basis:96px}}
  .oea-assistant b{display:block;color:#e6b85c;font-size:11px;letter-spacing:.7px}
  .oea-assistant span{display:block;font-weight:800;margin:5px 0}
  .oea-assistant small{display:block;color:#c6d9e4;line-height:1.4}
@@ -194,7 +194,7 @@ function updateAssistant(status='Ready. Listen, repeat and practise your maritim
 }
 function setAssistantSpeaking(termMode){
  if(termMode){const assistant=$('#oeaAssistant');if(assistant)assistant.classList.add('hidden');return;}
- updateAssistant('Audio playing. Listen carefully and repeat the phrase.',1);
+ updateAssistant('Audio playing. Listen carefully and repeat the phrase.',0);
 }
 function installModuleLocks(){
  if(typeof window.modules!=='function'||window.modules.__oeaLocked)return;
@@ -417,315 +417,56 @@ else {checkAndRefresh();observer.observe(document.body,{childList:true,subtree:t
 window.addEventListener('storage',e=>{if(e.key==='oea_done'){awardParts();modules();}});
 window.addEventListener('online',()=>updateAssistant('Connection restored. Ready to continue studying.'));
 
-// OEA — Instructor flotante al reproducir audio y traducción de vocabulario
+// OEA V4 — single image bubble and context-aware word translation.
+(() => {
+ 'use strict';
+ let activeBox=null;
+ let activeAnchor=null;
 
-const oeaBubbleCSS = document.createElement('style');
-
-oeaBubbleCSS.textContent = `
-.oea-assistant{display:flex!important}.oea-assistant.hidden{display:none!important}
-
-#oeaSpeakingBubble{
- position:fixed;
- right:12px;
- bottom:18px;
- z-index:99999;
- width:min(340px,calc(100vw - 24px));
- display:none;
- align-items:center;
- gap:12px;
- padding:11px;
- background:#102d43;
- color:#fff;
- border:2px solid #e6b85c;
- border-radius:16px;
- box-shadow:0 5px 24px #0009;
-}
-
-#oeaSpeakingBubble.show{display:flex}
-
-#oeaSpeakingBubble img{
- width:108px;
- height:108px;
- flex:0 0 108px;
- object-fit:contain;
- object-position:center;
- background:#fff;
- border-radius:12px;
- animation:oeaTalk .55s ease-in-out infinite alternate;
-}
-
-#oeaSpeakingBubble b{
- display:block;
- color:#e6b85c;
- font-size:11px;
-}
-
-#oeaSpeakingBubble span{
- display:block;
- font-size:13px;
- line-height:1.4;
- margin-top:5px;
-}
-
-#oeaSpeakingBubble i{
- display:block;
- color:#79d5ed;
- font-size:12px;
- margin-top:5px;
-}
-
-@keyframes oeaTalk{
- from{transform:translateY(0)}
- to{transform:translateY(-3px)}
-}
-`;
-
-document.head.appendChild(oeaBubbleCSS);
-
-let oeaBubbleTimer = null;
-let oeaAudioStarted = false;
-
-function oeaHideBubble(){
- const bubble = document.getElementById('oeaSpeakingBubble');
-
- if(bubble){
-  bubble.classList.remove('show');
- }
-
- clearTimeout(oeaBubbleTimer);
-}
-
-function oeaShowBubble(phrase){
- let bubble = document.getElementById('oeaSpeakingBubble');
-
- if(!bubble){
-  bubble = document.createElement('div');
-  bubble.id = 'oeaSpeakingBubble';
-
-  bubble.innerHTML = `
-   <img alt="Virtual maritime English instructor">
-   <div>
-    <b>OFFSHORE ENGLISH ACADEMY</b>
-    <span></span>
-    <i>● SPEAKING</i>
-   </div>
-  `;
-
-  document.body.appendChild(bubble);
- }
-
- const p = String(phrase || '').toLowerCase();
-
- let img = 'assets/assistant-radio-speaking.png';
-
- if(/warning|danger|emergency|fire|stop|caution|unsafe|mayday/.test(p)){
-  img = 'assets/assistant-radio-speaking.png';
- }
- else if(/\?|what|where|when|who|which|how|why|confirm|could you/.test(p)){
-  img = 'assets/assistant-deck-listening.png';
- }
- else if(/engine|pump|valve|generator|machinery|maintenance/.test(p)){
-  img = 'assets/assistant-engine-thinking.png';
- }
- else if(/deck|cargo|crane|mooring|lifting|secure/.test(p)){
-  img = 'assets/assistant-deck-explaining.png';
- }
- else if(/platform|offshore|transfer|installation/.test(p)){
-  img = 'assets/assistant-platform.png';
- }
- else if(/hello|good morning|welcome|thank you|well done/.test(p)){
-  img = 'assets/assistant-encouraging.png';
- }
-
- bubble.querySelector('img').src = img;
- bubble.querySelector('span').textContent = phrase;
- bubble.classList.add('show');
-}
-
-// Mostrar el instructor al pulsar la bocina.
-document.addEventListener('click', event => {
- const target = event.target;
-
- if(!target || !target.closest) return;
-
- const stop = target.closest('#stopOeaAudio');
-
- if(stop){
-  oeaHideBubble();
-  return;
- }
-
- const button = target.closest('[data-speak]');
-
- if(!button) return;
-
- let phrase = '';
-
- try{
-  phrase = decodeURIComponent(button.dataset.speak || '');
- }catch(error){
-  phrase = button.dataset.speak || '';
- }
-
- oeaAudioStarted = false;
-
- oeaShowBubble(phrase);
-
- clearTimeout(oeaBubbleTimer);
-
- oeaBubbleTimer = setTimeout(() => {
-  if(!oeaAudioStarted){
-   oeaHideBubble();
+ function positionTranslation(){
+  const box=activeBox,anchor=activeAnchor;
+  if(!box||!anchor||!anchor.isConnected||box.classList.contains('hidden'))return;
+  // Module glossary translations stay inside their own word card.
+  if(anchor.closest('#moduleVocab .word')){
+   box.style.position='static';
+   box.style.top='auto';
+   box.style.left='auto';
+   box.style.right='auto';
+   box.style.bottom='auto';
+   box.style.width='auto';
+   box.style.maxWidth='100%';
+   box.style.margin='8px 0 0';
+   box.style.zIndex='auto';
+   return;
   }
- },15000);
+  const rect=anchor.getBoundingClientRect();
+  const h=box.offsetHeight||55,w=Math.min(box.offsetWidth||240,window.innerWidth-16);
+  let top=rect.top-h-9;
+  if(top<8)top=Math.min(window.innerHeight-h-8,rect.bottom+9);
+  const left=Math.max(8,Math.min(rect.left,window.innerWidth-w-8));
+  box.style.position='fixed';box.style.top=top+'px';box.style.left=left+'px';
+  box.style.right='auto';box.style.bottom='auto';box.style.width='max-content';
+  box.style.maxWidth='calc(100vw - 16px)';box.style.zIndex='100000';box.style.margin='0';
+ }
 
-},true);
-
-// Ocultar la burbuja al terminar o detener el audio.
-const oeaStatus = document.getElementById('oeaAudioStatus');
-
-if(oeaStatus && typeof MutationObserver !== 'undefined'){
- new MutationObserver(() => {
-  const status = oeaStatus.textContent || '';
-
-  if(/Playing in/i.test(status)){
-   oeaAudioStarted = true;
-   clearTimeout(oeaBubbleTimer);
-  }
-
-  if(/Audio finished|Audio stopped|Audio error|not supported|Could not start|There is no text/i.test(status)){
-   oeaHideBubble();
-  }
- }).observe(oeaStatus,{
-  childList:true,
-  subtree:true,
-  characterData:true
- });
-}
-
-// Mostrar la traducción cerca de la palabra seleccionada.
-const oeaOriginalWordMeaning = window.showWordMeaning;
-
-if(typeof oeaOriginalWordMeaning === 'function'){
- window.showWordMeaning = async function(word,el){
-  const box = document.getElementById('wordMeaning');
-
-  const positionNote = () => {
-   if(!box || !el) return;
-
-   const rect = el.getBoundingClientRect();
-   const height = box.offsetHeight || 55;
-   const width = box.offsetWidth || 220;
-
-   let top = rect.top - height - 10;
-
-   if(top < 8){
-    top = Math.min(window.innerHeight - height - 8, rect.bottom + 8);
+ const original=window.showWordMeaning;
+ if(typeof original==='function'){
+  window.showWordMeaning=async function(word,el){
+   activeAnchor=el||null;
+   const moduleCard=el?.closest('#moduleVocab .word');
+   activeBox=moduleCard?.querySelector('.module-word-meaning')||document.getElementById('wordMeaning');
+   if(moduleCard&&activeBox){
+    activeBox.style.position='static';activeBox.style.width='auto';activeBox.style.maxWidth='100%';
    }
-
-   const left = Math.max(8,Math.min(rect.left,window.innerWidth - width - 8));
-
-   box.style.position = 'fixed';
-   box.style.zIndex = '100000';
-   box.style.width = 'max-content';
-   box.style.maxWidth = 'calc(100vw - 24px)';
-   box.style.margin = '0';
-   box.style.top = top + 'px';
-   box.style.left = left + 'px';
+   const result=await original.call(this,word,el);
+   // The module card creates its own result node on first tap.
+   if(moduleCard)activeBox=moduleCard.querySelector('.module-word-meaning');
+   positionTranslation();
+   return result;
   };
-
-  const result = oeaOriginalWordMeaning.call(this,word,el);
-  positionNote();
-
-  await result;
-  positionNote();
- };
-}
-
- 
-// Mostrar la traducción junto a la palabra pulsada.
-let oeaWordAnchor = null;
-const oeaWordBox = document.getElementById('wordMeaning');
-
-function oeaPositionWordNote(){
- const box = oeaWordBox;
- const anchor = oeaWordAnchor;
- if(!box || !anchor || !anchor.isConnected || box.classList.contains('hidden')) return;
-
- const rect = anchor.getBoundingClientRect();
- const boxHeight = box.offsetHeight || 52;
- const boxWidth = Math.min(box.offsetWidth || 240, window.innerWidth - 16);
- let top = rect.top - boxHeight - 9;
-
- if(top < 8) top = Math.min(window.innerHeight - boxHeight - 8, rect.bottom + 9);
- const left = Math.max(8, Math.min(rect.left, window.innerWidth - boxWidth - 8));
-
- box.style.position = 'fixed';
- box.style.top = top + 'px';
- box.style.left = left + 'px';
- box.style.right = 'auto';
- box.style.bottom = 'auto';
- box.style.width = 'max-content';
- box.style.maxWidth = 'calc(100vw - 16px)';
- box.style.zIndex = '100000';
- box.style.margin = '0';
-}
-
-if(oeaWordBox){
- const style = document.createElement('style');
- style.textContent = '#wordMeaning.word-meaning{position:fixed!important;z-index:100000!important;box-sizing:border-box;max-width:calc(100vw - 16px);box-shadow:0 4px 16px #0018;}';
- document.head.appendChild(style);
-
- new MutationObserver(() => {
-  requestAnimationFrame(oeaPositionWordNote);
- }).observe(oeaWordBox,{
-  childList:true,
-  subtree:true,
-  characterData:true,
-  attributes:true,
-  attributeFilter:['class']
- });
-}
-
-document.addEventListener('click',event => {
- const word = event.target.closest && event.target.closest('[data-word]');
- if(!word) return;
- oeaWordAnchor = word;
- requestAnimationFrame(oeaPositionWordNote);
- setTimeout(oeaPositionWordNote,80);
-});
-
-window.addEventListener('scroll',oeaPositionWordNote,{passive:true});
-window.addEventListener('resize',oeaPositionWordNote);
-
-// Refuerzo de visibilidad de la burbuja del instructor.
-document.addEventListener('click',event => {
- const button = event.target.closest && event.target.closest('[data-speak]');
- if(!button) return;
-
- setTimeout(() => {
-  const bubble = document.getElementById('oeaSpeakingBubble');
-  const status = document.getElementById('oeaAudioStatus')?.textContent || '';
-
-  if(bubble && !/Audio finished|Audio stopped|Audio error|not supported|Could not start|There is no text/i.test(status)){
-   bubble.classList.add('show');
-  }
- },80);
-});
-// Burbuja amplia para mostrar al instructor completo.
-const oeaFullBubbleStyle = document.createElement('style');
-
-oeaFullBubbleStyle.textContent = `
-#oeaSpeakingBubble{position:fixed!important;inset:auto 12px 18px auto!important;width:min(340px,calc(100vw - 24px))!important;height:auto!important;max-width:calc(100vw - 24px)!important;max-height:34vh!important;box-sizing:border-box!important;z-index:999999!important;display:none;flex-direction:row!important;justify-content:flex-start!important;align-items:center!important;gap:10px!important;padding:10px!important;overflow:hidden!important;text-align:left!important;background:#102d43!important;border:2px solid #e6b85c!important;border-radius:16px!important;box-shadow:0 5px 24px #0009!important}
-#oeaSpeakingBubble.show{display:flex!important}
-#oeaSpeakingBubble img{display:block!important;width:108px!important;height:108px!important;max-width:34vw!important;max-height:120px!important;flex:0 0 108px!important;object-fit:contain!important;object-position:center!important;background:#fff!important;border-radius:10px!important}
-#oeaSpeakingBubble>div{min-width:0!important;flex:1 1 auto!important}
-#oeaSpeakingBubble b{font-size:11px!important;color:#e6b85c!important}
-#oeaSpeakingBubble span{font-size:13px!important;line-height:1.4!important;max-height:96px!important;overflow:auto!important}
-@media(max-width:420px){#oeaSpeakingBubble{right:8px!important;bottom:8px!important;width:calc(100vw - 16px)!important;max-height:30vh!important;padding:8px!important;gap:8px!important}#oeaSpeakingBubble img{width:88px!important;height:96px!important;max-width:29vw!important;max-height:100px!important;flex-basis:88px!important}}
-`;
-
-document.head.appendChild(oeaFullBubbleStyle);
+ }
+ window.addEventListener('scroll',positionTranslation,{passive:true});
+ window.addEventListener('resize',positionTranslation);
 })();
 /* OFFSHORE ENGLISH ACADEMY — V29 exam approval gate
    This approval gate is included at the end of oea-update.js.
