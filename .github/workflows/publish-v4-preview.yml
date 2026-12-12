@@ -1,5 +1,5 @@
 name: Publish Offshore English Academy V4 preview
-# Publish the latest staging commit after obsolete batch workflow cleanup.
+# Final preview publication after isolated photo imports and workflow cleanup.
 
 on:
   push:
