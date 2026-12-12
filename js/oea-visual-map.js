@@ -258,7 +258,12 @@
     'smoke-affected space': 'assets/terms/smoke-affected-space.svg',
     'man-overboard alert': 'assets/terms/man-overboard-alert.svg',
     'emergency team leader': 'assets/terms/emergency-team-leader.svg',
-    'emergency escape route': 'assets/terms/emergency-escape-route.svg'
+    'emergency escape route': 'assets/terms/emergency-escape-route.svg',
+    'designated assembly point': 'assets/terms/designated-assembly-point.svg',
+    'handrail': 'assets/terms/handrail.svg',
+    'restricted passageway': 'assets/terms/restricted-passageway.svg',
+    'mobility assistance': 'assets/terms/mobility-assistance.svg',
+    'public-address repetition': 'assets/terms/public-address-repetition.svg'
   });
 
   function normalize(value) {
