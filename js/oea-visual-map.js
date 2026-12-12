@@ -188,7 +188,12 @@
     'hydraulic accumulator': 'assets/terms/hydraulic-accumulator.svg',
     'shaft seal': 'assets/terms/shaft-seal.svg',
     'manifold block': 'assets/terms/manifold-block.svg',
-    'burst-protection sleeve': 'assets/terms/burst-protection-sleeve.svg'
+    'burst-protection sleeve': 'assets/terms/burst-protection-sleeve.svg',
+    'purchase order': 'assets/terms/purchase-order.svg',
+    'material requisition': 'assets/terms/material-requisition.svg',
+    'delivery note': 'assets/terms/delivery-note.svg',
+    'packing list': 'assets/terms/packing-list.svg',
+    'supplier invoice': 'assets/terms/supplier-invoice.svg'
   });
 
   function normalize(value) {
