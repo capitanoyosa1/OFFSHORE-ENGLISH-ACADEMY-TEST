@@ -58,7 +58,7 @@ jobs:
                       time.sleep(12 * (attempt + 1))
               if len(data) > 8 * 1024 * 1024 or len(data) < 30000:
                   raise SystemExit(f"{label}: invalid file size ({len(data)} bytes)")
-              if not content_type.startswith("image/jpeg") or not data.startswith(b"\\xff\\xd8\\xff"):
+              if not content_type.startswith("image/jpeg") or not data.startswith(b"\xff\xd8\xff"):
                   raise SystemExit(f"{label}: response is not a valid JPEG ({content_type})")
               target = Path(path)
               target.parent.mkdir(parents=True, exist_ok=True)
