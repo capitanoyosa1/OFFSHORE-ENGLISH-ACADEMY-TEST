@@ -158,7 +158,12 @@
     'flange gasket': 'assets/terms/flange-gasket.svg',
     'hose coupling': 'assets/terms/hose-coupling.svg',
     'filter element': 'assets/terms/filter-element.svg',
-    'bearing housing': 'assets/terms/bearing-housing.svg'
+    'bearing housing': 'assets/terms/bearing-housing.svg',
+    'drive shaft': 'assets/terms/drive-shaft.svg',
+    'pump casing': 'assets/terms/pump-casing.svg',
+    'test bench': 'assets/terms/test-bench.svg',
+    'calibration certificate': 'assets/terms/calibration-certificate.svg',
+    'pressure test': 'assets/terms/pressure-test.svg'
   });
 
   function normalize(value) {
