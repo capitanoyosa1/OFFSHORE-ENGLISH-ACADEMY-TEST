@@ -288,7 +288,12 @@
     'first-aid kit': 'assets/terms/first-aid-kit.svg',
     'stretcher party': 'assets/terms/stretcher-party.svg',
     'portable submersible pump': 'assets/terms/portable-submersible-pump.svg',
-    'absorbent pad': 'assets/terms/absorbent-pad.svg'
+    'absorbent pad': 'assets/terms/absorbent-pad.svg',
+    'collision bulkhead': 'assets/terms/collision-bulkhead.svg',
+    'contact damage': 'assets/terms/contact-damage.svg',
+    'watertight integrity': 'assets/terms/watertight-integrity.svg',
+    'impact assessment': 'assets/terms/impact-assessment.svg',
+    'collision alarm response': 'assets/terms/collision-alarm-response.svg'
   });
 
   function normalize(value) {
