@@ -40,8 +40,8 @@
     const style = document.createElement('style');
     style.id = 'oeaSceneDisplayRules';
     style.textContent = `
-      #oeaSpeakingBubble{position:fixed!important;inset:auto 12px 18px auto!important;width:min(340px,calc(100vw - 24px))!important;height:auto!important;max-height:34vh!important;display:none;flex-direction:row!important;justify-content:flex-start!important;align-items:center!important;overflow:hidden!important;text-align:left!important}\n      #oeaSpeakingBubble.show{display:flex!important}\n      #oeaSpeakingBubble img{display:block!important;width:108px!important;height:108px!important;max-width:34vw!important;max-height:120px!important;min-width:0!important;min-height:0!important;flex:0 0 108px!important;object-fit:contain!important;object-position:center!important;background:#fff!important;border-radius:10px!important;animation:none!important}\n      #oeaSpeakingBubble.term-mode img{width:108px!important;height:108px!important;max-width:34vw!important;max-height:120px!important;object-fit:contain!important;object-position:center!important;animation:none!important}
-      @media(max-width:600px){#oeaSpeakingBubble img{max-width:98%!important;max-height:62vh!important}#oeaSpeakingBubble{padding:10px!important;gap:10px!important}}
+      #oeaSpeakingBubble{position:fixed!important;inset:auto 12px 18px auto!important;width:min(340px,calc(100vw - 24px))!important;height:auto!important;max-height:34vh!important;display:none;flex-direction:row!important;justify-content:flex-start!important;align-items:center!important;overflow:hidden!important;text-align:left!important}\n      #oeaSpeakingBubble.show{display:flex!important}\n      #oeaSpeakingBubble img{display:block!important;width:108px!important;height:132px!important;max-width:34vw!important;max-height:30vh!important;min-width:0!important;min-height:0!important;flex:0 0 108px!important;object-fit:contain!important;object-position:center!important;background:transparent!important;border-radius:10px!important;animation:none!important}\n      #oeaSpeakingBubble.term-mode img{width:108px!important;height:108px!important;max-width:34vw!important;max-height:120px!important;object-fit:contain!important;object-position:center!important;animation:none!important}
+      @media(max-width:600px){#oeaSpeakingBubble img{width:96px!important;height:118px!important;max-width:32vw!important;max-height:28vh!important;flex-basis:96px!important}#oeaSpeakingBubble{padding:10px!important;gap:10px!important}}
     `;
     document.head.appendChild(style);
   }
@@ -61,6 +61,13 @@
     const phrase = getPhrase(bubble);
     if (!phrase) return;
     const mode = bubble.classList.contains('term-mode') ? 'term' : 'instructor';
+    if (mode === 'instructor') {
+      const instructor = document.getElementById('oeaAssistantImage');
+      if (instructor && img.src !== instructor.src) img.src = instructor.src;
+      img.alt = 'Full-body virtual maritime English instructor';
+      img.style.objectFit = 'contain';
+      img.style.objectPosition = 'center';
+    }
     const modeChanged = mode !== lastMode;
     if (phrase !== lastPhrase || pendingClick || modeChanged) {
       const lesson = getLessonText();
