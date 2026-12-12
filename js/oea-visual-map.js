@@ -248,7 +248,12 @@
     'alarm panel': 'assets/terms/alarm-panel.svg',
     'announcement script': 'assets/terms/announcement-script.svg',
     'crew accountability': 'assets/terms/crew-accountability.svg',
-    'assembly count': 'assets/terms/assembly-count.svg'
+    'assembly count': 'assets/terms/assembly-count.svg',
+    'weather warning': 'assets/terms/weather-warning.svg',
+    'restricted deck access': 'assets/terms/restricted-deck-access.svg',
+    'heavy-weather precautions': 'assets/terms/heavy-weather-precautions.svg',
+    'shelter area': 'assets/terms/shelter-area.svg',
+    'weather-related cancellation': 'assets/terms/weather-related-cancellation.svg'
   });
 
   function normalize(value) {
