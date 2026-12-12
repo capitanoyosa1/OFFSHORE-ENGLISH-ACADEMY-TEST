@@ -128,7 +128,12 @@
     'deck cargo list': 'assets/terms/deck-cargo-list.svg',
     'personnel transfer': 'assets/terms/personnel-transfer.svg',
     'cargo tally': 'assets/terms/cargo-tally.svg',
-    'platform reference point': 'assets/terms/platform-reference-point.svg'
+    'platform reference point': 'assets/terms/platform-reference-point.svg',
+    'revised arrival time': 'assets/terms/revised-arrival-time.svg',
+    'operational delay': 'assets/terms/operational-delay.svg',
+    'cargo readiness': 'assets/terms/cargo-readiness.svg',
+    'transfer postponement': 'assets/terms/transfer-postponement.svg',
+    'estimated waiting period': 'assets/terms/estimated-waiting-period.svg'
   });
 
   function normalize(value) {
