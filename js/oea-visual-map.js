@@ -263,7 +263,12 @@
     'handrail': 'assets/terms/handrail.svg',
     'restricted passageway': 'assets/terms/restricted-passageway.svg',
     'mobility assistance': 'assets/terms/mobility-assistance.svg',
-    'public-address repetition': 'assets/terms/public-address-repetition.svg'
+    'public-address repetition': 'assets/terms/public-address-repetition.svg',
+    'announcement log': 'assets/terms/announcement-log.svg',
+    'pa amplifier': 'assets/terms/pa-amplifier.svg',
+    'pa override switch': 'assets/terms/pa-override-switch.svg',
+    'muster report': 'assets/terms/muster-report.svg',
+    'emergency broadcast': 'assets/terms/emergency-broadcast.svg'
   });
 
   function normalize(value) {
