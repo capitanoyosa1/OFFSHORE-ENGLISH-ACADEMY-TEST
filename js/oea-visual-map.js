@@ -133,7 +133,12 @@
     'operational delay': 'assets/terms/operational-delay.svg',
     'cargo readiness': 'assets/terms/cargo-readiness.svg',
     'transfer postponement': 'assets/terms/transfer-postponement.svg',
-    'estimated waiting period': 'assets/terms/estimated-waiting-period.svg'
+    'estimated waiting period': 'assets/terms/estimated-waiting-period.svg',
+    'wind gust': 'assets/terms/wind-gust.svg',
+    'wave period': 'assets/terms/wave-period.svg',
+    'current direction': 'assets/terms/current-direction.svg',
+    'visibility restriction': 'assets/terms/visibility-restriction.svg',
+    'weather observation': 'assets/terms/weather-observation.svg'
   });
 
   function normalize(value) {
