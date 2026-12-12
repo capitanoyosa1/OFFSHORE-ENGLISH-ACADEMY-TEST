@@ -88,7 +88,12 @@
     'toolbox record': 'assets/terms/toolbox-record.svg',
     'supervisor check': 'assets/terms/supervisor-check.svg',
     'worksite handover': 'assets/terms/worksite-handover.svg',
-    'corrective instruction': 'assets/terms/corrective-instruction.svg'
+    'corrective instruction': 'assets/terms/corrective-instruction.svg',
+    'job safety analysis': 'assets/terms/job-safety-analysis.svg',
+    'simultaneous operations': 'assets/terms/simultaneous-operations.svg',
+    'lifting supervisor': 'assets/terms/lifting-supervisor.svg',
+    'designated work leader': 'assets/terms/designated-work-leader.svg',
+    'pre-job briefing': 'assets/terms/pre-job-briefing.svg'
   });
 
   function normalize(value) {
