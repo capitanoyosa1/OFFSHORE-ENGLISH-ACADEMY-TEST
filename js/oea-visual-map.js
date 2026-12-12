@@ -118,7 +118,12 @@
     'platform radio identifier': 'assets/terms/platform-radio-identifier.svg',
     'cargo clearance': 'assets/terms/cargo-clearance.svg',
     'hose string': 'assets/terms/hose-string.svg',
-    'manifold connection': 'assets/terms/manifold-connection.svg'
+    'manifold connection': 'assets/terms/manifold-connection.svg',
+    'transfer hose': 'assets/terms/transfer-hose.svg',
+    'weather operating window': 'assets/terms/weather-operating-window.svg',
+    'sea-state limit': 'assets/terms/sea-state-limit.svg',
+    'backload manifest': 'assets/terms/backload-manifest.svg',
+    'offloading sequence': 'assets/terms/offloading-sequence.svg'
   });
 
   function normalize(value) {
