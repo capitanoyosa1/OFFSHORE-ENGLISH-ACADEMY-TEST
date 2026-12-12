@@ -268,7 +268,12 @@
     'pa amplifier': 'assets/terms/pa-amplifier.svg',
     'pa override switch': 'assets/terms/pa-override-switch.svg',
     'muster report': 'assets/terms/muster-report.svg',
-    'emergency broadcast': 'assets/terms/emergency-broadcast.svg'
+    'emergency broadcast': 'assets/terms/emergency-broadcast.svg',
+    'fire main': 'assets/terms/fire-main.svg',
+    'hydrant valve': 'assets/terms/hydrant-valve.svg',
+    'emergency fire pump': 'assets/terms/emergency-fire-pump.svg',
+    'fire hose coupling': 'assets/terms/fire-hose-coupling.svg',
+    'branch-pipe nozzle': 'assets/terms/branch-pipe-nozzle.svg'
   });
 
   function normalize(value) {
