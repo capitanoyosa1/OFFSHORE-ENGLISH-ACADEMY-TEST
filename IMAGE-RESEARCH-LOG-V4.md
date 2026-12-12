@@ -68,3 +68,12 @@ The exact-term map now contains four terms: crew rank, crew complement, departme
 - Vessel call sign: public-domain photo candidate is identified, but its binary has not been downloaded/bundled. No exact-term mapping has been added.
 - Real photographs: no new external photo binary has yet been added to the repository. The four current visuals are original instructional diagrams.
 - Browser/mobile rendering and offline validation remain outstanding.
+
+
+## Crew rank — approved replacement (2026-12-12)
+- Replaced the isolated epaulette diagram with a locally bundled OEA-generated crew portrait: Captain, Chief Officer, Second Officer, Third Officer and Junior Deck Officer together on a vessel deck.
+- The visual includes role labels. It is an educational illustration, not an authoritative uniform/insignia standard; rank stripes can vary by flag, company and vessel.
+- Intended stripe guide for the lesson: Captain 4; Chief Officer 3; Second Officer 2; Third Officer 2; Junior Deck Officer 1.
+- Asset: `assets/terms/crew-rank-officers.jpg` (JPEG, optimized for offline use).
+- Mapped only to the exact vocabulary key `crew rank`; no generic rank fallback was added.
+- Service worker precache list and cache version updated.
