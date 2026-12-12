@@ -20,21 +20,21 @@
   };
 
   const TERM_GROUPS = [
-    { re:/\\b(logbook|night order book|record book)\\b/i, src:'assets/terms/logbook.svg' },
-    { re:/\\b(crew|crew member|crew complement|crew list|personnel|team)\\b/i, src:'assets/terms/crew.svg' },
-    { re:/\\b(bollard|mooring bollard)\\b/i, src:'assets/terms/bollard.svg' },
-    { re:/\\b(radar|ecdis|ais|navigation display)\\b/i, src:'assets/module-photos/10_radar-ecdis.jpg' },
-    { re:/\\b(vhf|radio|gmdss|handset|call sign|working channel)\\b/i, src:'assets/radio-vhf.jpg' },
-    { re:/\\b(pump|generator|engine|valve|compressor|hydraulic|actuator|filter|bearing|shaft|machinery)\\b/i, src:'assets/engine-room.jpg' },
-    { re:/\\b(deck|hose|winch|crane|cargo|mooring|anchor|manifold|lifting|banksman)\\b/i, src:'assets/deck-cargo.jpg' },
-    { re:/\\b(lifeboat|lifejacket|fire|firefighting|muster|alarm|emergency|safety|harness|helmet)\\b/i, src:'assets/safety-emergency.jpg' },
-    { re:/\\b(dynamic positioning|\\bdp\\b|thruster|position reference|joystick)\\b/i, src:'assets/dp-operations.jpg' },
-    { re:/\\b(platform|rig|offshore installation|wellhead|subsea|personnel transfer)\\b/i, src:'assets/offshore-platform.jpg' },
-    { re:/\\b(bridge|navigation|watchkeeping|passage plan|compass|heading|course|position)\\b/i, src:'assets/bridge-navigation.jpg' }
+    { re:/\b(logbook|night order book|record book)\b/i, src:'assets/terms/logbook.svg' },
+    { re:/\b(crew|crew member|crew complement|crew list|personnel|team)\b/i, src:'assets/terms/crew.svg' },
+    { re:/\b(bollard|mooring bollard)\b/i, src:'assets/terms/bollard.svg' },
+    { re:/\b(radar|ecdis|ais|navigation display)\b/i, src:'assets/module-photos/10_radar-ecdis.jpg' },
+    { re:/\b(vhf|radio|gmdss|handset|call sign|working channel)\b/i, src:'assets/radio-vhf.jpg' },
+    { re:/\b(pump|generator|engine|valve|compressor|hydraulic|actuator|filter|bearing|shaft|machinery)\b/i, src:'assets/engine-room.jpg' },
+    { re:/\b(deck|hose|winch|crane|cargo|mooring|anchor|manifold|lifting|banksman)\b/i, src:'assets/deck-cargo.jpg' },
+    { re:/\b(lifeboat|lifejacket|fire|firefighting|muster|alarm|emergency|safety|harness|helmet)\b/i, src:'assets/safety-emergency.jpg' },
+    { re:/\b(dynamic positioning|dp|thruster|position reference|joystick)\b/i, src:'assets/dp-operations.jpg' },
+    { re:/\b(platform|rig|offshore installation|wellhead|subsea|personnel transfer)\b/i, src:'assets/offshore-platform.jpg' },
+    { re:/\b(bridge|navigation|watchkeeping|passage plan|compass|heading|course|position)\b/i, src:'assets/bridge-navigation.jpg' }
   ];
 
   function normalize(value) {
-    return String(value || '').toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9]+/g,' ').trim().replace(/\\s+/g,' ');
+    return String(value || '').toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
   }
   function termImage(value) {
     const key = normalize(value);
@@ -50,7 +50,7 @@
     if (/radio|vhf|gmdss|communication|call sign/.test(text)) return 'assets/radio-vhf.jpg';
     if (/radar|navigation|bridge|watch|passage plan|heading|collision/.test(text)) return 'assets/bridge-navigation.jpg';
     if (/safety|fire|emergency|muster|lifeboat|risk|hazard/.test(text)) return 'assets/safety-emergency.jpg';
-    if (/dynamic positioning|\\bdp\\b|thruster/.test(text)) return 'assets/dp-operations.jpg';
+    if (/dynamic positioning|dp|thruster/.test(text)) return 'assets/dp-operations.jpg';
     return 'assets/bridge-navigation.jpg';
   }
   function activeContext(button, spoken) {
@@ -70,6 +70,8 @@
   }
 
   document.addEventListener('click', event => {
+    const word = event.target.closest('[data-word]');
+    if (word) window.oeaLastMeaningTerm = word.dataset.word || '';
     const button = event.target.closest('[data-speak]');
     if (!button) return;
     let spoken = '';
