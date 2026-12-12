@@ -273,7 +273,12 @@
     'hydrant valve': 'assets/terms/hydrant-valve.svg',
     'emergency fire pump': 'assets/terms/emergency-fire-pump.svg',
     'fire hose coupling': 'assets/terms/fire-hose-coupling.svg',
-    'branch-pipe nozzle': 'assets/terms/branch-pipe-nozzle.svg'
+    'branch-pipe nozzle': 'assets/terms/branch-pipe-nozzle.svg',
+    'man-overboard marker': 'assets/terms/man-overboard-marker.svg',
+    'lifebuoy self-igniting light': 'assets/terms/lifebuoy-self-igniting-light.svg',
+    'lifebuoy smoke signal': 'assets/terms/lifebuoy-smoke-signal.svg',
+    'lookout bearing': 'assets/terms/lookout-bearing.svg',
+    'recovery sling': 'assets/terms/recovery-sling.svg'
   });
 
   function normalize(value) {
