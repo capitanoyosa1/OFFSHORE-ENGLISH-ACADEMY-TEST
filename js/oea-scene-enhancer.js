@@ -67,9 +67,34 @@
     if (!img) return;
     const phrase = getPhrase(bubble);
     if (!phrase) return;
+    const visual = window.oeaVisualContext || {};
+    if (visual.kind === 'term' && visual.src) {
+      bubble.style.backgroundImage = '';
+      img.onerror = () => { img.onerror = null; img.style.visibility = 'hidden'; };
+      img.onload = () => { img.style.visibility = 'visible'; };
+      if (img.getAttribute('src') !== visual.src) img.src = visual.src;
+      img.alt = 'Maritime vocabulary item: ' + (visual.term || phrase);
+      lastPhrase = phrase;
+      pendingClick = false;
+      return;
+    }
+    if (visual.kind === 'instructor') {
+      const instructor = document.getElementById('oeaAssistantImage');
+      if (instructor && img.getAttribute('src') !== instructor.getAttribute('src')) img.src = instructor.src;
+      const lesson = getLessonText();
+      const backdrop = visual.sceneSrc || chooseScene(lesson, phrase);
+      bubble.style.backgroundImage = 'linear-gradient(rgba(7,24,39,.28),rgba(7,24,39,.58)),url("' + backdrop + '")';
+      bubble.style.backgroundSize = 'cover';
+      bubble.style.backgroundPosition = 'center';
+      img.alt = 'Maritime English instructor teaching in the relevant shipboard area';
+      lastPhrase = phrase;
+      pendingClick = false;
+      return;
+    }
+    bubble.style.backgroundImage = '';
     if (phrase !== lastPhrase || pendingClick) {
       const lesson = getLessonText();
-      const src = chooseScene(lesson, phrase);
+      const src = visual.sceneSrc || chooseScene(lesson, phrase);
       lastPhrase = phrase;
       pendingClick = false;
       if (src !== lastSrc) {
@@ -77,7 +102,7 @@
         img.onerror = () => { img.onerror = null; img.style.visibility = 'hidden'; };
         img.onload = () => { img.style.visibility = 'visible'; };
         img.src = src;
-        img.alt = 'Full offshore maritime training scene';
+        img.alt = 'Maritime training scene matching the spoken dialogue or reading';
       }
     }
   }
