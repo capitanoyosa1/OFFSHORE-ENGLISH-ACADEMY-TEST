@@ -253,7 +253,12 @@
     'restricted deck access': 'assets/terms/restricted-deck-access.svg',
     'heavy-weather precautions': 'assets/terms/heavy-weather-precautions.svg',
     'shelter area': 'assets/terms/shelter-area.svg',
-    'weather-related cancellation': 'assets/terms/weather-related-cancellation.svg'
+    'weather-related cancellation': 'assets/terms/weather-related-cancellation.svg',
+    'fire boundary': 'assets/terms/fire-boundary.svg',
+    'smoke-affected space': 'assets/terms/smoke-affected-space.svg',
+    'man-overboard alert': 'assets/terms/man-overboard-alert.svg',
+    'emergency team leader': 'assets/terms/emergency-team-leader.svg',
+    'emergency escape route': 'assets/terms/emergency-escape-route.svg'
   });
 
   function normalize(value) {
