@@ -290,6 +290,7 @@ function checkAndRefresh(){
  addCSS();renderShip();awardParts();addShipQuickAccess();addAssistant();updateAssistant();installModuleLocks();installLessonLock();installTranslationParagraphs();installExamExit();installCompletionMessage();installRankObserver();
 }
 document.addEventListener('click',e=>{
+ const tappedTerm=e.target.closest('.tap-word[data-word]');if(tappedTerm){window.oeaTermPlayback=true;window.oeaShowSpeakingBubble?.(tappedTerm.dataset.word,true);}
  if(e.target.closest('#oeaExitExam')){exitExam();return;}
  if(e.target.closest('[data-tab]'))setTimeout(()=>updateAssistant(),0);
  if(e.target.closest('[data-m]'))setTimeout(()=>{checkAndRefresh();},0);
