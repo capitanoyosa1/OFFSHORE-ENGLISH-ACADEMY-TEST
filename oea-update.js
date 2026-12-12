@@ -47,6 +47,26 @@ function addCSS(){
  .oea-assistant small{display:block;color:#c6d9e4;line-height:1.4}
  .oea-exit-row{display:flex;justify-content:flex-end;margin:8px 0}
  .oea-exit{background:#a72a2a!important;border:1px solid #ef9b9b!important;color:white!important}
+
+ .oea-ship-quick-button{position:fixed;right:12px;top:76px;z-index:99990;background:#e6b85c;color:#102131;border:2px solid #f5d48d;border-radius:999px;padding:9px 13px;font-weight:900;box-shadow:0 4px 14px #0018;cursor:pointer}
+ .oea-ship-quick-overlay{position:fixed;inset:0;z-index:99995;background:#03101ddd;display:flex;align-items:center;justify-content:center;padding:12px}
+ .oea-ship-quick-overlay.hidden{display:none!important}
+ .oea-ship-quick-card{width:min(760px,100%);max-height:92vh;overflow:auto;background:#102d43;color:#fff;border:1px solid #55758a;border-radius:16px;padding:14px}
+ .oea-ship-quick-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+ .oea-ship-quick-head h2{font-size:16px;color:#e6b85c;margin:0}
+ .oea-ship-quick-head button{background:#183d56;color:white;border:1px solid #66879a;border-radius:8px;padding:8px 12px}
+ .oea-ship-quick-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:12px 0}
+ .oea-ship-quick-stats>div{background:#183d56;border:1px solid #355c73;border-radius:9px;padding:9px}
+ .oea-ship-quick-stats small{display:block;color:#c6d9e4;font-size:10px}
+ .oea-ship-quick-stats b{display:block;color:#f5d48d;font-size:18px;margin-top:3px}
+ .oea-ship-quick-vessel{background:#0a2133;border-radius:10px;padding:10px}
+ .oea-ship-quick-vessel p,.oea-ship-quick-rank p{font-size:12px;color:#c6d9e4}
+ .oea-ship-quick-rank,.oea-ship-quick-modules{margin-top:12px;background:#183d56;border-radius:10px;padding:11px}
+ .oea-ship-quick-rank h3,.oea-ship-quick-modules h3{color:#e6b85c;margin:0 0 7px;font-size:14px}
+ .oea-ship-quick-modules>div{display:grid;grid-template-columns:1fr auto;gap:5px;margin:8px 0;font-size:11px}
+ .oea-ship-quick-modules i{grid-column:1/-1;height:5px;background:#294354;border-radius:8px;overflow:hidden}
+ .oea-ship-quick-modules em{display:block;height:100%;background:#e6b85c}
+ @media(max-width:520px){.oea-ship-quick-button{top:auto;bottom:14px;right:10px}.oea-ship-quick-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
  .oea-ship-panel{background:#102d43;border:1px solid #355c73;border-radius:14px;padding:14px;margin:14px 0;color:#fff}
  .oea-ship-panel h3{margin:0 0 5px;color:#e6b85c}
  .oea-ship-svg{width:100%;height:auto;display:block;max-height:190px}
@@ -237,8 +257,37 @@ function installCompletionMessage(){
  if(gate)gate.textContent='Pass all five section tests with at least 80% and retest previously missed questions until each has two consecutive correct answers. Complete the online writing and speaking reviews; recurring grammar issue types must be absent in two consecutive reviews. Then pass the comprehensive exam with at least 85% on its objective questions before manually completing this lesson.';
 }
 function installRankObserver(){const el=$('#points');if(!el||el.dataset.oeaRankObserver==='1')return;el.dataset.oeaRankObserver='1';new MutationObserver(()=>updateRank()).observe(el,{childList:true,characterData:true,subtree:true});}
+
+function addShipQuickAccess(){
+ if($('#oeaShipQuickButton'))return;
+ const button=document.createElement('button');
+ button.id='oeaShipQuickButton';button.type='button';button.className='oea-ship-quick-button';
+ button.textContent='🚢 MY SHIP';
+ button.setAttribute('aria-label','View vessel progress and achievements');
+ const overlay=document.createElement('div');
+ overlay.id='oeaShipQuickOverlay';overlay.className='oea-ship-quick-overlay hidden';
+ overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-labelledby','oeaShipQuickTitle');
+ overlay.innerHTML='<section class="oea-ship-quick-card"><div class="oea-ship-quick-head"><h2 id="oeaShipQuickTitle">MY VESSEL · MY PROGRESS</h2><button type="button" id="oeaShipQuickClose" aria-label="Close vessel progress">✕</button></div><div id="oeaShipQuickContent"></div></section>';
+ document.body.append(button,overlay);
+ button.addEventListener('click',()=>{renderShipQuickView();overlay.classList.remove('hidden');});
+ overlay.addEventListener('click',e=>{if(e.target===overlay||e.target.closest('#oeaShipQuickClose'))overlay.classList.add('hidden');});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!overlay.classList.contains('hidden'))overlay.classList.add('hidden');});
+}
+function renderShipQuickView(){
+ const box=$('#oeaShipQuickContent');if(!box)return;
+ const d=done(),completed=COURSE_MODULES.reduce((n,m,i)=>n+m.lessons.filter(l=>d[i+'-'+l.id]===true).length,0);
+ const modulesDone=COURSE_MODULES.filter((m,i)=>m.lessons.every(l=>d[i+'-'+l.id]===true)).length;
+ const parts=getParts(),r=rankState(),progress=Math.round(completed/128*100);
+ const svg=shipMarkup().replace(/oeaPart/g,'oeaQuickPart');
+ box.innerHTML=`<div class="oea-ship-quick-stats"><div><small>LESSONS</small><b>${completed}/128</b></div><div><small>MODULES</small><b>${modulesDone}/16</b></div><div><small>POINTS</small><b>${Math.max(0,Number(stats().points)||0)}</b></div><div><small>SHIP PARTS</small><b>${parts.length}/16</b></div></div>
+ <div class="oea-ship-quick-vessel">${svg}<div class="oea-ship-progress"><i style="width:${parts.length/16*100}%"></i></div><p>${parts.length===16?'Your offshore vessel is complete.':parts.length?'Next component: '+partNames[parts.length]:'Complete your first module to begin building your vessel.'}</p></div>
+ <div class="oea-ship-quick-rank"><h3>${r.current}</h3><p>${r.next?'Next achievement: '+r.next:'All career ranks unlocked.'}</p><div class="oea-ship-progress"><i style="width:${r.progress}%"></i></div></div>
+ <div class="oea-ship-quick-modules"><h3>MODULE PROGRESS</h3>${COURSE_MODULES.map((m,i)=>{const n=m.lessons.filter(l=>d[i+'-'+l.id]===true).length;return '<div><span>'+String(i+1).padStart(2,'0')+' · '+escapeHTML(m.title)+'</span><b>'+n+'/8</b><i><em style="width:'+n/8*100+'%"></em></i></div>'}).join('')}</div>
+ <p class="muted">Overall course progress: ${progress}% · Your current lesson or exam remains open behind this panel.</p>`;
+}
+
 function checkAndRefresh(){
- addCSS();renderShip();awardParts();addAssistant();updateAssistant();installModuleLocks();installLessonLock();installTranslationParagraphs();installExamExit();installCompletionMessage();installRankObserver();
+ addCSS();renderShip();awardParts();addShipQuickAccess();addAssistant();updateAssistant();installModuleLocks();installLessonLock();installTranslationParagraphs();installExamExit();installCompletionMessage();installRankObserver();
 }
 document.addEventListener('click',e=>{
  if(e.target.closest('#oeaExitExam')){exitExam();return;}
