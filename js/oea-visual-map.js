@@ -113,7 +113,12 @@
     'installation manager': 'assets/terms/installation-manager.svg',
     '500-metre zone': 'assets/terms/500-metre-zone.svg',
     'approach corridor': 'assets/terms/approach-corridor.svg',
-    'standby area': 'assets/terms/standby-area.svg'
+    'standby area': 'assets/terms/standby-area.svg',
+    'vhf working channel': 'assets/terms/vhf-working-channel.svg',
+    'platform radio identifier': 'assets/terms/platform-radio-identifier.svg',
+    'cargo clearance': 'assets/terms/cargo-clearance.svg',
+    'hose string': 'assets/terms/hose-string.svg',
+    'manifold connection': 'assets/terms/manifold-connection.svg'
   });
 
   function normalize(value) {
