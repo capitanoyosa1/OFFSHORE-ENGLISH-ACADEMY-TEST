@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-exact-module1-terms-20261212g";
+const CACHE = "oea-course-v4-exact-module1-terms-20261212h";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -35,6 +35,21 @@ const CORE = [
   "./assets/terms/logbook.svg", "./assets/terms/crew.svg", "./assets/terms/bollard.svg", "./assets/terms/document.svg",
   "./assets/terms/department-assignment.svg", "./assets/terms/reporting-line.svg",
   "./assets/terms/crew-rank-officers.jpg", "./assets/terms/crew-complement.svg",
+  "./assets/terms/watch.svg",
+  "./assets/terms/handover.svg",
+  "./assets/terms/briefing.svg",
+  "./assets/terms/update.svg",
+  "./assets/terms/permission.svg",
+  "./assets/terms/instruction.svg",
+  "./assets/terms/report.svg",
+  "./assets/terms/status.svg",
+  "./assets/terms/delay.svg",
+  "./assets/terms/condition.svg",
+  "./assets/terms/confirm.svg",
+  "./assets/terms/available.svg",
+  "./assets/terms/proceed.svg",
+  "./assets/terms/underway.svg",
+  "./assets/terms/vessel-call-sign.svg",
   "./assets/terms/confirm.svg",
   "./assets/terms/available.svg",
   "./assets/terms/proceed.svg",
