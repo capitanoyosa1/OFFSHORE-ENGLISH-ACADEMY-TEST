@@ -148,7 +148,12 @@
     'radio check protocol': 'assets/terms/radio-check-protocol.svg',
     'hose pressure test': 'assets/terms/hose-pressure-test.svg',
     'transfer checklist': 'assets/terms/transfer-checklist.svg',
-    'cargo receipt': 'assets/terms/cargo-receipt.svg'
+    'cargo receipt': 'assets/terms/cargo-receipt.svg',
+    'hydraulic power pack': 'assets/terms/hydraulic-power-pack.svg',
+    'pressure gauge': 'assets/terms/pressure-gauge.svg',
+    'relief valve': 'assets/terms/relief-valve.svg',
+    'solenoid valve': 'assets/terms/solenoid-valve.svg',
+    'linear actuator': 'assets/terms/linear-actuator.svg'
   });
 
   function normalize(value) {
