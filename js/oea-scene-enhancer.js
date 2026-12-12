@@ -6,20 +6,20 @@
   window.OEASceneEnhancerInstalled = true;
 
   const SCENES = [
-    { id: 'dp', re: /dynamic positioning|\bdp\b|thruster|position reference|consequence analysis|joystick/i, src: 'assets/dp-operations.jpg' },
-    { id: 'safety', re: /safety|fire|lifeboat|lifejacket|emergency|muster|evacuat|hazard|risk|danger|warning|unsafe|permit to work|stop work/i, src: 'assets/safety-emergency.jpg' },
-    { id: 'engine', re: /engine|machinery|generator|pump|compressor|valve|maintenance|lubricat|cooling|fuel|electrical/i, src: 'assets/engine-room.jpg' },
-    { id: 'deck', re: /deck|cargo|loading|discharg|crane|lifting|mooring|hose|secur|anchor|winch/i, src: 'assets/deck-cargo.jpg' },
-    { id: 'platform', re: /platform|offshore installation|jack-up|rig|production|wellhead|subsea|personnel transfer/i, src: 'assets/offshore-platform.jpg' },
-    { id: 'radio', re: /vhf|radio|gmdss|mayday|pan-pan|communication|call sign|channel|distress|urgency/i, src: 'assets/radio-vhf.jpg' },
     { id: 'bridge', re: /bridge|navigation|watchkeep|radar|passage plan|captain|master|watch handover|position|heading|course|collision|lookout/i, src: 'assets/bridge-navigation.jpg' },
+    { id: 'radio', re: /vhf|radio|gmdss|mayday|pan-pan|communication|call sign|channel|distress|urgency/i, src: 'assets/radio-vhf.jpg' },
+    { id: 'engine', re: /engine|machinery|generator|pump|compressor|valve|maintenance|lubricat|cooling|fuel|electrical/i, src: 'assets/engine-room.jpg' },
+    { id: 'dp', re: /dynamic positioning|\bdp\b|thruster|position reference|consequence analysis|joystick/i, src: 'assets/dp-operations.jpg' },
+    { id: 'deck', re: /deck|cargo|loading|discharg|crane|lifting|mooring|hose|secur|anchor|winch/i, src: 'assets/deck-cargo.jpg' },
+    { id: 'safety', re: /safety|fire|lifeboat|lifejacket|emergency|muster|evacuat|hazard|risk|danger|warning|unsafe|permit to work|stop work/i, src: 'assets/safety-emergency.jpg' },
+    { id: 'platform', re: /platform|offshore installation|jack-up|rig|production|wellhead|subsea|personnel transfer/i, src: 'assets/offshore-platform.jpg' },
     { id: 'listening', re: /listening|question|repeat|read.?back|understand|confirm|clarif/i, src: 'assets/listening-questions.jpg' },
     { id: 'technical', re: /technical|explain|procedure|specification|inspection|report|documentation|grammar|vocabulary/i, src: 'assets/technical-explanation.jpg' },
     { id: 'encouragement', re: /review|assessment|exam|completion|congratulat|well done|excellent|progress/i, src: 'assets/encouragement.jpg' }
   ];
   let lastPhrase = '';
   let lastSrc = '';
-  let lastMode = '';
+  let advance = 0;
   let pendingClick = false;
 
   function getLessonText() {
@@ -40,17 +40,24 @@
     const style = document.createElement('style');
     style.id = 'oeaSceneDisplayRules';
     style.textContent = `
-      #oeaSpeakingBubble{position:fixed!important;inset:auto 12px 18px auto!important;width:min(340px,calc(100vw - 24px))!important;height:auto!important;max-height:34vh!important;display:none;flex-direction:row!important;justify-content:flex-start!important;align-items:center!important;overflow:hidden!important;text-align:left!important}\n      #oeaSpeakingBubble.show{display:flex!important}\n      #oeaSpeakingBubble img{display:block!important;width:108px!important;height:132px!important;max-width:34vw!important;max-height:30vh!important;min-width:0!important;min-height:0!important;flex:0 0 108px!important;object-fit:contain!important;object-position:center!important;background:transparent!important;border-radius:10px!important;animation:none!important}\n      #oeaSpeakingBubble.term-mode img{width:108px!important;height:108px!important;max-width:34vw!important;max-height:120px!important;object-fit:contain!important;object-position:center!important;animation:none!important}
-      @media(max-width:600px){#oeaSpeakingBubble img{width:96px!important;height:118px!important;max-width:32vw!important;max-height:28vh!important;flex-basis:96px!important}#oeaSpeakingBubble{padding:10px!important;gap:10px!important}}
+      #oeaSpeakingBubble{position:fixed!important;inset:8px!important;width:auto!important;height:auto!important;max-width:none!important;max-height:none!important;box-sizing:border-box!important;z-index:999999!important;display:none!important;flex-direction:column!important;justify-content:center!important;align-items:center!important;gap:14px!important;padding:16px!important;overflow:auto!important;text-align:center!important;background:#102d43!important;border:2px solid #e6b85c!important;border-radius:18px!important}
+      #oeaSpeakingBubble.show{display:flex!important}
+      #oeaSpeakingBubble img{display:block!important;width:auto!important;height:auto!important;max-width:min(96%,900px)!important;max-height:64vh!important;min-width:0!important;min-height:0!important;flex:0 1 auto!important;object-fit:contain!important;object-position:center!important;background:#102d43!important;border-radius:12px!important;animation:none!important}
+      #oeaSpeakingBubble b{font-size:14px!important}
+      #oeaSpeakingBubble span{font-size:17px!important;line-height:1.5!important}
+      @media(max-width:600px){#oeaSpeakingBubble img{max-width:98%!important;max-height:62vh!important}#oeaSpeakingBubble{padding:10px!important;gap:10px!important}}
     `;
     document.head.appendChild(style);
   }
   function chooseScene(lesson, phrase) {
     const phraseMatch = SCENES.find(scene => scene.re.test(phrase));
-    if (phraseMatch) return phraseMatch.src;
     const lessonMatch = SCENES.find(scene => scene.re.test(lesson));
-    if (lessonMatch) return lessonMatch.src;
-    return 'assets/technical-explanation.jpg';
+    const preferred = phraseMatch || lessonMatch;
+    const ordered = preferred ? [preferred, ...SCENES.filter(scene => scene !== preferred)] : SCENES;
+    const candidate = ordered[advance % ordered.length];
+    advance++;
+    if (candidate.src === lastSrc && ordered.length > 1) return ordered[advance++ % ordered.length].src;
+    return candidate.src;
   }
   function applyScene() {
     addDisplayRules();
@@ -60,44 +67,17 @@
     if (!img) return;
     const phrase = getPhrase(bubble);
     if (!phrase) return;
-    const mode = bubble.classList.contains('term-mode') ? 'term' : 'instructor';
-    if (mode === 'instructor') {
-      const instructor = document.getElementById('oeaAssistantImage');
-      if (instructor && img.src !== instructor.src) img.src = instructor.src;
-      img.alt = 'Full-body virtual maritime English instructor';
-      img.style.objectFit = 'contain';
-      img.style.objectPosition = 'center';
-    }
-    const modeChanged = mode !== lastMode;
-    if (phrase !== lastPhrase || pendingClick || modeChanged) {
+    if (phrase !== lastPhrase || pendingClick) {
       const lesson = getLessonText();
       const src = chooseScene(lesson, phrase);
       lastPhrase = phrase;
-      lastMode = mode;
       pendingClick = false;
-      if (src !== lastSrc || modeChanged) {
+      if (src !== lastSrc) {
         lastSrc = src;
-        if (mode === 'term') {
-          img.onerror = () => {
-            img.onerror = null;
-            const instructor = document.getElementById('oeaAssistantImage');
-            if (instructor && instructor.src) {
-              img.src = instructor.src;
-              img.alt = 'Virtual maritime English instructor';
-            } else {
-              img.alt = 'Maritime term context image';
-            }
-            img.style.visibility = 'visible';
-          };
-          img.onload = () => { img.style.visibility = 'visible'; };
-          img.src = src;
-          img.alt = 'Maritime term context image';
-          bubble.style.backgroundImage = '';
-        } else {
-          bubble.style.backgroundImage = `linear-gradient(90deg, rgba(16,45,67,.94), rgba(16,45,67,.78)), url("${src}")`;
-          bubble.style.backgroundSize = 'cover';
-          bubble.style.backgroundPosition = 'center';
-        }
+        img.onerror = () => { img.onerror = null; img.style.visibility = 'hidden'; };
+        img.onload = () => { img.style.visibility = 'visible'; };
+        img.src = src;
+        img.alt = 'Full offshore maritime training scene';
       }
     }
   }
