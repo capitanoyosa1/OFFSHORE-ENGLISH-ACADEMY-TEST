@@ -283,7 +283,12 @@
     'watertight door': 'assets/terms/watertight-door.svg',
     'flooding rate': 'assets/terms/flooding-rate.svg',
     'damage-control team': 'assets/terms/damage-control-team.svg',
-    'casualty report': 'assets/terms/casualty-report.svg'
+    'casualty report': 'assets/terms/casualty-report.svg',
+    'medical evacuation': 'assets/terms/medical-evacuation.svg',
+    'first-aid kit': 'assets/terms/first-aid-kit.svg',
+    'stretcher party': 'assets/terms/stretcher-party.svg',
+    'portable submersible pump': 'assets/terms/portable-submersible-pump.svg',
+    'absorbent pad': 'assets/terms/absorbent-pad.svg'
   });
 
   function normalize(value) {
