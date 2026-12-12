@@ -238,7 +238,12 @@
     'roll-call sheet': 'assets/terms/roll-call-sheet.svg',
     'station bill': 'assets/terms/station-bill.svg',
     'passenger briefing': 'assets/terms/passenger-briefing.svg',
-    'all-stations call': 'assets/terms/all-stations-call.svg'
+    'all-stations call': 'assets/terms/all-stations-call.svg',
+    'emergency announcement': 'assets/terms/emergency-announcement.svg',
+    'abandon-ship signal': 'assets/terms/abandon-ship-signal.svg',
+    'lifeboat station': 'assets/terms/lifeboat-station.svg',
+    'muster point': 'assets/terms/muster-point.svg',
+    'safety announcement': 'assets/terms/safety-announcement.svg'
   });
 
   function normalize(value) {
