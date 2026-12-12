@@ -163,7 +163,12 @@
     'pump casing': 'assets/terms/pump-casing.svg',
     'test bench': 'assets/terms/test-bench.svg',
     'calibration certificate': 'assets/terms/calibration-certificate.svg',
-    'pressure test': 'assets/terms/pressure-test.svg'
+    'pressure test': 'assets/terms/pressure-test.svg',
+    'isolation tag': 'assets/terms/isolation-tag.svg',
+    'lockout device': 'assets/terms/lockout-device.svg',
+    'technician service report': 'assets/terms/technician-service-report.svg',
+    'function test': 'assets/terms/function-test.svg',
+    'spare-parts request': 'assets/terms/spare-parts-request.svg'
   });
 
   function normalize(value) {
