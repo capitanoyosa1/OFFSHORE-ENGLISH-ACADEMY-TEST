@@ -329,6 +329,11 @@
     'lift supervisor': 'assets/terms/lift-supervisor.svg',
     'load distribution': 'assets/terms/load-distribution.svg',
     'securing arrangement': 'assets/terms/securing-arrangement.svg'
+    'dynamic load': 'assets/terms/dynamic-load.svg',
+    'load cell': 'assets/terms/load-cell.svg',
+    'hoisting speed': 'assets/terms/hoisting-speed.svg',
+    'crane operator cab': 'assets/terms/crane-operator-cab.svg',
+    'lifting accessory register': 'assets/terms/lifting-accessory-register.svg'
   });
 
   function normalize(value) {
