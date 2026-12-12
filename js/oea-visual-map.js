@@ -44,7 +44,7 @@
     const grammar = !!button.closest('#c-grammar');
     const instruction = grammar || /^(instruction|in this grammar|grammar focus|remember:)/i.test(spoken.trim());
     const lessonArea = (document.getElementById('lessonTitle')?.textContent || '') + ' ' + (document.getElementById('lessonObjective')?.textContent || '');
-    const sceneSrc = sceneFor(spoken) || sceneFor(lessonArea) || 'assets/bridge-navigation.jpg';
+    const sceneSrc = sceneFor(spoken) || sceneFor(lessonArea) || '';
     return instruction ? { kind:'instructor', sceneSrc } : { kind:'scene', sceneSrc };
   }
 

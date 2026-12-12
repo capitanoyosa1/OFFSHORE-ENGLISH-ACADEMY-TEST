@@ -19,7 +19,6 @@
   ];
   let lastPhrase = '';
   let lastSrc = '';
-  let advance = 0;
   let pendingClick = false;
 
   function getLessonText() {
@@ -50,14 +49,10 @@
     document.head.appendChild(style);
   }
   function chooseScene(lesson, phrase) {
+    // Deterministic: the same phrase/lesson always resolves to the same subject image.
     const phraseMatch = SCENES.find(scene => scene.re.test(phrase));
     const lessonMatch = SCENES.find(scene => scene.re.test(lesson));
-    const preferred = phraseMatch || lessonMatch;
-    const ordered = preferred ? [preferred, ...SCENES.filter(scene => scene !== preferred)] : SCENES;
-    const candidate = ordered[advance % ordered.length];
-    advance++;
-    if (candidate.src === lastSrc && ordered.length > 1) return ordered[advance++ % ordered.length].src;
-    return candidate.src;
+    return (phraseMatch || lessonMatch || null)?.src || '';
   }
   function applyScene() {
     addDisplayRules();
@@ -68,12 +63,13 @@
     const phrase = getPhrase(bubble);
     if (!phrase) return;
     const visual = window.oeaVisualContext || {};
-    if (visual.kind === 'term' && visual.src) {
+    if (visual.kind === 'term') {
       bubble.style.backgroundImage = '';
       img.onerror = () => { img.onerror = null; img.style.visibility = 'hidden'; };
       img.onload = () => { img.style.visibility = 'visible'; };
-      if (img.getAttribute('src') !== visual.src) img.src = visual.src;
-      img.alt = 'Maritime vocabulary item: ' + (visual.term || phrase);
+      if (visual.src) { if (img.getAttribute('src') !== visual.src) img.src = visual.src; img.style.display = 'block'; }
+      else { img.removeAttribute('src'); img.style.display = 'none'; img.alt = 'No verified image available for this term'; }
+      img.alt = visual.src ? ('Maritime vocabulary item: ' + (visual.term || phrase)) : 'No verified image available for this term';
       lastPhrase = phrase;
       pendingClick = false;
       return;
@@ -92,18 +88,18 @@
       return;
     }
     bubble.style.backgroundImage = '';
-    if (phrase !== lastPhrase || pendingClick) {
-      const lesson = getLessonText();
-      const src = visual.sceneSrc || chooseScene(lesson, phrase);
-      lastPhrase = phrase;
-      pendingClick = false;
-      if (src !== lastSrc) {
-        lastSrc = src;
-        img.onerror = () => { img.onerror = null; img.style.visibility = 'hidden'; };
-        img.onload = () => { img.style.visibility = 'visible'; };
-        img.src = src;
-        img.alt = 'Maritime training scene matching the spoken dialogue or reading';
-      }
+    const lesson = getLessonText();
+    const src = visual.sceneSrc || chooseScene(lesson, phrase);
+    lastPhrase = phrase;
+    pendingClick = false;
+    if (!src) { img.removeAttribute('src'); img.style.display = 'none'; return; }
+    img.style.display = 'block';
+    if (src !== lastSrc || img.getAttribute('src') !== src) {
+      lastSrc = src;
+      img.onerror = () => { img.onerror = null; img.style.visibility = 'hidden'; };
+      img.onload = () => { img.style.visibility = 'visible'; };
+      img.src = src;
+      img.alt = 'Maritime training scene matching the spoken dialogue or reading';
     }
   }
   const observer = new MutationObserver(() => applyScene());
