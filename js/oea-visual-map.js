@@ -153,7 +153,12 @@
     'pressure gauge': 'assets/terms/pressure-gauge.svg',
     'relief valve': 'assets/terms/relief-valve.svg',
     'solenoid valve': 'assets/terms/solenoid-valve.svg',
-    'linear actuator': 'assets/terms/linear-actuator.svg'
+    'linear actuator': 'assets/terms/linear-actuator.svg',
+    'seal kit': 'assets/terms/seal-kit.svg',
+    'flange gasket': 'assets/terms/flange-gasket.svg',
+    'hose coupling': 'assets/terms/hose-coupling.svg',
+    'filter element': 'assets/terms/filter-element.svg',
+    'bearing housing': 'assets/terms/bearing-housing.svg'
   });
 
   function normalize(value) {
