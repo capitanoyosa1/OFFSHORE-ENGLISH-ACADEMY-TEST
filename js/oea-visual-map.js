@@ -193,7 +193,12 @@
     'material requisition': 'assets/terms/material-requisition.svg',
     'delivery note': 'assets/terms/delivery-note.svg',
     'packing list': 'assets/terms/packing-list.svg',
-    'supplier invoice': 'assets/terms/supplier-invoice.svg'
+    'supplier invoice': 'assets/terms/supplier-invoice.svg',
+    'port agent': 'assets/terms/port-agent.svg',
+    'procurement officer': 'assets/terms/procurement-officer.svg',
+    'lead time': 'assets/terms/lead-time.svg',
+    'stock level': 'assets/terms/stock-level.svg',
+    'shipment reference': 'assets/terms/shipment-reference.svg'
   });
 
   function normalize(value) {
