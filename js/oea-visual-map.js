@@ -213,7 +213,12 @@
     'vessel delivery window': 'assets/terms/vessel-delivery-window.svg',
     'shore-base inventory': 'assets/terms/shore-base-inventory.svg',
     'goods receipt inspection': 'assets/terms/goods-receipt-inspection.svg',
-    'transport arrangement': 'assets/terms/transport-arrangement.svg'
+    'transport arrangement': 'assets/terms/transport-arrangement.svg',
+    'meeting agenda': 'assets/terms/meeting-agenda.svg',
+    'action owner': 'assets/terms/action-owner.svg',
+    'minutes of meeting': 'assets/terms/minutes-of-meeting.svg',
+    'decision log': 'assets/terms/decision-log.svg',
+    'follow-up deadline': 'assets/terms/follow-up-deadline.svg'
   });
 
   function normalize(value) {
