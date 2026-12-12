@@ -11,23 +11,6 @@
   // Add a term here only after its dedicated image has been checked and bundled locally.
   const TERM_IMAGES = Object.create(null);
 
-  function sceneFor(value) {
-    const text = normalize(value);
-    if (/engine|machinery|pump|generator|valve|maintenance|hydraulic|electrical|pressure|actuator|shaft|compressor/.test(text)) return 'assets/engine-room.jpg';
-    if (/platform|offshore|rig|installation|personnel transfer|wellhead|subsea|weather|wind|wave|current|sea state|swell|visibility/.test(text)) return 'assets/offshore-platform.jpg';
-    if (/deck|cargo|crane|mooring|inspection|lifting|secur|hose|bollard|anchor|winch|lashing/.test(text)) return 'assets/deck-cargo.jpg';
-    if (/radio|vhf|gmdss|communication|call sign|pa system|public address|announcement/.test(text)) return 'assets/radio-vhf.jpg';
-    if (/radar|navigation|bridge|watch|passage plan|heading|collision|compass|ecdis|ais|pilotage/.test(text)) return 'assets/bridge-navigation.jpg';
-    if (/safety|fire|emergency|muster|lifeboat|risk|hazard|medical|injury|spill|evacuation|man overboard/.test(text)) return 'assets/safety-emergency.jpg';
-    if (/dynamic positioning|\\bdp\\b|thruster|joystick|reference|station keeping/.test(text)) return 'assets/dp-operations.jpg';
-    if (/crew|personnel|team|officer|department|rank|supervisor|meeting|handover/.test(text)) return 'assets/module-photos/13_team-leadership.jpg';
-    return '';
-  }
-  function termImage(value) {
-    const key = normalize(value);
-    return TERM_IMAGES[key] || '';
-  }
-
   function normalize(value) {
     return String(value || '').toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
   }
@@ -46,9 +29,7 @@
   }
   function termImage(value) {
     const key = normalize(value);
-    if (TERM_IMAGES[key]) return TERM_IMAGES[key];
-    const match = TERM_GROUPS.find(item => item.re.test(key));
-    return match ? match.src : sceneFor(value);
+    return TERM_IMAGES[key] || '';
   }
   function activeContext(button, spoken) {
     const isTerm = !!button.closest('.term-audio');
