@@ -38,7 +38,12 @@
     'relieving officer': 'assets/terms/relieving-officer.svg',
     'standing orders': 'assets/terms/standing-orders.svg',
     'night order book': 'assets/terms/night-order-book.svg',
-    'bridge logbook': 'assets/terms/bridge-logbook.svg'
+    'bridge logbook': 'assets/terms/bridge-logbook.svg',
+    'operational status': 'assets/terms/operational-status.svg',
+    'outstanding item': 'assets/terms/outstanding-item.svg',
+    'readiness report': 'assets/terms/readiness-report.svg',
+    'work completion': 'assets/terms/work-completion.svg',
+    'defect notification': 'assets/terms/defect-notification.svg'
   });
 
   function normalize(value) {
