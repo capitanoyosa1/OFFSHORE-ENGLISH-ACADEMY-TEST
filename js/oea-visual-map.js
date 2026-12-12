@@ -324,6 +324,11 @@
     'dunnage block': 'assets/terms/dunnage-block.svg',
     'cargo net': 'assets/terms/cargo-net.svg',
     'deck strength': 'assets/terms/deck-strength.svg'
+    'suspended load': 'assets/terms/suspended-load.svg',
+    'exclusion barrier': 'assets/terms/exclusion-barrier.svg',
+    'lift supervisor': 'assets/terms/lift-supervisor.svg',
+    'load distribution': 'assets/terms/load-distribution.svg',
+    'securing arrangement': 'assets/terms/securing-arrangement.svg'
   });
 
   function normalize(value) {
