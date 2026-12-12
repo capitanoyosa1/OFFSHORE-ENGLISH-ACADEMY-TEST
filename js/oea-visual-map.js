@@ -106,6 +106,7 @@
   // A tapped vocabulary meaning is a temporary preview, not a sticky panel.
   // Close it automatically after the translation and matching image have been visible.
   let meaningHideTimer = 0;
+  let activeMeaningBox = null;
   document.addEventListener('click', event => {
     const word = event.target.closest('[data-word]');
     if (!word) return;
@@ -114,10 +115,15 @@
       const moduleCard = word.closest('#moduleVocab .word');
       const box = moduleCard?.querySelector('.module-word-meaning') || document.getElementById('wordMeaning');
       if (!box) return;
-      window.clearTimeout(meaningHideTimer);
+      if (activeMeaningBox && activeMeaningBox !== box) {
+        activeMeaningBox.classList.add('hidden');
+        activeMeaningBox.querySelectorAll('.oea-term-image').forEach(image => image.remove());
+      }
+      activeMeaningBox = box;
       meaningHideTimer = window.setTimeout(() => {
         box.classList.add('hidden');
         box.querySelectorAll('.oea-term-image').forEach(image => image.remove());
+        if (activeMeaningBox === box) activeMeaningBox = null;
       }, 5500);
     }, 0);
   }, true);
