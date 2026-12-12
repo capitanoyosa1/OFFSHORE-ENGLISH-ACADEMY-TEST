@@ -468,6 +468,7 @@ window.addEventListener('online',()=>updateAssistant('Connection restored. Ready
  window.addEventListener('scroll',positionTranslation,{passive:true});
  window.addEventListener('resize',positionTranslation);
 })();
+})();
 /* OFFSHORE ENGLISH ACADEMY — V29 exam approval gate
    This approval gate is included at the end of oea-update.js.
    Keeps existing course data, localStorage keys, points and review workflow.
