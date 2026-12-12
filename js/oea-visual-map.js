@@ -33,7 +33,12 @@
     'department assignment': 'assets/terms/department-assignment.svg',
     'crew complement': 'assets/terms/crew-complement.svg',
     'vessel call sign': 'assets/terms/vessel-call-sign.svg',
-    'reporting line': 'assets/terms/reporting-line.svg'
+    'reporting line': 'assets/terms/reporting-line.svg',
+    'outgoing officer': 'assets/terms/outgoing-officer.svg',
+    'relieving officer': 'assets/terms/relieving-officer.svg',
+    'standing orders': 'assets/terms/standing-orders.svg',
+    'night order book': 'assets/terms/night-order-book.svg',
+    'bridge logbook': 'assets/terms/bridge-logbook.svg'
   });
 
   function normalize(value) {
