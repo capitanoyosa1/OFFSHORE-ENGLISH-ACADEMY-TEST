@@ -298,7 +298,12 @@
     'medical locker': 'assets/terms/medical-locker.svg',
     'telemedical advice': 'assets/terms/telemedical-advice.svg',
     'stretcher securing strap': 'assets/terms/stretcher-securing-strap.svg',
-    'medical log entry': 'assets/terms/medical-log-entry.svg'
+    'medical log entry': 'assets/terms/medical-log-entry.svg',
+    'oil containment barrier': 'assets/terms/oil-containment-barrier.svg',
+    'spill response kit': 'assets/terms/spill-response-kit.svg',
+    'pollution report': 'assets/terms/pollution-report.svg',
+    'drain cover': 'assets/terms/drain-cover.svg',
+    'shore notification': 'assets/terms/shore-notification.svg'
   });
 
   function normalize(value) {
