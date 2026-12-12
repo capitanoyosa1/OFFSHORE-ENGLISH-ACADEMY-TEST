@@ -313,12 +313,13 @@ function currentSessionKey(){
 function readSessionStore(){try{const v=JSON.parse(localStorage.getItem(OEA_SESSION_KEY)||'{}');return v&&typeof v==='object'&&!Array.isArray(v)?v:{}}catch(_){return {}}}
 function captureSession(){
  const key=currentSessionKey();if(!key)return null;
- const fields=[...document.querySelectorAll('#lesson input, #lesson textarea, #lesson select')].map((el,i)=>({id:el.id||'',name:el.name||'',type:el.type||el.tagName.toLowerCase(),value:el.value,checked:!!el.checked,index:i}));
- return {key,mi,li,activeTab:document.querySelector('.tab.active')?.dataset.tab||'vocab',examActive:!!document.querySelector('#examContent')?.children.length,fields,savedAt:new Date().toISOString()};
+ const examBox=document.querySelector('#examContent'),examCompleted=!!examBox?.querySelector('.exam-results'),examActive=!!examBox?.children.length&&!examCompleted;
+ const fields=[...document.querySelectorAll('#lesson input, #lesson textarea, #lesson select')].map((el,i)=>({id:el.id||'',name:el.name||'',type:el.type||el.tagName.toLowerCase(),value:el.value,checked:!!el.checked,index:i,container:el.closest('#examContent')?'exam':(el.closest('.content')?.id||'lesson')}));
+ return {key,mi,li,activeTab:document.querySelector('.tab.active')?.dataset.tab||'vocab',examActive,examCompleted,fields,savedAt:new Date().toISOString()};
 }
 function saveCurrentCheckpoint(showMessage=true){
  const snapshot=captureSession();if(!snapshot){if(showMessage)alert('Open a lesson before saving your study progress.');return false;}
- try{const all=readSessionStore();all[snapshot.key]=snapshot;localStorage.setItem(OEA_SESSION_KEY,JSON.stringify(all));if(showMessage)sessionNotice('Progress saved on this device. You can continue online or offline.');return true;}
+ try{const all=readSessionStore(),previous=all[snapshot.key]||{};if(snapshot.examCompleted){delete previous.examDraft;}else if(snapshot.examActive){snapshot.examDraft=snapshot.fields.filter(x=>x.container==='exam');}else if(Array.isArray(previous.examDraft)&&previous.examDraft.length){snapshot.examDraft=previous.examDraft;}snapshot.examActive=Array.isArray(snapshot.examDraft)&&snapshot.examDraft.length>0;all[snapshot.key]=snapshot;localStorage.setItem(OEA_SESSION_KEY,JSON.stringify(all));if(showMessage)sessionNotice('Progress saved on this device. You can continue online or offline.');return true;}
  catch(_){if(showMessage)sessionNotice('Could not save. Check available storage on this device.');return false;}
 }
 function sessionNotice(message){
@@ -327,9 +328,11 @@ function sessionNotice(message){
 }
 function restoreCurrentCheckpoint(){
  const key=currentSessionKey(),snap=readSessionStore()[key];if(!snap)return false;
- if(snap.examActive&&!document.querySelector('#examContent')?.children.length){sessionNotice('An unfinished exam is saved. Press CONTINUE to reopen it.');return true;}
+ const examOpen=!!document.querySelector('#examContent')?.children.length;
+ if(snap.examDraft?.length&&!examOpen){snap.fields.filter(x=>x.container!=='exam').forEach(item=>restoreSessionField(item));sessionNotice('An unfinished exam is saved. Press CONTINUE to reopen it.');return true;}
  if(snap.activeTab&&typeof window.switchTab==='function')window.switchTab(snap.activeTab);
- snap.fields.forEach(item=>{
+ const fields=examOpen?[...snap.fields.filter(x=>x.container!=='exam'),...(snap.examDraft||snap.fields.filter(x=>x.container==='exam'))]:snap.fields.filter(x=>x.container!=='exam');
+ fields.forEach(item=>{
   let el=item.id?document.getElementById(item.id):null;
   if(!el&&item.name){const candidates=[...document.querySelectorAll('#lesson [name]')].filter(x=>x.name===item.name);el=candidates.find(x=>x.type==='radio'&&x.value===item.value)||candidates[item.index]||null;}
   if(!el)return;
@@ -341,9 +344,9 @@ function restoreCurrentCheckpoint(){
 }
 function resumeSavedSession(){
  const key=currentSessionKey(),snap=readSessionStore()[key];if(!snap){sessionNotice('There is no saved activity for this lesson yet.');return;}
- if(snap.examActive&&!document.querySelector('#examContent')?.children.length){
+ if(snap.examDraft?.length&&!document.querySelector('#examContent')?.children.length){
   if(typeof startComprehensiveExam==='function')startComprehensiveExam();
-  setTimeout(()=>{restoreCurrentCheckpoint();sessionNotice('Saved exam restored. Continue where you stopped.');},80);
+  setTimeout(()=>{restoreCurrentCheckpoint();sessionNotice('Saved exam restored. Continue where you stopped.');},120);
  }else{restoreCurrentCheckpoint();sessionNotice('Saved activity restored.');}
  $('#oeaSessionPanel')?.classList.add('hidden');
 }
@@ -361,7 +364,7 @@ function restartSessionScope(){
   const exam=$('#examContent');if(exam){exam.replaceChildren();delete exam.dataset.oeaExit;}
   if(typeof currentExamData!=='undefined')currentExamData=null;window.currentExamData=null;
   if(typeof examMode!=='undefined')examMode=false;
-  delete all[key];
+  if(all[key]){delete all[key].examDraft;all[key].examActive=false;}
  }else{
   const active=document.querySelector('#lesson .content.active');
   if(active)active.querySelectorAll('input,textarea,select').forEach(el=>{if(el.type==='radio'||el.type==='checkbox')el.checked=false;else if('value'in el)el.value='';});
