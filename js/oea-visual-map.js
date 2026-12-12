@@ -63,7 +63,12 @@
     'closed-loop response': 'assets/terms/closed-loop-response.svg',
     'course alteration': 'assets/terms/course-alteration.svg',
     'speed reduction request': 'assets/terms/speed-reduction-request.svg',
-    'order execution': 'assets/terms/order-execution.svg'
+    'order execution': 'assets/terms/order-execution.svg',
+    'crew familiarization': 'assets/terms/crew-familiarization.svg',
+    'rank insignia': 'assets/terms/rank-insignia.svg',
+    'personnel directory': 'assets/terms/personnel-directory.svg',
+    'chain of command': 'assets/terms/chain-of-command.svg',
+    'sign-on record': 'assets/terms/sign-on-record.svg'
   });
 
   function normalize(value) {
