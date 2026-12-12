@@ -178,7 +178,12 @@
     'work completion certificate': 'assets/terms/work-completion-certificate.svg',
     'component traceability': 'assets/terms/component-traceability.svg',
     'post-repair inspection': 'assets/terms/post-repair-inspection.svg',
-    'return-to-service approval': 'assets/terms/return-to-service-approval.svg'
+    'return-to-service approval': 'assets/terms/return-to-service-approval.svg',
+    'pressure decay test': 'assets/terms/pressure-decay-test.svg',
+    'actuator stroke test': 'assets/terms/actuator-stroke-test.svg',
+    'relief pressure setting': 'assets/terms/relief-pressure-setting.svg',
+    'vibration reading': 'assets/terms/vibration-reading.svg',
+    'test instrument calibration': 'assets/terms/test-instrument-calibration.svg'
   });
 
   function normalize(value) {
