@@ -173,7 +173,12 @@
     'minimum stock quantity': 'assets/terms/minimum-stock-quantity.svg',
     'critical spare': 'assets/terms/critical-spare.svg',
     'delivery lead time': 'assets/terms/delivery-lead-time.svg',
-    'technical datasheet': 'assets/terms/technical-datasheet.svg'
+    'technical datasheet': 'assets/terms/technical-datasheet.svg',
+    'repair scope': 'assets/terms/repair-scope.svg',
+    'work completion certificate': 'assets/terms/work-completion-certificate.svg',
+    'component traceability': 'assets/terms/component-traceability.svg',
+    'post-repair inspection': 'assets/terms/post-repair-inspection.svg',
+    'return-to-service approval': 'assets/terms/return-to-service-approval.svg'
   });
 
   function normalize(value) {
