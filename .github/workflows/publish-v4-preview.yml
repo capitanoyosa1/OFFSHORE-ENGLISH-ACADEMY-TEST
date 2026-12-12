@@ -31,9 +31,7 @@ jobs:
 
       - name: Configure GitHub Pages for the test repository
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
-
+          
       - name: Upload the complete application
         uses: actions/upload-pages-artifact@v3
         with:
