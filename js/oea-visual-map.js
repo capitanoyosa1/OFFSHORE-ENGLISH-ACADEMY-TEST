@@ -35,6 +35,7 @@
     { re:/\b(logbook|night order book|record book)\b/i, src:'assets/terms/logbook.svg' },
     { re:/\b(crew|crew member|crew complement|crew list|personnel|team)\b/i, src:'assets/terms/crew.svg' },
     { re:/\b(bollard|mooring bollard)\b/i, src:'assets/terms/bollard.svg' },
+    { re:/\b(report|checklist|permit|certificate|manifest|invoice|packing list|delivery note|goods received note|work completion certificate|inspection report|station bill|document|form|record|minutes|agenda|requisition|purchase order|order book|datasheet|submittal)\b/i, src:'assets/terms/document.svg' },
     { re:/\b(radar|ecdis|ais|navigation display)\b/i, src:'assets/module-photos/10_radar-ecdis.jpg' },
     { re:/\b(vhf|radio|gmdss|handset|call sign|working channel)\b/i, src:'assets/radio-vhf.jpg' },
     { re:/\b(pump|generator|engine|valve|compressor|hydraulic|actuator|filter|bearing|shaft|machinery)\b/i, src:'assets/engine-room.jpg' },
