@@ -93,7 +93,12 @@
     'simultaneous operations': 'assets/terms/simultaneous-operations.svg',
     'lifting supervisor': 'assets/terms/lifting-supervisor.svg',
     'designated work leader': 'assets/terms/designated-work-leader.svg',
-    'pre-job briefing': 'assets/terms/pre-job-briefing.svg'
+    'pre-job briefing': 'assets/terms/pre-job-briefing.svg',
+    'unguarded machinery': 'assets/terms/unguarded-machinery.svg',
+    'damaged insulation': 'assets/terms/damaged-insulation.svg',
+    'oil-contaminated deck': 'assets/terms/oil-contaminated-deck.svg',
+    'restricted access': 'assets/terms/restricted-access.svg',
+    'deficient lighting': 'assets/terms/deficient-lighting.svg'
   });
 
   function normalize(value) {
