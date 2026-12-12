@@ -203,7 +203,12 @@
     'dispatch advice': 'assets/terms/dispatch-advice.svg',
     'consignment note': 'assets/terms/consignment-note.svg',
     'goods received note (grn)': 'assets/terms/goods-received-note-grn.svg',
-    'delivery schedule': 'assets/terms/delivery-schedule.svg'
+    'delivery schedule': 'assets/terms/delivery-schedule.svg',
+    'service quotation': 'assets/terms/service-quotation.svg',
+    'technical specification': 'assets/terms/technical-specification.svg',
+    'budget approval': 'assets/terms/budget-approval.svg',
+    'overdue shipment': 'assets/terms/overdue-shipment.svg',
+    'revised eta': 'assets/terms/revised-eta.svg'
   });
 
   function normalize(value) {
