@@ -54,7 +54,7 @@ jobs:
                   raise SystemExit(f'{item["label"]}: file exceeds 8 MiB safety limit')
               if not content_type.startswith("image/jpeg"):
                   raise SystemExit(f'{item["label"]}: unexpected content type {content_type!r}')
-              if len(data) < 30000 or not data.startswith(b"\\xff\\xd8\\xff"):
+              if len(data) < 30000 or not data.startswith(b"\xff\xd8\xff"):
                   raise SystemExit(f'{item["label"]}: invalid or incomplete JPEG')
               target = Path(item["path"])
               target.parent.mkdir(parents=True, exist_ok=True)
