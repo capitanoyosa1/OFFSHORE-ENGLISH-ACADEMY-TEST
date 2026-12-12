@@ -12,8 +12,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages-preview
-  cancel-in-progress: true
+  group: pages-preview-v4-staging
+  cancel-in-progress: false
 
 jobs:
   deploy:
