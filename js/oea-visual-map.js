@@ -314,6 +314,11 @@
     'sling certificate': 'assets/terms/sling-certificate.svg',
     'shackle pin': 'assets/terms/shackle-pin.svg',
     'hook latch': 'assets/terms/hook-latch.svg'
+    'boom angle': 'assets/terms/boom-angle.svg',
+    'crane radius': 'assets/terms/crane-radius.svg',
+    'tag-line handling': 'assets/terms/tag-line-handling.svg',
+    'cargo basket': 'assets/terms/cargo-basket.svg',
+    'lifting frame': 'assets/terms/lifting-frame.svg'
   });
 
   function normalize(value) {
