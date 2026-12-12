@@ -36,3 +36,12 @@ No new image binary has been incorporated. No vocabulary mapping was added. The 
 
 ## Next implementation decision
 For "department assignment" and "reporting line", a purpose-built OEA diagram may be more accurate and readable than a stock photograph. It should be an original, editable/local SVG or HTML graphic, not a traced copy of the IMO chart, and should clearly label the roles as an illustrative offshore-vessel example. No such graphic has been added yet.
+
+## Original OEA visuals added — 2026-12-12
+Two original, offline-ready SVG teaching diagrams have now been created and added to the test branch:
+- `assets/terms/department-assignment.svg` — illustrates Deck, Engine and Catering departments with typical roles.
+- `assets/terms/reporting-line.svg` — illustrates the Master reporting to the Chief Officer and Chief Engineer, then their teams.
+
+These are original OEA teaching diagrams, not copied IMO artwork. Their captions explicitly state that real roles/reporting arrangements vary by vessel, manning and company SMS. Exact vocabulary mappings were added in `js/oea-visual-map.js`, and both SVG files were added to the service-worker core cache under cache version `oea-course-v4-specific-term-images-20261212c`.
+
+The two diagrams are now installed in the repository, but browser rendering and offline behavior still require validation through the GitHub Actions preview and a mobile-device check. No external photographs have yet been downloaded and bundled.
