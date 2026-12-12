@@ -108,7 +108,12 @@
     'hand signal': 'assets/terms/hand-signal.svg',
     'tool tether': 'assets/terms/tool-tether.svg',
     'pinch point': 'assets/terms/pinch-point.svg',
-    'worksite barricade': 'assets/terms/worksite-barricade.svg'
+    'worksite barricade': 'assets/terms/worksite-barricade.svg',
+    'platform control': 'assets/terms/platform-control.svg',
+    'installation manager': 'assets/terms/installation-manager.svg',
+    '500-metre zone': 'assets/terms/500-metre-zone.svg',
+    'approach corridor': 'assets/terms/approach-corridor.svg',
+    'standby area': 'assets/terms/standby-area.svg'
   });
 
   function normalize(value) {
