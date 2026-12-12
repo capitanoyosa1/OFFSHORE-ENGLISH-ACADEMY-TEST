@@ -81,6 +81,7 @@ function addCSS(){
  .oea-ship-quick-vessel p,.oea-ship-quick-rank p{font-size:12px;color:#c6d9e4}
  .oea-ship-quick-rank,.oea-ship-quick-modules{margin-top:12px;background:#183d56;border-radius:10px;padding:11px}
  .oea-ship-quick-rank h3,.oea-ship-quick-modules h3{color:#e6b85c;margin:0 0 7px;font-size:14px}
+ .oea-ship-quick-earned{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}.oea-ship-quick-earned span{background:#0a2133;border:1px solid #55758a;border-radius:20px;padding:5px 8px;font-size:10px;color:#f5d48d}
  .oea-ship-quick-modules>div{display:grid;grid-template-columns:1fr auto;gap:5px;margin:8px 0;font-size:11px}
  .oea-ship-quick-modules i{grid-column:1/-1;height:5px;background:#294354;border-radius:8px;overflow:hidden}
  .oea-ship-quick-modules em{display:block;height:100%;background:#e6b85c}
@@ -299,7 +300,7 @@ function renderShipQuickView(){
  const svg=shipMarkup().replace(/oeaPart/g,'oeaQuickPart');
  box.innerHTML=`<div class="oea-ship-quick-stats"><div><small>LESSONS</small><b>${completed}/128</b></div><div><small>MODULES</small><b>${modulesDone}/16</b></div><div><small>POINTS</small><b>${Math.max(0,Number(stats().points)||0)}</b></div><div><small>SHIP PARTS</small><b>${parts.length}/16</b></div></div>
  <div class="oea-ship-quick-vessel">${svg}<div class="oea-ship-progress"><i style="width:${parts.length/16*100}%"></i></div><p>${parts.length===16?'Your offshore vessel is complete.':parts.length?'Next component: '+partNames[parts.length]:'Complete your first module to begin building your vessel.'}</p></div>
- <div class="oea-ship-quick-rank"><h3>${r.current}</h3><p>${r.next?'Next achievement: '+r.next:'All career ranks unlocked.'}</p><div class="oea-ship-progress"><i style="width:${r.progress}%"></i></div></div>
+ <div class="oea-ship-quick-rank"><h3>${r.current}</h3><p>${r.next?'Next achievement: '+r.next:'All career ranks unlocked.'}</p><div class="oea-ship-progress"><i style="width:${r.progress}%"></i></div><h3>ACHIEVEMENTS EARNED</h3><div class="oea-ship-quick-earned">${rankLevels.filter((name,i)=>i<r.unlockedCount).map(name=>'<span>✓ '+escapeHTML(name)+'</span>').join('')||'<span>Complete activities to earn your first career rank.</span>'}</div></div>
  <div class="oea-ship-quick-modules"><h3>MODULE PROGRESS</h3>${COURSE_MODULES.map((m,i)=>{const n=m.lessons.filter(l=>d[i+'-'+l.id]===true).length;return '<div><span>'+String(i+1).padStart(2,'0')+' · '+escapeHTML(m.title)+'</span><b>'+n+'/8</b><i><em style="width:'+n/8*100+'%"></em></i></div>'}).join('')}</div>
  <p class="muted">Overall course progress: ${progress}% · Your current lesson or exam remains open behind this panel.</p>`;
 }
