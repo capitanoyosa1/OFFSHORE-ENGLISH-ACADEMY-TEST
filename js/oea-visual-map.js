@@ -73,7 +73,12 @@
     'task briefing': 'assets/terms/task-briefing.svg',
     'risk assessment': 'assets/terms/risk-assessment.svg',
     'permit conditions': 'assets/terms/permit-conditions.svg',
-    'safe work method': 'assets/terms/safe-work-method.svg'
+    'safe work method': 'assets/terms/safe-work-method.svg',
+    'safety harness': 'assets/terms/safety-harness.svg',
+    'hard hat': 'assets/terms/hard-hat.svg',
+    'protective gloves': 'assets/terms/protective-gloves.svg',
+    'safety footwear': 'assets/terms/safety-footwear.svg',
+    'eye protection': 'assets/terms/eye-protection.svg'
   });
 
   function normalize(value) {
