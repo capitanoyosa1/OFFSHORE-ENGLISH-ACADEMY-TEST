@@ -68,7 +68,12 @@
     'rank insignia': 'assets/terms/rank-insignia.svg',
     'personnel directory': 'assets/terms/personnel-directory.svg',
     'chain of command': 'assets/terms/chain-of-command.svg',
-    'sign-on record': 'assets/terms/sign-on-record.svg'
+    'sign-on record': 'assets/terms/sign-on-record.svg',
+    'work party': 'assets/terms/work-party.svg',
+    'task briefing': 'assets/terms/task-briefing.svg',
+    'risk assessment': 'assets/terms/risk-assessment.svg',
+    'permit conditions': 'assets/terms/permit-conditions.svg',
+    'safe work method': 'assets/terms/safe-work-method.svg'
   });
 
   function normalize(value) {
