@@ -1,1 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="t d"><title id="t">HANDOVER</title><desc id="d">Outgoing officer transfers watch information and responsibility to the relieving officer.</desc><defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#edf5f8"/><stop offset="1" stop-color="#c9dfe7"/></linearGradient></defs><rect width="960" height="600" rx="28" fill="url(#bg)"/><rect x="42" y="36" width="876" height="528" rx="24" fill="#fff" stroke="#b4cbd5" stroke-width="3"/><rect x="42" y="36" width="876" height="92" rx="24" fill="#123b53"/><text x="480" y="96" fill="#fff" font-family="Arial" font-size="34" font-weight="700" text-anchor="middle" letter-spacing="2">HANDOVER</text><rect x="130" y="210" width="285" height="190" rx="18" fill="#d9eaf3" stroke="#5487a1" stroke-width="4"/><rect x="545" y="210" width="285" height="190" rx="18" fill="#f5e7c8" stroke="#b28b3c" stroke-width="4"/><g font-family="Arial" text-anchor="middle" fill="#183e55"><text x="272" y="275" font-size="25" font-weight="bold">OUTGOING OOW</text><text x="272" y="325" font-size="20">Gives briefing</text><text x="687" y="275" font-size="25" font-weight="bold">RELIEVING OOW</text><text x="687" y="325" font-size="20">Checks &amp; accepts</text></g><path d="M430 305 H525 M505 285 L525 305 L505 325" stroke="#1c7186" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="480" y="535" fill="#557181" font-family="Arial" font-size="17" text-anchor="middle">Outgoing officer transfers watch information and responsibility to the relieving officer.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">HANDOVER — Officer of the Watch relief</title>
+<desc id="desc">Two merchant marine deck officers of equal rank conduct a watch handover on the bridge, reviewing the logbook, radar display and navigation information together before the relieving officer accepts the watch.</desc>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#dcecf0"/><stop offset="1" stop-color="#f4f5ef"/></linearGradient>
+ <linearGradient id="navy" x2="0" y2="1"><stop stop-color="#29465f"/><stop offset="1" stop-color="#142c43"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#173346" flood-opacity=".2"/></filter>
+</defs>
+<rect width="960" height="600" rx="28" fill="url(#bg)"/>
+<rect x="28" y="28" width="904" height="544" rx="22" fill="#fbfcf9" stroke="#b8cbd0" stroke-width="3"/>
+<path d="M50 52h860v72H50z" fill="#15364d"/>
+<text x="480" y="99" fill="#fff" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="4" text-anchor="middle">HANDOVER</text>
+<!-- bridge background -->
+<rect x="76" y="151" width="808" height="222" rx="12" fill="#a8d3df"/>
+<path d="M76 280q110-18 220 0t220 0t220 0t148 0v93H76z" fill="#3b8299"/>
+<path d="M340 151v222M620 151v222" stroke="#eaf0e9" stroke-width="10"/>
+<path d="M90 285q90-12 180 0t180 0t180 0t180 0" fill="none" stroke="#d6eff0" stroke-width="3"/>
+<!-- console -->
+<path d="M105 360h750l-30 55H135z" fill="#2b4c5e"/>
+<rect x="375" y="331" width="210" height="74" rx="7" fill="#132f43" stroke="#7799a5" stroke-width="3"/>
+<circle cx="480" cy="367" r="27" fill="#124457" stroke="#6cc4cd" stroke-width="3"/>
+<path d="M480 367l16-16M480 367l-15 10" stroke="#f1d27c" stroke-width="3"/>
+<!-- two equal-rank officers -->
+<g filter="url(#shadow)">
+ <!-- left officer -->
+ <path d="M100 542q0-91 27-126 22-27 63-27t63 27q26 34 27 126z" fill="url(#navy)"/>
+ <path d="M155 397l35 39 34-39-12-13h-45z" fill="#f3f0e6"/>
+ <path d="M176 436l14 21 14-21-14-14z" fill="#d6a94d"/>
+ <path d="M148 330q0-48 42-48t42 48l-8 53q-13 24-34 24-22 0-35-25z" fill="#bd805d"/>
+ <path d="M145 331q-8-46 42-59 51 2 51 58l-18-15-25-11-30 14-13 20z" fill="#293d50"/>
+ <path d="M140 320q7-34 47-36 39 0 51 33l-10 8q-37-18-77 0z" fill="#f2f1e9"/>
+ <path d="M143 316q43-19 90 0" fill="none" stroke="#d3a84c" stroke-width="5"/>
+ <path d="M179 352q9 5 18 0" fill="none" stroke="#673f36" stroke-width="2"/>
+ <!-- right officer, same stature and insignia -->
+ <path d="M680 542q0-91 27-126 22-27 63-27t63 27q26 34 27 126z" fill="url(#navy)"/>
+ <path d="M735 397l35 39 34-39-12-13h-45z" fill="#f3f0e6"/>
+ <path d="M756 436l14 21 14-21-14-14z" fill="#d6a94d"/>
+ <path d="M728 330q0-48 42-48t42 48l-8 53q-13 24-34 24-22 0-35-25z" fill="#bd805d"/>
+ <path d="M725 331q-8-46 42-59 51 2 51 58l-18-15-25-11-30 14-13 20z" fill="#293d50"/>
+ <path d="M720 320q7-34 47-36 39 0 51 33l-10 8q-37-18-77 0z" fill="#f2f1e9"/>
+ <path d="M723 316q43-19 90 0" fill="none" stroke="#d3a84c" stroke-width="5"/>
+ <path d="M759 352q9 5 18 0" fill="none" stroke="#673f36" stroke-width="2"/>
+</g>
+<!-- shared logbook between them -->
+<g filter="url(#shadow)">
+ <path d="M330 429q75-23 150 0v90q-75-22-150 0z" fill="#f6f0dc" stroke="#b5a77f" stroke-width="3"/>
+ <path d="M480 429q75-23 150 0v90q-75-22-150 0z" fill="#fff9e9" stroke="#b5a77f" stroke-width="3"/>
+ <path d="M480 431v87" stroke="#9f906f" stroke-width="3"/>
+ <g stroke="#a7a18e" stroke-width="2"><path d="M350 451h110M350 466h110M350 481h110M500 451h110M500 466h110M500 481h110"/></g>
+ <text x="480" y="414" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#f6f2e8">BRIDGE LOGBOOK</text>
+</g>
+<!-- exchange gesture and briefing markers -->
+<path d="M270 442q42-27 78-8l28 20" fill="none" stroke="#bd805d" stroke-width="15" stroke-linecap="round"/>
+<path d="M690 442q-42-27-78-8l-28 20" fill="none" stroke="#bd805d" stroke-width="15" stroke-linecap="round"/>
+<rect x="375" y="535" width="210" height="27" rx="13" fill="#1d6477"/>
+<text x="480" y="554" fill="#fff" font-family="Arial" font-size="13" font-weight="700" text-anchor="middle">BRIEF · CHECK · ACCEPT</text>
+</svg>
