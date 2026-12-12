@@ -183,7 +183,12 @@
     'actuator stroke test': 'assets/terms/actuator-stroke-test.svg',
     'relief pressure setting': 'assets/terms/relief-pressure-setting.svg',
     'vibration reading': 'assets/terms/vibration-reading.svg',
-    'test instrument calibration': 'assets/terms/test-instrument-calibration.svg'
+    'test instrument calibration': 'assets/terms/test-instrument-calibration.svg',
+    'piston rod': 'assets/terms/piston-rod.svg',
+    'hydraulic accumulator': 'assets/terms/hydraulic-accumulator.svg',
+    'shaft seal': 'assets/terms/shaft-seal.svg',
+    'manifold block': 'assets/terms/manifold-block.svg',
+    'burst-protection sleeve': 'assets/terms/burst-protection-sleeve.svg'
   });
 
   function normalize(value) {
