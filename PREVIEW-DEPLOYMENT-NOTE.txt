@@ -28,3 +28,11 @@ Scope and limitations:
 - The deployed snapshot contains a service worker (sw.js) that precaches the 16 course-data files, module images, scene images, and the currently listed term assets. Runtime offline behavior has not yet been verified on an Android device.
 - The current term assets include a mixture of SVG concept illustrations and a limited number of JPGs. They are not a completed set of 640 individually sourced and approved merchant-marine photographs.
 - The main branch is not part of this preview deployment and remains separate.
+
+PHOTO BATCH 01 — 2026-12-12
+- Added two original merchant-marine offshore supply vessel photographs under assets/terms/.
+- Exact vocabulary mappings: underway -> OSV Fast Giant; offshore supply vessel -> OSV Harvey Condor.
+- Both source pages identify GuavaTrain as author and CC0 1.0 as the license.
+- Source and license register: assets/terms/PHOTO-SOURCES-CC0-2026-12-12.csv.
+- Service worker cache updated to include both files for offline use.
+- Import workflow succeeded in GitHub Actions run 48996774488; deployment of this new photo batch is triggered by this documentation update.
