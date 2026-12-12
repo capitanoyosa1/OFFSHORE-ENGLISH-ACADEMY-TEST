@@ -243,7 +243,12 @@
     'abandon-ship signal': 'assets/terms/abandon-ship-signal.svg',
     'lifeboat station': 'assets/terms/lifeboat-station.svg',
     'muster point': 'assets/terms/muster-point.svg',
-    'safety announcement': 'assets/terms/safety-announcement.svg'
+    'safety announcement': 'assets/terms/safety-announcement.svg',
+    'public-address circuit': 'assets/terms/public-address-circuit.svg',
+    'alarm panel': 'assets/terms/alarm-panel.svg',
+    'announcement script': 'assets/terms/announcement-script.svg',
+    'crew accountability': 'assets/terms/crew-accountability.svg',
+    'assembly count': 'assets/terms/assembly-count.svg'
   });
 
   function normalize(value) {
