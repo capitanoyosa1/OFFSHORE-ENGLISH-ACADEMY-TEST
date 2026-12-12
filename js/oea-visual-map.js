@@ -43,7 +43,12 @@
     'outstanding item': 'assets/terms/outstanding-item.svg',
     'readiness report': 'assets/terms/readiness-report.svg',
     'work completion': 'assets/terms/work-completion.svg',
-    'defect notification': 'assets/terms/defect-notification.svg'
+    'defect notification': 'assets/terms/defect-notification.svg',
+    'clearance request': 'assets/terms/clearance-request.svg',
+    'authorization status': 'assets/terms/authorization-status.svg',
+    'permission to proceed': 'assets/terms/permission-to-proceed.svg',
+    'standby position': 'assets/terms/standby-position.svg',
+    'operational limit': 'assets/terms/operational-limit.svg'
   });
 
   function normalize(value) {
