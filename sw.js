@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-main-bubble-restore-20261212d";
+const CACHE = "oea-course-v4-semantic-visuals-20261212e";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -26,12 +26,14 @@ const MODULE_IMAGES = [
 const CORE = [
   "./", "./index.html", "./manifest.webmanifest", "./assets/cover-ship.jpg",
   "./assets/icon-192.png", "./assets/icon-512.png", "./oea-update.js",
-  "./assessment-engine.js", "./js/oea-scene-enhancer.js",
+  "./assessment-engine.js", "./js/oea-scene-enhancer.js", "./js/oea-visual-map.js",
   "./assets/assistant-radio.png", "./assets/assistant-radio-speaking.png",
   "./assets/assistant-encouraging.png", "./assets/assistant-deck.png",
   "./assets/assistant-deck-explaining.png", "./assets/assistant-deck-listening.png",
   "./assets/assistant-engine.png", "./assets/assistant-engine-thinking.png",
-  "./assets/assistant-platform.png", ...MODULE_IMAGES, ...MODULES
+  "./assets/assistant-platform.png",
+  "./assets/terms/logbook.svg", "./assets/terms/crew.svg", "./assets/terms/bollard.svg",
+  ...MODULE_IMAGES, ...MODULES
 ];
 const OPTIONAL_SCENES = [
   "./assets/bridge-navigation.jpg", "./assets/radio-vhf.jpg",
