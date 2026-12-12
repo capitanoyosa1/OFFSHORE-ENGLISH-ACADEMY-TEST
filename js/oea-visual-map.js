@@ -98,7 +98,12 @@
     'damaged insulation': 'assets/terms/damaged-insulation.svg',
     'oil-contaminated deck': 'assets/terms/oil-contaminated-deck.svg',
     'restricted access': 'assets/terms/restricted-access.svg',
-    'deficient lighting': 'assets/terms/deficient-lighting.svg'
+    'deficient lighting': 'assets/terms/deficient-lighting.svg',
+    'task allocation': 'assets/terms/task-allocation.svg',
+    'work sequence': 'assets/terms/work-sequence.svg',
+    'radio check': 'assets/terms/radio-check.svg',
+    'handover point': 'assets/terms/handover-point.svg',
+    'cross-check': 'assets/terms/cross-check.svg'
   });
 
   function normalize(value) {
