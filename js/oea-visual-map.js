@@ -123,7 +123,12 @@
     'weather operating window': 'assets/terms/weather-operating-window.svg',
     'sea-state limit': 'assets/terms/sea-state-limit.svg',
     'backload manifest': 'assets/terms/backload-manifest.svg',
-    'offloading sequence': 'assets/terms/offloading-sequence.svg'
+    'offloading sequence': 'assets/terms/offloading-sequence.svg',
+    'supply base': 'assets/terms/supply-base.svg',
+    'deck cargo list': 'assets/terms/deck-cargo-list.svg',
+    'personnel transfer': 'assets/terms/personnel-transfer.svg',
+    'cargo tally': 'assets/terms/cargo-tally.svg',
+    'platform reference point': 'assets/terms/platform-reference-point.svg'
   });
 
   function normalize(value) {
