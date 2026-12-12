@@ -1,5 +1,5 @@
 /* OEA V4 — semantic visual routing for vocabulary and lesson audio.
-   Exact term images take priority; fallback images are selected by maritime subject area.
+   Exact term images only; never substitute a generic area image for a named vocabulary term.
    The original main branch is untouched. */
 (() => {
   'use strict';
@@ -9,9 +9,25 @@
   // Exact vocabulary visuals: original offline diagrams, not generic scene substitutes.
   // Add mappings only when the visual directly teaches the named term.
   const TERM_IMAGES = Object.freeze({
+    'watch': 'assets/terms/watch.svg',
+    'handover': 'assets/terms/handover.svg',
+    'logbook': 'assets/terms/logbook.svg',
+    'briefing': 'assets/terms/briefing.svg',
+    'update': 'assets/terms/update.svg',
+    'permission': 'assets/terms/permission.svg',
+    'instruction': 'assets/terms/instruction.svg',
+    'report': 'assets/terms/report.svg',
+    'status': 'assets/terms/status.svg',
+    'delay': 'assets/terms/delay.svg',
+    'condition': 'assets/terms/condition.svg',
+    'confirm': 'assets/terms/confirm.svg',
+    'available': 'assets/terms/available.svg',
+    'proceed': 'assets/terms/proceed.svg',
+    'underway': 'assets/terms/underway.svg',
     'crew rank': 'assets/terms/crew-rank-officers.jpg',
-    'crew complement': 'assets/terms/crew-complement.svg',
     'department assignment': 'assets/terms/department-assignment.svg',
+    'crew complement': 'assets/terms/crew-complement.svg',
+    'vessel call sign': 'assets/terms/vessel-call-sign.svg',
     'reporting line': 'assets/terms/reporting-line.svg'
   });
 
