@@ -7,6 +7,7 @@
 
   const TERM_IMAGES = {
     'logbook':'assets/terms/logbook.svg',
+    'longbook':'assets/terms/logbook.svg',
     'bridge logbook':'assets/terms/logbook.svg',
     'night order book':'assets/terms/logbook.svg',
     'deck logbook':'assets/terms/logbook.svg',
@@ -16,7 +17,18 @@
     'crew list':'assets/terms/crew.svg',
     'crew rank':'assets/terms/crew.svg',
     'bollard':'assets/terms/bollard.svg',
-    'mooring bollard':'assets/terms/bollard.svg'
+    'mooring bollard':'assets/terms/bollard.svg',
+    'report':'assets/terms/document.svg',
+    'checklist':'assets/terms/document.svg',
+    'permit':'assets/terms/document.svg',
+    'certificate':'assets/terms/document.svg',
+    'manifest':'assets/terms/document.svg',
+    'invoice':'assets/terms/document.svg',
+    'packing list':'assets/terms/document.svg',
+    'delivery note':'assets/terms/document.svg',
+    'work completion certificate':'assets/terms/document.svg',
+    'inspection report':'assets/terms/document.svg',
+    'station bill':'assets/terms/document.svg'
   };
 
   const TERM_GROUPS = [
