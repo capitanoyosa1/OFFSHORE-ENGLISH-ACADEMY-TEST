@@ -71,7 +71,17 @@
       if (src !== lastSrc || modeChanged) {
         lastSrc = src;
         if (mode === 'term') {
-          img.onerror = () => { img.onerror = null; img.style.visibility = 'hidden'; };
+          img.onerror = () => {
+            img.onerror = null;
+            const instructor = document.getElementById('oeaAssistantImage');
+            if (instructor && instructor.src) {
+              img.src = instructor.src;
+              img.alt = 'Virtual maritime English instructor';
+            } else {
+              img.alt = 'Maritime term context image';
+            }
+            img.style.visibility = 'visible';
+          };
           img.onload = () => { img.style.visibility = 'visible'; };
           img.src = src;
           img.alt = 'Maritime term context image';
