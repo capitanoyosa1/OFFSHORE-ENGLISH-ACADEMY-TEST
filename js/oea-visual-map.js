@@ -309,6 +309,11 @@
     'initial notification': 'assets/terms/initial-notification.svg',
     'situation update': 'assets/terms/situation-update.svg',
     'assistance request': 'assets/terms/assistance-request.svg'
+    'safe working load': 'assets/terms/safe-working-load.svg',
+    'lifting plan': 'assets/terms/lifting-plan.svg',
+    'sling certificate': 'assets/terms/sling-certificate.svg',
+    'shackle pin': 'assets/terms/shackle-pin.svg',
+    'hook latch': 'assets/terms/hook-latch.svg'
   });
 
   function normalize(value) {
