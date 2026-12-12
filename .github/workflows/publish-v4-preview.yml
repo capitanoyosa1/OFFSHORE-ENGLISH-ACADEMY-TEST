@@ -21,13 +21,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Check out the audited application branch
+      - name: Check out the V4 test application
         uses: actions/checkout@v4
         with:
-          repository: capitanoyosa1/OFFSHORE-ENGLISH-ACADEMY
-          ref: v4-audit-repair-2026-12-11
           path: site
-          persist-credentials: false
 
       - name: Validate application JavaScript
         run: |
@@ -39,9 +36,9 @@ jobs:
           import re
           from pathlib import Path
           html = Path("site/index.html").read_text(encoding="utf-8")
-          blocks = re.findall(r"<script\\b([^>]*)>([\\s\\S]*?)</script>", html, re.I)
+          blocks = re.findall(r"<script\b([^>]*)>([\s\S]*?)</script>", html, re.I)
           for i, (attrs, code) in enumerate(blocks):
-              if re.search(r"\\bsrc\\s*=", attrs, re.I) or not code.strip():
+              if re.search(r"\bsrc\s*=", attrs, re.I) or not code.strip():
                   continue
               Path(f"/tmp/oea-inline-{i}.js").write_text(code, encoding="utf-8")
           PY
