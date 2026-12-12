@@ -27,6 +27,7 @@
     'offshore supply vessel': 'assets/terms/offshore-supply-vessel-harvey-condor.jpg',
     'dynamic positioning': 'assets/terms/dp-vessel-hos-black-rock.jpg',
     'maneuvering': 'assets/terms/maneuvering-c-rambler.jpg',
+    'entering port': 'assets/terms/entering-port-avery-island.jpg',
     'crew rank': 'assets/terms/crew-rank-officers.jpg',
     'department assignment': 'assets/terms/department-assignment.svg',
     'crew complement': 'assets/terms/crew-complement.svg',
