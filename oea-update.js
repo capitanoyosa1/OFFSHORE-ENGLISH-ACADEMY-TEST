@@ -48,6 +48,24 @@ function addCSS(){
  .oea-exit-row{display:flex;justify-content:flex-end;margin:8px 0}
  .oea-exit{background:#a72a2a!important;border:1px solid #ef9b9b!important;color:white!important}
 
+
+ .oea-session-quick-button{position:fixed;left:12px;bottom:14px;z-index:99990;background:#183d56;color:#fff;border:1px solid #7895a8;border-radius:999px;padding:9px 13px;font-weight:900;box-shadow:0 4px 14px #0018;cursor:pointer}
+ .oea-session-panel{position:fixed;left:10px;bottom:62px;z-index:99991;width:min(330px,calc(100vw - 20px));background:#102d43;color:#fff;border:1px solid #55758a;border-radius:14px;padding:12px;box-shadow:0 8px 24px #001a}
+ .oea-session-panel.hidden{display:none!important}
+ .oea-session-head{display:flex;justify-content:space-between;align-items:center;color:#e6b85c}
+ .oea-session-head button{background:#183d56;color:#fff;border:1px solid #66879a;border-radius:7px;padding:5px 9px}
+ .oea-session-panel p,.oea-session-panel small{font-size:12px;color:#c6d9e4;line-height:1.45}
+ .oea-session-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0}
+ .oea-session-actions button,.oea-session-restart{background:#e6b85c;color:#102131;border:0;border-radius:8px;padding:9px 5px;font-size:11px;font-weight:900}
+ .oea-session-panel label{display:block;font-size:12px;margin:8px 0 4px}
+ .oea-session-panel select{width:100%;padding:9px;border-radius:7px;background:#fff;color:#142536}
+ .oea-session-restart{width:100%;margin:8px 0}
+ .oea-session-notice{position:fixed;left:50%;bottom:68px;transform:translateX(-50%);z-index:100000;background:#102d43;color:#fff;border:1px solid #e6b85c;border-radius:9px;padding:10px 13px;max-width:90vw;font-size:12px;opacity:0;pointer-events:none;transition:opacity .15s}
+ .oea-session-notice.show{opacity:1}
+ #oeaPauseCover{position:fixed;inset:0;z-index:100001;background:#061321ee;display:flex;align-items:center;justify-content:center;padding:18px}
+ #oeaPauseCover section{background:#102d43;color:#fff;border:1px solid #e6b85c;border-radius:14px;padding:22px;text-align:center;max-width:340px}
+ #oeaPauseCover h2{color:#e6b85c}
+ #oeaPauseCover button{background:#e6b85c;color:#102131;border:0;border-radius:8px;padding:12px;font-weight:900}
  .oea-ship-quick-button{position:fixed;right:12px;top:76px;z-index:99990;background:#e6b85c;color:#102131;border:2px solid #f5d48d;border-radius:999px;padding:9px 13px;font-weight:900;box-shadow:0 4px 14px #0018;cursor:pointer}
  .oea-ship-quick-overlay{position:fixed;inset:0;z-index:99995;background:#03101ddd;display:flex;align-items:center;justify-content:center;padding:12px}
  .oea-ship-quick-overlay.hidden{display:none!important}
@@ -286,8 +304,97 @@ function renderShipQuickView(){
  <p class="muted">Overall course progress: ${progress}% · Your current lesson or exam remains open behind this panel.</p>`;
 }
 
+
+const OEA_SESSION_KEY='oea_session_checkpoint_v1';
+function currentSessionKey(){
+ const lesson=COURSE_MODULES?.[mi]?.lessons?.[li];
+ return lesson?mi+'-'+lesson.id:null;
+}
+function readSessionStore(){try{const v=JSON.parse(localStorage.getItem(OEA_SESSION_KEY)||'{}');return v&&typeof v==='object'&&!Array.isArray(v)?v:{}}catch(_){return {}}}
+function captureSession(){
+ const key=currentSessionKey();if(!key)return null;
+ const fields=[...document.querySelectorAll('#lesson input, #lesson textarea, #lesson select')].map((el,i)=>({id:el.id||'',name:el.name||'',type:el.type||el.tagName.toLowerCase(),value:el.value,checked:!!el.checked,index:i}));
+ return {key,mi,li,activeTab:document.querySelector('.tab.active')?.dataset.tab||'vocab',examActive:!!document.querySelector('#examContent')?.children.length,fields,savedAt:new Date().toISOString()};
+}
+function saveCurrentCheckpoint(showMessage=true){
+ const snapshot=captureSession();if(!snapshot){if(showMessage)alert('Open a lesson before saving your study progress.');return false;}
+ try{const all=readSessionStore();all[snapshot.key]=snapshot;localStorage.setItem(OEA_SESSION_KEY,JSON.stringify(all));if(showMessage)sessionNotice('Progress saved on this device. You can continue online or offline.');return true;}
+ catch(_){if(showMessage)sessionNotice('Could not save. Check available storage on this device.');return false;}
+}
+function sessionNotice(message){
+ let n=$('#oeaSessionNotice');if(!n){n=document.createElement('div');n.id='oeaSessionNotice';n.className='oea-session-notice';document.body.appendChild(n);}
+ n.textContent=message;n.classList.add('show');clearTimeout(window.oeaSessionNoticeTimer);window.oeaSessionNoticeTimer=setTimeout(()=>n.classList.remove('show'),2600);
+}
+function restoreCurrentCheckpoint(){
+ const key=currentSessionKey(),snap=readSessionStore()[key];if(!snap)return false;
+ if(snap.examActive&&!document.querySelector('#examContent')?.children.length){sessionNotice('An unfinished exam is saved. Press CONTINUE to reopen it.');return true;}
+ if(snap.activeTab&&typeof window.switchTab==='function')window.switchTab(snap.activeTab);
+ snap.fields.forEach(item=>{
+  let el=item.id?document.getElementById(item.id):null;
+  if(!el&&item.name){const candidates=[...document.querySelectorAll('#lesson [name]')].filter(x=>x.name===item.name);el=candidates.find(x=>x.type==='radio'&&x.value===item.value)||candidates[item.index]||null;}
+  if(!el)return;
+  if(el.type==='radio'||el.type==='checkbox')el.checked=!!item.checked;
+  else if('value'in el)el.value=item.value??'';
+ });
+ if(snap.activeTab){const tab=document.querySelector('[data-tab="'+CSS.escape(snap.activeTab)+'"]');tab?.click();}
+ return true;
+}
+function resumeSavedSession(){
+ const key=currentSessionKey(),snap=readSessionStore()[key];if(!snap){sessionNotice('There is no saved activity for this lesson yet.');return;}
+ if(snap.examActive&&!document.querySelector('#examContent')?.children.length){
+  if(typeof startComprehensiveExam==='function')startComprehensiveExam();
+  setTimeout(()=>{restoreCurrentCheckpoint();sessionNotice('Saved exam restored. Continue where you stopped.');},80);
+ }else{restoreCurrentCheckpoint();sessionNotice('Saved activity restored.');}
+ $('#oeaSessionPanel')?.classList.add('hidden');
+}
+function restartSessionScope(){
+ const scope=$('#oeaRestartScope')?.value||'section',key=currentSessionKey(),all=readSessionStore();
+ if(!key){sessionNotice('Open a lesson before restarting an activity.');return;}
+ const names={section:'the current section',exam:'the current exam',lesson:'this lesson activity',module:'all saved activities in this module'};
+ if(!confirm('Restart '+(names[scope]||'this activity')+'? Unsaved answers will be cleared. Earned points, ship parts and completed lessons will be preserved.'))return;
+ if(scope==='module'){
+  COURSE_MODULES[mi].lessons.forEach(l=>delete all[mi+'-'+l.id]);
+  document.querySelectorAll('#lesson input,#lesson textarea,#lesson select').forEach(el=>{if(el.type==='radio'||el.type==='checkbox')el.checked=false;else if('value'in el)el.value='';});
+ }else if(scope==='lesson'){
+  delete all[key];document.querySelectorAll('#lesson input,#lesson textarea,#lesson select').forEach(el=>{if(el.type==='radio'||el.type==='checkbox')el.checked=false;else if('value'in el)el.value='';});
+ }else if(scope==='exam'){
+  const exam=$('#examContent');if(exam){exam.replaceChildren();delete exam.dataset.oeaExit;}
+  if(typeof currentExamData!=='undefined')currentExamData=null;window.currentExamData=null;
+  if(typeof examMode!=='undefined')examMode=false;
+  delete all[key];
+ }else{
+  const active=document.querySelector('#lesson .content.active');
+  if(active)active.querySelectorAll('input,textarea,select').forEach(el=>{if(el.type==='radio'||el.type==='checkbox')el.checked=false;else if('value'in el)el.value='';});
+  const snap=all[key];if(snap)snap.fields=snap.fields.filter(item=>{const activeNames=[...document.querySelectorAll('#lesson .content.active [name],#lesson .content.active [id]')].map(el=>el.name||el.id);return !activeNames.includes(item.name)&&!activeNames.includes(item.id);});
+  all[key]=snap||captureSession();
+ }
+ try{localStorage.setItem(OEA_SESSION_KEY,JSON.stringify(all));}catch(_){}
+ if(scope==='exam'){$('#tabs')?.classList.remove('hidden');$('.translation-tools')?.classList.remove('hidden');$('.audio-tools')?.classList.remove('hidden');$('#completionPanel')?.classList.remove('hidden');}
+ sessionNotice('Activity restarted. Your earned achievements remain safe.');
+ $('#oeaSessionPanel')?.classList.add('hidden');
+}
+function addSessionControls(){
+ if($('#oeaSessionQuickButton'))return;
+ const button=document.createElement('button');button.id='oeaSessionQuickButton';button.type='button';button.className='oea-session-quick-button';button.textContent='💾 SAVE';
+ const panel=document.createElement('section');panel.id='oeaSessionPanel';panel.className='oea-session-panel hidden';
+ panel.innerHTML='<div class="oea-session-head"><b>STUDY SESSION</b><button type="button" id="oeaSessionClose" aria-label="Close session controls">✕</button></div><p>Save your answers and return to the same point later, even without internet.</p><div class="oea-session-actions"><button type="button" id="oeaSessionSave">SAVE PROGRESS</button><button type="button" id="oeaSessionPause">PAUSE</button><button type="button" id="oeaSessionContinue">CONTINUE</button></div><label for="oeaRestartScope">Restart</label><select id="oeaRestartScope"><option value="section">Current section</option><option value="exam">Current exam</option><option value="lesson">Current lesson activity</option><option value="module">All saved activities in this module</option></select><button type="button" id="oeaSessionRestart" class="oea-session-restart">RESTART SELECTED</button><small>Restarting activities does not erase earned points, ship parts or completed lessons.</small>';
+ document.body.append(button,panel);
+ button.addEventListener('click',()=>panel.classList.toggle('hidden'));
+ $('#oeaSessionClose').addEventListener('click',()=>panel.classList.add('hidden'));
+ $('#oeaSessionSave').addEventListener('click',()=>saveCurrentCheckpoint(true));
+ $('#oeaSessionPause').addEventListener('click',()=>{saveCurrentCheckpoint(false);if('speechSynthesis'in window)speechSynthesis.pause();$('#oeaPauseCover')?.remove();const cover=document.createElement('div');cover.id='oeaPauseCover';cover.innerHTML='<section><h2>SESSION PAUSED</h2><p>Your progress has been saved on this device.</p><button type="button" id="oeaPauseContinue">CONTINUE STUDYING</button></section>';document.body.appendChild(cover);$('#oeaSessionPanel').classList.add('hidden');$('#oeaPauseContinue').addEventListener('click',()=>{cover.remove();if('speechSynthesis'in window)speechSynthesis.resume();resumeSavedSession();});});
+ $('#oeaSessionContinue').addEventListener('click',resumeSavedSession);
+ $('#oeaSessionRestart').addEventListener('click',restartSessionScope);
+ document.addEventListener('input',e=>{if(e.target.closest('#lesson'))saveCurrentCheckpoint(false);});
+ document.addEventListener('change',e=>{if(e.target.closest('#lesson'))saveCurrentCheckpoint(false);});
+ document.addEventListener('click',e=>{if(e.target.closest('[data-l]')||e.target.closest('[data-show]'))saveCurrentCheckpoint(false);},true);
+ window.addEventListener('beforeunload',()=>saveCurrentCheckpoint(false));
+ const lessonRoot=$('#lesson');
+ if(lessonRoot){const observer=new MutationObserver(()=>{if(!lessonRoot.classList.contains('hidden')){const snap=readSessionStore()[currentSessionKey()];if(snap&&!lessonRoot.dataset.oeaRestored){lessonRoot.dataset.oeaRestored='1';setTimeout(()=>restoreCurrentCheckpoint(),100);}}else lessonRoot.dataset.oeaRestored='';});observer.observe(lessonRoot,{attributes:true,attributeFilter:['class']});}
+}
+
 function checkAndRefresh(){
- addCSS();renderShip();awardParts();addShipQuickAccess();addAssistant();updateAssistant();installModuleLocks();installLessonLock();installTranslationParagraphs();installExamExit();installCompletionMessage();installRankObserver();
+ addCSS();renderShip();awardParts();addShipQuickAccess();addSessionControls();addAssistant();updateAssistant();installModuleLocks();installLessonLock();installTranslationParagraphs();installExamExit();installCompletionMessage();installRankObserver();
 }
 document.addEventListener('click',e=>{
  const tappedTerm=e.target.closest('.tap-word[data-word]');if(tappedTerm){window.oeaTermPlayback=true;window.oeaShowSpeakingBubble?.(tappedTerm.dataset.word,true);}
