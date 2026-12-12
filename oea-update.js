@@ -326,19 +326,20 @@ function sessionNotice(message){
  let n=$('#oeaSessionNotice');if(!n){n=document.createElement('div');n.id='oeaSessionNotice';n.className='oea-session-notice';document.body.appendChild(n);}
  n.textContent=message;n.classList.add('show');clearTimeout(window.oeaSessionNoticeTimer);window.oeaSessionNoticeTimer=setTimeout(()=>n.classList.remove('show'),2600);
 }
+function restoreSessionField(item){
+ let el=item.id?document.getElementById(item.id):null;
+ if(!el&&item.name){const candidates=[...document.querySelectorAll('#lesson [name]')].filter(x=>x.name===item.name);el=candidates.find(x=>x.type==='radio'&&x.value===item.value)||candidates[item.index]||null;}
+ if(!el)return;
+ if(el.type==='radio'||el.type==='checkbox')el.checked=!!item.checked;
+ else if('value'in el)el.value=item.value??'';
+}
 function restoreCurrentCheckpoint(){
  const key=currentSessionKey(),snap=readSessionStore()[key];if(!snap)return false;
  const examOpen=!!document.querySelector('#examContent')?.children.length;
  if(snap.examDraft?.length&&!examOpen){snap.fields.filter(x=>x.container!=='exam').forEach(item=>restoreSessionField(item));sessionNotice('An unfinished exam is saved. Press CONTINUE to reopen it.');return true;}
  if(snap.activeTab&&typeof window.switchTab==='function')window.switchTab(snap.activeTab);
  const fields=examOpen?[...snap.fields.filter(x=>x.container!=='exam'),...(snap.examDraft||snap.fields.filter(x=>x.container==='exam'))]:snap.fields.filter(x=>x.container!=='exam');
- fields.forEach(item=>{
-  let el=item.id?document.getElementById(item.id):null;
-  if(!el&&item.name){const candidates=[...document.querySelectorAll('#lesson [name]')].filter(x=>x.name===item.name);el=candidates.find(x=>x.type==='radio'&&x.value===item.value)||candidates[item.index]||null;}
-  if(!el)return;
-  if(el.type==='radio'||el.type==='checkbox')el.checked=!!item.checked;
-  else if('value'in el)el.value=item.value??'';
- });
+ fields.forEach(restoreSessionField);
  if(snap.activeTab){const tab=document.querySelector('[data-tab="'+CSS.escape(snap.activeTab)+'"]');tab?.click();}
  return true;
 }
