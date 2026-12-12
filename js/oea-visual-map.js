@@ -223,7 +223,12 @@
     'email subject line': 'assets/terms/email-subject-line.svg',
     'carbon copy recipient': 'assets/terms/carbon-copy-recipient.svg',
     'acknowledgement of receipt': 'assets/terms/acknowledgement-of-receipt.svg',
-    'supporting documentation': 'assets/terms/supporting-documentation.svg'
+    'supporting documentation': 'assets/terms/supporting-documentation.svg',
+    'freight forwarder': 'assets/terms/freight-forwarder.svg',
+    'delivery discrepancy': 'assets/terms/delivery-discrepancy.svg',
+    'consignment tracking': 'assets/terms/consignment-tracking.svg',
+    'vendor lead time': 'assets/terms/vendor-lead-time.svg',
+    'technical submittal': 'assets/terms/technical-submittal.svg'
   });
 
   function normalize(value) {
