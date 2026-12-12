@@ -103,7 +103,12 @@
     'work sequence': 'assets/terms/work-sequence.svg',
     'radio check': 'assets/terms/radio-check.svg',
     'handover point': 'assets/terms/handover-point.svg',
-    'cross-check': 'assets/terms/cross-check.svg'
+    'cross-check': 'assets/terms/cross-check.svg',
+    'banksman': 'assets/terms/banksman.svg',
+    'hand signal': 'assets/terms/hand-signal.svg',
+    'tool tether': 'assets/terms/tool-tether.svg',
+    'pinch point': 'assets/terms/pinch-point.svg',
+    'worksite barricade': 'assets/terms/worksite-barricade.svg'
   });
 
   function normalize(value) {
