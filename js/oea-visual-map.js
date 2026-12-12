@@ -83,7 +83,12 @@
     'stop-work authority': 'assets/terms/stop-work-authority.svg',
     'line of fire': 'assets/terms/line-of-fire.svg',
     'dropped-object risk': 'assets/terms/dropped-object-risk.svg',
-    'manual handling': 'assets/terms/manual-handling.svg'
+    'manual handling': 'assets/terms/manual-handling.svg',
+    'task sequence': 'assets/terms/task-sequence.svg',
+    'toolbox record': 'assets/terms/toolbox-record.svg',
+    'supervisor check': 'assets/terms/supervisor-check.svg',
+    'worksite handover': 'assets/terms/worksite-handover.svg',
+    'corrective instruction': 'assets/terms/corrective-instruction.svg'
   });
 
   function normalize(value) {
