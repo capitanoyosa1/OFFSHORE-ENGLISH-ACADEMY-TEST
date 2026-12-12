@@ -228,7 +228,12 @@
     'delivery discrepancy': 'assets/terms/delivery-discrepancy.svg',
     'consignment tracking': 'assets/terms/consignment-tracking.svg',
     'vendor lead time': 'assets/terms/vendor-lead-time.svg',
-    'technical submittal': 'assets/terms/technical-submittal.svg'
+    'technical submittal': 'assets/terms/technical-submittal.svg',
+    'pa system': 'assets/terms/pa-system.svg',
+    'deck loudspeaker': 'assets/terms/deck-loudspeaker.svg',
+    'general emergency alarm': 'assets/terms/general-emergency-alarm.svg',
+    'muster list': 'assets/terms/muster-list.svg',
+    'assembly station': 'assets/terms/assembly-station.svg'
   });
 
   function normalize(value) {
