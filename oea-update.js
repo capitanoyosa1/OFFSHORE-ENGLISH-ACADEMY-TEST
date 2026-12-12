@@ -174,7 +174,7 @@ function addAssistant(){
  const bubble=document.createElement('aside');bubble.id='oeaSpeakingBubble';bubble.className='oea-speaking-bubble';bubble.innerHTML='<img src="assets/bridge-navigation.jpg" alt="Maritime training scene"><div><b>LISTEN AND REPEAT</b><span></span></div>';document.body.appendChild(bubble);
 }
 window.oeaTermPlayback=false;
-window.oeaShowSpeakingBubble=function(text,termMode){const bubble=$('#oeaSpeakingBubble');if(!bubble)return;bubble.classList.toggle('term-mode',!!termMode);const image=bubble.querySelector('img');const assistantImage=$('#oeaAssistantImage');if(!termMode&&image&&assistantImage){image.src=assistantImage.src;image.alt='Virtual maritime English instructor';}bubble.querySelector('span').textContent=String(text||'').slice(0,420);bubble.classList.add('show');const assistant=$('#oeaAssistant');if(assistant)assistant.classList.toggle('hidden',!!termMode);};
+window.oeaShowSpeakingBubble=function(text,termMode){const bubble=$('#oeaSpeakingBubble');if(!bubble)return;bubble.classList.toggle('term-mode',!!termMode);const image=bubble.querySelector('img');const assistantImage=$('#oeaAssistantImage');if(!termMode&&image&&assistantImage){if(image.getAttribute('src')!==assistantImage.getAttribute('src'))image.src=assistantImage.src;image.alt='Virtual maritime English instructor';}bubble.querySelector('span').textContent=String(text||'').slice(0,420);bubble.classList.add('show');const assistant=$('#oeaAssistant');if(assistant)assistant.classList.toggle('hidden',!!termMode);};
 window.oeaHideSpeakingBubble=function(){const bubble=$('#oeaSpeakingBubble');if(bubble){bubble.classList.remove('show');bubble.style.backgroundImage='';}const assistant=$('#oeaAssistant');if(assistant)assistant.classList.remove('hidden');};
 function scene(){
  const text=(($('#lessonTitle')?.textContent||'')+' '+($('#lessonModule')?.textContent||'')+' '+($('.tab.active')?.textContent||'')).toLowerCase();
@@ -187,7 +187,7 @@ function updateAssistant(status='Ready. Listen, repeat and practise your maritim
  const box=$('#oeaAssistant');if(!box)return;
  const s=scene(),files=scenes[s],img=$('#oeaAssistantImage');
  const index=Math.max(0,Math.min(files.length-1,Number(pose)||0));
- if(img){img.src=files[index]||files[0];img.dataset.pose=String(index);}
+ if(img){const next=files[index]||files[0];if(img.getAttribute('src')!==next)img.src=next;img.dataset.pose=String(index);}
  const label={bridge:'Bridge · VHF communication',deck:'Main deck · Cargo and safety',engine:'Engine room · Machinery and maintenance',platform:'Offshore platform · Operations'}[s];
  if($('#oeaAssistantScene'))$('#oeaAssistantScene').textContent=label;
  if($('#oeaAssistantStatus'))$('#oeaAssistantStatus').textContent=status;

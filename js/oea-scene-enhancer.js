@@ -52,7 +52,7 @@
     // Deterministic: the same phrase/lesson always resolves to the same subject image.
     const phraseMatch = SCENES.find(scene => scene.re.test(phrase));
     const lessonMatch = SCENES.find(scene => scene.re.test(lesson));
-    return (phraseMatch || lessonMatch || null)?.src || '';
+    return (phraseMatch || lessonMatch || SCENES.find(scene => scene.id === 'bridge'))?.src || 'assets/bridge-navigation.jpg';
   }
   function applyScene() {
     addDisplayRules();
@@ -78,7 +78,7 @@
       const instructor = document.getElementById('oeaAssistantImage');
       if (instructor && img.getAttribute('src') !== instructor.getAttribute('src')) img.src = instructor.src;
       const lesson = getLessonText();
-      const backdrop = visual.sceneSrc || chooseScene(lesson, phrase);
+      const backdrop = visual.sceneSrc || chooseScene(lesson, phrase) || 'assets/bridge-navigation.jpg';
       bubble.style.backgroundImage = 'linear-gradient(rgba(7,24,39,.28),rgba(7,24,39,.58)),url("' + backdrop + '")';
       bubble.style.backgroundSize = 'cover';
       bubble.style.backgroundPosition = 'center';
@@ -89,7 +89,7 @@
     }
     bubble.style.backgroundImage = '';
     const lesson = getLessonText();
-    const src = visual.sceneSrc || chooseScene(lesson, phrase);
+    const src = visual.sceneSrc || chooseScene(lesson, phrase) || 'assets/bridge-navigation.jpg';
     lastPhrase = phrase;
     pendingClick = false;
     if (!src) { img.removeAttribute('src'); img.style.display = 'none'; return; }
