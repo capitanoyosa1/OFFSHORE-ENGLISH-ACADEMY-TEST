@@ -53,7 +53,12 @@
     'conning officer': 'assets/terms/conning-officer.svg',
     'rudder angle indicator': 'assets/terms/rudder-angle-indicator.svg',
     'engine telegraph': 'assets/terms/engine-telegraph.svg',
-    'steering gear alarm': 'assets/terms/steering-gear-alarm.svg'
+    'steering gear alarm': 'assets/terms/steering-gear-alarm.svg',
+    'intermittent fault': 'assets/terms/intermittent-fault.svg',
+    'alarm acknowledgement': 'assets/terms/alarm-acknowledgement.svg',
+    'defective repeater': 'assets/terms/defective-repeater.svg',
+    'signal loss': 'assets/terms/signal-loss.svg',
+    'backup circuit': 'assets/terms/backup-circuit.svg'
   });
 
   function normalize(value) {
