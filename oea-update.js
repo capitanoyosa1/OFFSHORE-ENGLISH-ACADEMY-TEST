@@ -369,7 +369,7 @@ function restartSessionScope(){
  }else{
   const active=document.querySelector('#lesson .content.active');
   if(active)active.querySelectorAll('input,textarea,select').forEach(el=>{if(el.type==='radio'||el.type==='checkbox')el.checked=false;else if('value'in el)el.value='';});
-  const snap=all[key];if(snap)snap.fields=snap.fields.filter(item=>{const activeNames=[...document.querySelectorAll('#lesson .content.active [name],#lesson .content.active [id]')].map(el=>el.name||el.id);return !activeNames.includes(item.name)&&!activeNames.includes(item.id);});
+  const snap=all[key];if(snap){const activeNames=[...document.querySelectorAll('#lesson .content.active [name],#lesson .content.active [id]')].map(el=>el.name||el.id);snap.fields=snap.fields.filter(item=>!activeNames.includes(item.name)&&!activeNames.includes(item.id));if(active?.id==='c-exam'){delete snap.examDraft;snap.examActive=false;}}
   all[key]=snap||captureSession();
  }
  try{localStorage.setItem(OEA_SESSION_KEY,JSON.stringify(all));}catch(_){}
