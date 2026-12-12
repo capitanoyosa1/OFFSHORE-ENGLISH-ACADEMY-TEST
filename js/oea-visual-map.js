@@ -78,7 +78,12 @@
     'hard hat': 'assets/terms/hard-hat.svg',
     'protective gloves': 'assets/terms/protective-gloves.svg',
     'safety footwear': 'assets/terms/safety-footwear.svg',
-    'eye protection': 'assets/terms/eye-protection.svg'
+    'eye protection': 'assets/terms/eye-protection.svg',
+    'exclusion zone': 'assets/terms/exclusion-zone.svg',
+    'stop-work authority': 'assets/terms/stop-work-authority.svg',
+    'line of fire': 'assets/terms/line-of-fire.svg',
+    'dropped-object risk': 'assets/terms/dropped-object-risk.svg',
+    'manual handling': 'assets/terms/manual-handling.svg'
   });
 
   function normalize(value) {
