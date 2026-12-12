@@ -143,7 +143,12 @@
     'approach suspension': 'assets/terms/approach-suspension.svg',
     'stand-off distance': 'assets/terms/stand-off-distance.svg',
     'manoeuvring clearance': 'assets/terms/manoeuvring-clearance.svg',
-    'transfer readiness': 'assets/terms/transfer-readiness.svg'
+    'transfer readiness': 'assets/terms/transfer-readiness.svg',
+    'platform access permit': 'assets/terms/platform-access-permit.svg',
+    'radio check protocol': 'assets/terms/radio-check-protocol.svg',
+    'hose pressure test': 'assets/terms/hose-pressure-test.svg',
+    'transfer checklist': 'assets/terms/transfer-checklist.svg',
+    'cargo receipt': 'assets/terms/cargo-receipt.svg'
   });
 
   function normalize(value) {
