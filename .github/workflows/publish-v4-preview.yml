@@ -1,0 +1,44 @@
+name: Publish Offshore English Academy V4 preview
+
+on:
+  push:
+    branches:
+      - v4-preview-staging-2026-12-12
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-preview
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the audited application branch
+        uses: actions/checkout@v4
+        with:
+          repository: capitanoyosa1/OFFSHORE-ENGLISH-ACADEMY
+          ref: v4-audit-repair-2026-12-11
+          path: site
+          persist-credentials: false
+
+      - name: Configure GitHub Pages for the test repository
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload the complete application
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Publish the preview
+        id: deployment
+        uses: actions/deploy-pages@v4
