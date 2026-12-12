@@ -29,6 +29,24 @@ jobs:
           path: site
           persist-credentials: false
 
+      - name: Validate application JavaScript
+        run: |
+          node --check site/oea-update.js
+          node --check site/js/oea-scene-enhancer.js
+          node --check site/assessment-engine.js
+          for file in site/course-data*.js; do node --check "$file"; done
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          html = Path("site/index.html").read_text(encoding="utf-8")
+          blocks = re.findall(r"<script\\b([^>]*)>([\\s\\S]*?)</script>", html, re.I)
+          for i, (attrs, code) in enumerate(blocks):
+              if re.search(r"\\bsrc\\s*=", attrs, re.I) or not code.strip():
+                  continue
+              Path(f"/tmp/oea-inline-{i}.js").write_text(code, encoding="utf-8")
+          PY
+          for file in /tmp/oea-inline-*.js; do node --check "$file"; done
+
       - name: Configure GitHub Pages for the test repository
         uses: actions/configure-pages@v5
           
