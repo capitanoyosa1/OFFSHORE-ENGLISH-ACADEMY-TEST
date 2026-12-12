@@ -320,7 +320,7 @@ function captureSession(){
 }
 function saveCurrentCheckpoint(showMessage=true){
  const snapshot=captureSession();if(!snapshot){if(showMessage)alert('Open a lesson before saving your study progress.');return false;}
- try{const all=readSessionStore(),previous=all[snapshot.key]||{};if(snapshot.examCompleted){delete previous.examDraft;}else if(snapshot.examActive){snapshot.examDraft=snapshot.fields.filter(x=>x.container==='exam');}else if(Array.isArray(previous.examDraft)&&previous.examDraft.length){snapshot.examDraft=previous.examDraft;}snapshot.examActive=Array.isArray(snapshot.examDraft)&&snapshot.examDraft.length>0;all[snapshot.key]=snapshot;localStorage.setItem(OEA_SESSION_KEY,JSON.stringify(all));if(showMessage)sessionNotice('Progress saved on this device. You can continue online or offline.');return true;}
+ try{const all=readSessionStore(),previous=all[snapshot.key]||{};if(snapshot.examCompleted){delete previous.examDraft;snapshot.examDraftActive=false;}else if(snapshot.examActive){snapshot.examDraft=snapshot.fields.filter(x=>x.container==='exam');snapshot.examDraftActive=true;}else if(previous.examDraftActive||Array.isArray(previous.examDraft)){snapshot.examDraft=previous.examDraft||[];snapshot.examDraftActive=!!previous.examDraftActive;}snapshot.examActive=!!snapshot.examDraftActive;all[snapshot.key]=snapshot;localStorage.setItem(OEA_SESSION_KEY,JSON.stringify(all));if(showMessage)sessionNotice('Progress saved on this device. You can continue online or offline.');return true;}
  catch(_){if(showMessage)sessionNotice('Could not save. Check available storage on this device.');return false;}
 }
 function sessionNotice(message){
@@ -337,7 +337,7 @@ function restoreSessionField(item){
 function restoreCurrentCheckpoint(){
  const key=currentSessionKey(),snap=readSessionStore()[key];if(!snap)return false;
  const examOpen=!!document.querySelector('#examContent')?.children.length;
- if(snap.examDraft?.length&&!examOpen){snap.fields.filter(x=>x.container!=='exam').forEach(item=>restoreSessionField(item));sessionNotice('An unfinished exam is saved. Press CONTINUE to reopen it.');return true;}
+ if(snap.examDraftActive&&!examOpen){snap.fields.filter(x=>x.container!=='exam').forEach(item=>restoreSessionField(item));sessionNotice('An unfinished exam is saved. Press CONTINUE to reopen it.');return true;}
  if(snap.activeTab&&typeof window.switchTab==='function')window.switchTab(snap.activeTab);
  const fields=examOpen?[...snap.fields.filter(x=>x.container!=='exam'),...(snap.examDraft||snap.fields.filter(x=>x.container==='exam'))]:snap.fields.filter(x=>x.container!=='exam');
  fields.forEach(restoreSessionField);
@@ -346,7 +346,7 @@ function restoreCurrentCheckpoint(){
 }
 function resumeSavedSession(){
  const key=currentSessionKey(),snap=readSessionStore()[key];if(!snap){sessionNotice('There is no saved activity for this lesson yet.');return;}
- if(snap.examDraft?.length&&!document.querySelector('#examContent')?.children.length){
+ if(snap.examDraftActive&&!document.querySelector('#examContent')?.children.length){
   if(typeof startComprehensiveExam==='function')startComprehensiveExam();
   setTimeout(()=>{restoreCurrentCheckpoint();sessionNotice('Saved exam restored. Continue where you stopped.');},120);
  }else{restoreCurrentCheckpoint();sessionNotice('Saved activity restored.');}
@@ -366,11 +366,11 @@ function restartSessionScope(){
   const exam=$('#examContent');if(exam){exam.replaceChildren();delete exam.dataset.oeaExit;}
   if(typeof currentExamData!=='undefined')currentExamData=null;window.currentExamData=null;
   if(typeof examMode!=='undefined')examMode=false;
-  if(all[key]){delete all[key].examDraft;all[key].examActive=false;}
+  if(all[key]){delete all[key].examDraft;all[key].examDraftActive=false;all[key].examActive=false;}
  }else{
   const active=document.querySelector('#lesson .content.active');
   if(active)active.querySelectorAll('input,textarea,select').forEach(el=>{if(el.type==='radio'||el.type==='checkbox')el.checked=false;else if('value'in el)el.value='';});
-  const snap=all[key];if(snap){const activeNames=[...document.querySelectorAll('#lesson .content.active [name],#lesson .content.active [id]')].map(el=>el.name||el.id);snap.fields=snap.fields.filter(item=>!activeNames.includes(item.name)&&!activeNames.includes(item.id));if(active?.id==='c-exam'){delete snap.examDraft;snap.examActive=false;}}
+  const snap=all[key];if(snap){const activeNames=[...document.querySelectorAll('#lesson .content.active [name],#lesson .content.active [id]')].map(el=>el.name||el.id);snap.fields=snap.fields.filter(item=>!activeNames.includes(item.name)&&!activeNames.includes(item.id));if(active?.id==='c-exam'){delete snap.examDraft;snap.examDraftActive=false;snap.examActive=false;}}
   all[key]=snap||captureSession();
  }
  try{localStorage.setItem(OEA_SESSION_KEY,JSON.stringify(all));}catch(_){}
