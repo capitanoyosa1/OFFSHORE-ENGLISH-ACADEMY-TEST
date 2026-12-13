@@ -1,4 +1,4 @@
-name: Import one maritime image batch
+name: Import maritime image batches
 on:
   push:
     branches:
@@ -11,7 +11,7 @@ concurrency:
   group: image-import-staging
   cancel-in-progress: false
 jobs:
-  import-image:
+  import-images:
     runs-on: ubuntu-latest
     steps:
       - name: Check out staging branch
@@ -19,47 +19,83 @@ jobs:
         with:
           ref: v4-preview-staging-2026-12-12
           persist-credentials: true
-      - name: Download and validate queued image
+      - name: Download and validate batch
         shell: bash
         run: |
           set -euo pipefail
           shopt -s nullglob
           manifests=(assets/import-queue/*.json)
           if [ "${#manifests[@]}" -ne 1 ]; then
-            echo "Expected exactly one image manifest per batch; found ${#manifests[@]}."
+            echo "Expected exactly one manifest; found ${#manifests[@]}."
             exit 1
           fi
           manifest="${manifests[0]}"
-          source_url="$(jq -r '.source_url // empty' "$manifest")"
-          destination="$(jq -r '.destination // empty' "$manifest")"
-          if [[ ! "$source_url" =~ ^https://github\.com/user-attachments/assets/[A-Za-z0-9-]+$ ]]; then
-            echo "Rejected source URL. Only GitHub user-attachment URLs are allowed."
-            exit 1
-          fi
-          if [[ ! "$destination" =~ ^assets/[A-Za-z0-9_./-]+\.(jpg|jpeg|png|webp)$ ]] || [[ "$destination" == *".."* ]]; then
-            echo "Rejected destination path."
-            exit 1
-          fi
-          mkdir -p "$(dirname "$destination")"
-          curl --fail --location --silent --show-error --retry 3 --max-time 180 "$source_url" -o "$destination"
-          bytes="$(stat -c%s "$destination")"
-          if [ "$bytes" -lt 1000 ] || [ "$bytes" -gt 10485760 ]; then
-            echo "Image size outside allowed range: $bytes bytes."
-            exit 1
-          fi
-          mime="$(file --brief --mime-type "$destination")"
-          case "$mime" in
-            image/jpeg|image/png|image/webp) ;;
-            *) echo "Downloaded content is not an accepted image: $mime"; exit 1 ;;
-          esac
-          echo "Imported $destination ($bytes bytes, $mime)"
-          rm "$manifest"
-      - name: Commit image to staging
+          jq -e '.items | type == "array" and length >= 1 and length <= 25' "$manifest" >/dev/null
+          mkdir -p assets/import-queue
+          python3 - "$manifest" <<'PY'
+          import json, os, re, subprocess, sys, urllib.request
+          manifest = sys.argv[1]
+          data = json.load(open(manifest, encoding="utf-8"))
+          allowed = {"CC0", "CC-BY", "CC-BY-SA", "Public domain"}
+          records = []
+          for n, item in enumerate(data["items"], 1):
+              url = item.get("source_url", "")
+              dest = item.get("destination", "")
+              title = item.get("title", "")
+              source_page = item.get("source_page", "")
+              license_name = item.get("license", "")
+              author = item.get("author", "")
+              if not (url.startswith("https://upload.wikimedia.org/wikipedia/commons/") or
+                      url.startswith("https://commons.wikimedia.org/wiki/Special:FilePath/")):
+                  raise SystemExit(f"Item {n}: source must be Wikimedia Commons.")
+              if not re.fullmatch(r"assets/[A-Za-z0-9_./-]+\.(jpg|jpeg|png|webp)", dest) or ".." in dest:
+                  raise SystemExit(f"Item {n}: invalid destination.")
+              if not source_page.startswith("https://commons.wikimedia.org/wiki/File:"):
+                  raise SystemExit(f"Item {n}: missing Commons file page.")
+              if license_name not in allowed or not title.strip() or not author.strip():
+                  raise SystemExit(f"Item {n}: title, author and an approved license are required.")
+              if os.path.exists(dest) and not item.get("replace", False):
+                  raise SystemExit(f"Item {n}: destination exists; explicit replace=true required.")
+              os.makedirs(os.path.dirname(dest), exist_ok=True)
+              req = urllib.request.Request(url, headers={"User-Agent":"OEA-Maritime-English-Academy/1.0"})
+              with urllib.request.urlopen(req, timeout=90) as response, open(dest, "wb") as out:
+                  mime = response.headers.get_content_type()
+                  if mime not in ("image/jpeg", "image/png", "image/webp"):
+                      raise SystemExit(f"Item {n}: rejected MIME {mime}.")
+                  total = 0
+                  while True:
+                      chunk = response.read(1024 * 256)
+                      if not chunk: break
+                      total += len(chunk)
+                      if total > 10 * 1024 * 1024:
+                          raise SystemExit(f"Item {n}: exceeds 10 MB.")
+                      out.write(chunk)
+              if total < 1000:
+                  raise SystemExit(f"Item {n}: image too small ({total} bytes).")
+              detected = subprocess.check_output(["file","--brief","--mime-type",dest], text=True).strip()
+              if detected not in ("image/jpeg", "image/png", "image/webp"):
+                  raise SystemExit(f"Item {n}: invalid image data {detected}.")
+              records.append({"path":dest,"title":title,"author":author,"license":license_name,
+                              "source_page":source_page,"bytes":total})
+              print(f"Validated {n}/{len(data['items'])}: {dest} ({total} bytes, {detected})")
+          ledger = "assets/image-attributions.json"
+          old = json.load(open(ledger, encoding="utf-8")) if os.path.exists(ledger) else []
+          old.extend(records)
+          with open(ledger, "w", encoding="utf-8") as f:
+              json.dump(old, f, ensure_ascii=False, indent=2)
+              f.write("\n")
+          os.remove(manifest)
+          PY
+      - name: Commit verified batch to staging
         shell: bash
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/
-          git commit -m "Import validated maritime image batch"
+          if git diff --cached --quiet; then
+            echo "No image changes to commit."
+            exit 1
+          fi
+          git commit -m "Import verified maritime image batch"
           git push origin HEAD:v4-preview-staging-2026-12-12
