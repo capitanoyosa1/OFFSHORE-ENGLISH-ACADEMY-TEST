@@ -55,5 +55,21 @@
     "license": "CC-BY-SA",
     "source_page": "https://commons.wikimedia.org/wiki/File:Fire_Hose_on_Shipboard.JPG",
     "bytes": 1380458
+  },
+  {
+    "path": "assets/terms/radar-range-scale-merchant-tanker.jpg",
+    "title": "Radar display aboard an oil tanker showing range scale and target information",
+    "author": "Hervé Cozanet",
+    "license": "CC-BY-SA",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Navigation_system_on_a_merchant_ship_2.jpg",
+    "bytes": 80085
+  },
+  {
+    "path": "assets/terms/radar-overlay-bulk-carrier.jpg",
+    "title": "Bridge of bulk carrier Federal Weser with ARPA radar system",
+    "author": "Yannbertholet",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bridge_of_a_bulk_carrier_with_ARPA_radar_system.jpg",
+    "bytes": 175061
   }
 ]
