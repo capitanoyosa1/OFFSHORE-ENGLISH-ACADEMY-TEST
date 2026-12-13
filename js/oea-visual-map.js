@@ -9,7 +9,7 @@
   // Exact vocabulary visuals: original offline diagrams, not generic scene substitutes.
   // Add mappings only when the visual directly teaches the named term.
   const TERM_IMAGES = Object.freeze({
-    'watch': 'assets/terms/watch-merchant-bridge.jpg',
+    'watch': 'assets/terms/watch.svg',
     'handover': 'assets/terms/handover.svg',
     'logbook': 'assets/terms/logbook.svg',
     'briefing': 'assets/terms/briefing.svg',
