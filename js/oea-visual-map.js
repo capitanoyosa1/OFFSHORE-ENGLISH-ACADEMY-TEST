@@ -303,37 +303,47 @@
     'spill response kit': 'assets/terms/spill-response-kit.svg',
     'pollution report': 'assets/terms/pollution-report.svg',
     'drain cover': 'assets/terms/drain-cover.svg',
-    'shore notification': 'assets/terms/shore-notification.svg'
+    'shore notification': 'assets/terms/shore-notification.svg',
     'initial incident report': 'assets/terms/initial-incident-report.svg',
     'casualty status': 'assets/terms/casualty-status.svg',
     'initial notification': 'assets/terms/initial-notification.svg',
     'situation update': 'assets/terms/situation-update.svg',
-    'assistance request': 'assets/terms/assistance-request.svg'
+    'assistance request': 'assets/terms/assistance-request.svg',
     'safe working load': 'assets/terms/safe-working-load.svg',
     'lifting plan': 'assets/terms/lifting-plan.svg',
     'sling certificate': 'assets/terms/sling-certificate.svg',
     'shackle pin': 'assets/terms/shackle-pin.svg',
-    'hook latch': 'assets/terms/hook-latch.svg'
+    'hook latch': 'assets/terms/hook-latch.svg',
     'boom angle': 'assets/terms/boom-angle.svg',
     'crane radius': 'assets/terms/crane-radius.svg',
     'tag-line handling': 'assets/terms/tag-line-handling.svg',
     'cargo basket': 'assets/terms/cargo-basket.svg',
-    'lifting frame': 'assets/terms/lifting-frame.svg'
+    'lifting frame': 'assets/terms/lifting-frame.svg',
     'lashing rod': 'assets/terms/lashing-rod.svg',
     'turnbuckle': 'assets/terms/turnbuckle.svg',
     'dunnage block': 'assets/terms/dunnage-block.svg',
     'cargo net': 'assets/terms/cargo-net.svg',
-    'deck strength': 'assets/terms/deck-strength.svg'
+    'deck strength': 'assets/terms/deck-strength.svg',
     'suspended load': 'assets/terms/suspended-load.svg',
     'exclusion barrier': 'assets/terms/exclusion-barrier.svg',
     'lift supervisor': 'assets/terms/lift-supervisor.svg',
     'load distribution': 'assets/terms/load-distribution.svg',
-    'securing arrangement': 'assets/terms/securing-arrangement.svg'
+    'securing arrangement': 'assets/terms/securing-arrangement.svg',
     'dynamic load': 'assets/terms/dynamic-load.svg',
     'load cell': 'assets/terms/load-cell.svg',
     'hoisting speed': 'assets/terms/hoisting-speed.svg',
     'crane operator cab': 'assets/terms/crane-operator-cab.svg',
-    'lifting accessory register': 'assets/terms/lifting-accessory-register.svg'
+    'lifting accessory register': 'assets/terms/lifting-accessory-register.svg',
+    'simultaneous operations matrix': 'assets/terms/simultaneous-operations-matrix.svg',
+    'isolation certificate': 'assets/terms/isolation-certificate.svg',
+    'permit validity period': 'assets/terms/permit-validity-period.svg',
+    'lifting permit': 'assets/terms/lifting-permit.svg',
+    'work-at-height permit': 'assets/terms/work-at-height-permit.svg',
+    'lashing plan': 'assets/terms/lashing-plan.svg',
+    'friction mat': 'assets/terms/friction-mat.svg',
+    'securing point': 'assets/terms/securing-point.svg',
+    'tensioning lever': 'assets/terms/tensioning-lever.svg',
+    'chain lashing': 'assets/terms/chain-lashing.svg',
   });
 
   function normalize(value) {
