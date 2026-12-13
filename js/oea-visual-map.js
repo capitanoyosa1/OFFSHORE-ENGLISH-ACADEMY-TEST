@@ -893,6 +893,9 @@
     'securing point': 'assets/terms/securing-point.svg',
     'tensioning lever': 'assets/terms/tensioning-lever.svg',
     'chain lashing': 'assets/terms/chain-lashing.svg',
+    "manufacturer's part number": 'assets/terms/manufacturers-part-number.svg',
+    "i didn't catch the last part": 'assets/terms/i-didnt-catch-the-last-part.svg',
+    "that's a good point": 'assets/terms/thats-a-good-point.svg',
   });
 
   function normalize(value) {
