@@ -7,5 +7,21 @@
     "source_page": "https://commons.wikimedia.org/wiki/File:Velox_cargo_ship%27s_wheelhouse.jpg",
     "bytes": 63877,
     "notes": "Original photograph of the general cargo ship Velox wheelhouse; unchanged. Credit Hervé Cozanet; share-alike terms apply."
+  },
+  {
+    "path": "assets/module-photos/07_engine-room.jpg",
+    "title": "Engine room of MV Monte Alegre",
+    "author": "NAC",
+    "license": "CC-BY-SA",
+    "source_page": "https://commons.wikimedia.org/wiki/File:1_MV_Monte_Alegre_engine_room_060917.jpg",
+    "bytes": 3085146
+  },
+  {
+    "path": "assets/module-photos/06_firefighting.jpg",
+    "title": "Fire hose on the passenger motor ship Knyaz Menshikov",
+    "author": "Dmitry Ivanov",
+    "license": "CC-BY-SA",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Fire_Hose_on_Shipboard.JPG",
+    "bytes": 1380458
   }
 ]
