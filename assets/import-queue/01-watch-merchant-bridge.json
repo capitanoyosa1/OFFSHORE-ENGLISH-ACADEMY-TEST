@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "term": "watch",
+      "title": "Velox cargo ship's wheelhouse",
+      "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Velox_cargo_ship%27s_wheelhouse.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Velox_cargo_ship%27s_wheelhouse.jpg",
+      "author": "Hervé Cozanet",
+      "license": "CC-BY-SA",
+      "destination": "assets/terms/watch-merchant-bridge.jpg",
+      "replace": false
+    }
+  ]
+}
