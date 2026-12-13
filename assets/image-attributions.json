@@ -71,5 +71,21 @@
     "license": "Public domain",
     "source_page": "https://commons.wikimedia.org/wiki/File:Bridge_of_a_bulk_carrier_with_ARPA_radar_system.jpg",
     "bytes": 175061
+  },
+  {
+    "path": "assets/terms/helm-order-merchant-freighter.jpg",
+    "title": "Helmsman steering on the bridge of a merchant freighter",
+    "author": "Randy C. Bunney (Great Circle Photography)",
+    "license": "CC-BY-SA",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Scross_helmsman.jpg",
+    "bytes": 1212370
+  },
+  {
+    "path": "assets/terms/rudder-angle-indicator-passenger-ship.jpg",
+    "title": "Rudder angle indicator on the navigation bridge of passenger ship Nordstjernen",
+    "author": "Hummelhummel (released by copyright holder; uploaded by Buonasera)",
+    "license": "CC-BY-SA",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Rudder_angle_indicator_of_the_Norwegian_passenger_ship_Nordstjernen_1956.jpg",
+    "bytes": 2431986
   }
 ]
