@@ -10,6 +10,7 @@
   // Add mappings only when the visual directly teaches the named term.
   const TERM_IMAGES = Object.freeze({
     'watch': 'assets/terms/watch.svg',
+    'wheelhouse': 'assets/terms/watch-merchant-bridge.jpg',
     'handover': 'assets/terms/handover.svg',
     'logbook': 'assets/terms/logbook.svg',
     'briefing': 'assets/terms/briefing.svg',
