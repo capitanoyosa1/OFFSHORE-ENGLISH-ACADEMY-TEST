@@ -1,0 +1,14 @@
+{
+  "batch": "oea-maritime-photo-batch-02",
+  "items": [
+    {
+      "title": "Cap San Diego bridge radar and ECDIS consoles",
+      "author": "Michael Krahe",
+      "license": "CC-BY-SA",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cap_San_Diego_Br%C3%BCcke_Radar_ECDIS.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Cap_San_Diego_Br%C3%BCcke_Radar_ECDIS.jpg",
+      "destination": "assets/module-photos/10_radar-ecdis.jpg",
+      "replace": true
+    }
+  ]
+}
