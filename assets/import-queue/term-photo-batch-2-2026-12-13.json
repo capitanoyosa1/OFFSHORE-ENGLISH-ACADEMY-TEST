@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "term": "radar range scale",
+      "destination": "assets/terms/radar-range-scale-merchant-tanker.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Navigation_system_on_a_merchant_ship_2.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Navigation_system_on_a_merchant_ship_2.jpg",
+      "title": "Radar display aboard an oil tanker showing range scale and target information",
+      "author": "Hervé Cozanet",
+      "license": "CC-BY-SA"
+    },
+    {
+      "term": "radar overlay",
+      "destination": "assets/terms/radar-overlay-bulk-carrier.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Bridge_of_a_bulk_carrier_with_ARPA_radar_system.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bridge_of_a_bulk_carrier_with_ARPA_radar_system.jpg",
+      "title": "Bridge of bulk carrier Federal Weser with ARPA radar system",
+      "author": "Yannbertholet",
+      "license": "Public domain"
+    }
+  ]
+}
