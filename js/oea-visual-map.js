@@ -902,6 +902,12 @@
   function normalize(value) {
     return String(value || '').toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
   }
+  // Normalize mapping keys once so hyphens, apostrophes, capitalization and punctuation
+  // in vocabulary terms resolve to the same stable, term-specific image path.
+  const NORMALIZED_TERM_IMAGES = Object.freeze(Object.fromEntries(
+    Object.entries(TERM_IMAGES).map(([term, path]) => [normalize(term), path])
+  ));
+
   function sceneFor(value) {
     const text = normalize(value);
     if (/engine|machinery|pump|generator|valve|maintenance|hydraulic|electrical|pressure|actuator|shaft|compressor/.test(text)) return 'assets/engine-room.jpg';
@@ -917,7 +923,7 @@
   }
   function termImage(value) {
     const key = normalize(value);
-    return TERM_IMAGES[key] || '';
+    return NORMALIZED_TERM_IMAGES[key] || '';
   }
   function activeContext(button, spoken) {
     const isTerm = !!button.closest('.term-audio');
