@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "term": "engine telegraph",
+      "destination": "assets/terms/engine-telegraph-photo.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Ertelegraph.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ertelegraph.jpg",
+      "title": "Engine-room telegraph on board a merchant ship",
+      "author": "Xtrememachineuk (English Wikipedia)",
+      "license": "Public domain"
+    },
+    {
+      "term": "fire main",
+      "destination": "assets/terms/fire-main-photo.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Fire_Hose_on_Shipboard.JPG",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Fire_Hose_on_Shipboard.JPG",
+      "title": "Fire hose and hydrant station aboard the passenger motor ship Knyaz Menshikov",
+      "author": "Dmitry Ivanov",
+      "license": "CC-BY-SA"
+    }
+  ]
+}
