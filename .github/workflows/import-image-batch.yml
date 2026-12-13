@@ -58,18 +58,19 @@ jobs:
                   raise SystemExit(f"Item {n}: destination exists; explicit replace=true required.")
               os.makedirs(os.path.dirname(dest), exist_ok=True)
               req = urllib.request.Request(url, headers={"User-Agent":"OEA-Maritime-English-Academy/1.0"})
+              import time
+              import urllib.error
               for attempt in range(6):
-        try:
-            response = urllib.request.urlopen(req, timeout=90)
-            break
-        except urllib.error.HTTPError as exc:
-            if exc.code not in (429, 500, 502, 503, 504) or attempt == 5:
-                raise
-            import time
-            wait = min(60, 5 * (2 ** attempt))
-            print(f"Temporary HTTP {exc.code}; retrying {dest} in {wait}s", flush=True)
-            time.sleep(wait)
-    with response, open(dest, "wb") as out:
+                  try:
+                      response = urllib.request.urlopen(req, timeout=90)
+                      break
+                  except urllib.error.HTTPError as exc:
+                      if exc.code not in (429, 500, 502, 503, 504) or attempt == 5:
+                          raise
+                      wait = min(60, 5 * (2 ** attempt))
+                      print(f"Temporary HTTP {exc.code}; retrying {dest} in {wait}s", flush=True)
+                      time.sleep(wait)
+              with response, open(dest, "wb") as out:
                   mime = response.headers.get_content_type()
                   if mime not in ("image/jpeg", "image/png", "image/webp"):
                       raise SystemExit(f"Item {n}: rejected MIME {mime}.")
