@@ -39,5 +39,21 @@
     "license": "CC0",
     "source_page": "https://commons.wikimedia.org/wiki/File:OSV_Fast_Giant.jpg",
     "bytes": 2771480
+  },
+  {
+    "path": "assets/terms/engine-telegraph-photo.jpg",
+    "title": "Engine-room telegraph on board a merchant ship",
+    "author": "Xtrememachineuk (English Wikipedia)",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Ertelegraph.jpg",
+    "bytes": 877335
+  },
+  {
+    "path": "assets/terms/fire-main-photo.jpg",
+    "title": "Fire hose and hydrant station aboard the passenger motor ship Knyaz Menshikov",
+    "author": "Dmitry Ivanov",
+    "license": "CC-BY-SA",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Fire_Hose_on_Shipboard.JPG",
+    "bytes": 1380458
   }
 ]
