@@ -5,12 +5,6 @@
 const $ = s => document.querySelector(s);
 const PARTS_KEY = 'oea_ship_parts_v1';
 const ORIGINAL_COVER = 'assets/cover-ship.jpg'; // deliberately not modified
-const scenes = {
-  bridge: ['assets/assistant-radio.png','assets/assistant-radio-speaking.png','assets/assistant-encouraging.png'],
-  deck: ['assets/assistant-deck.png','assets/assistant-deck-explaining.png','assets/assistant-deck-listening.png'],
-  engine: ['assets/assistant-engine.png','assets/assistant-engine-thinking.png','assets/assistant-engine.png'],
-  platform: ['assets/assistant-platform.png','assets/assistant-platform.png','assets/assistant-encouraging.png']
-};
 const getParts = () => { try { const value=JSON.parse(localStorage.getItem(PARTS_KEY)||'[]'); return Array.isArray(value)?[...new Set(value.filter(x=>Number.isInteger(x)&&x>=0&&x<16))].sort((x,y)=>x-y):[]; } catch(_) { return []; } };
 const setParts = a => { try { const clean=Array.isArray(a)?[...new Set(a.filter(x=>Number.isInteger(x)&&x>=0&&x<16))].sort((x,y)=>x-y):[]; localStorage.setItem(PARTS_KEY,JSON.stringify(clean)); return true; } catch(_) { return false; } };
 const allLessonsDone = idx => {
@@ -167,34 +161,19 @@ function awardParts(){
  updateShip();
 }
 function addAssistant(){
- const lesson=$('#lesson');if(!lesson||$('#oeaAssistant'))return;
- const box=document.createElement('div');box.id='oeaAssistant';box.className='oea-assistant';
- box.innerHTML='<img id="oeaAssistantImage" src="assets/assistant-radio.png" alt="Anime maritime English instructor"><div><b>OFFSHORE ENGLISH ACADEMY · VIRTUAL INSTRUCTOR</b><span id="oeaAssistantScene">Bridge · VHF communication</span><small id="oeaAssistantStatus">Ready. Listen, repeat and practise your maritime English.</small></div>';
- const title=$('#lessonObjective');if(title)title.insertAdjacentElement('afterend',box);
- const bubble=document.createElement('aside');bubble.id='oeaSpeakingBubble';bubble.className='oea-speaking-bubble';bubble.innerHTML='<img src="assets/bridge-navigation.jpg" alt="Maritime training scene"><div><b>LISTEN AND REPEAT</b><span></span></div>';document.body.appendChild(bubble);
+  // Instructor artwork is temporarily disabled while the replacement set is created.
+  $('#oeaAssistant')?.remove();
+  $('#oeaSpeakingBubble')?.remove();
 }
 window.oeaTermPlayback=false;
-window.oeaShowSpeakingBubble=function(text,termMode){const bubble=$('#oeaSpeakingBubble');if(!bubble)return;bubble.classList.toggle('term-mode',!!termMode);const image=bubble.querySelector('img');const assistantImage=$('#oeaAssistantImage');if(!termMode&&image&&assistantImage){if(image.getAttribute('src')!==assistantImage.getAttribute('src'))image.src=assistantImage.src;image.alt='Virtual maritime English instructor';}bubble.querySelector('span').textContent=String(text||'').slice(0,420);bubble.classList.add('show');const assistant=$('#oeaAssistant');if(assistant)assistant.classList.toggle('hidden',!!termMode);};
-window.oeaHideSpeakingBubble=function(){const bubble=$('#oeaSpeakingBubble');if(bubble){bubble.classList.remove('show');bubble.style.backgroundImage='';}const assistant=$('#oeaAssistant');if(assistant)assistant.classList.remove('hidden');};
-function scene(){
- const text=(($('#lessonTitle')?.textContent||'')+' '+($('#lessonModule')?.textContent||'')+' '+($('.tab.active')?.textContent||'')).toLowerCase();
- if(/engine|machinery|pump|generator|valve|maintenance/.test(text))return 'engine';
- if(/platform|offshore|rig|installation|personnel transfer/.test(text))return 'platform';
- if(/deck|cargo|crane|mooring|inspection|lifting|secur/.test(text))return 'deck';
- return 'bridge';
-}
-function updateAssistant(status='Ready. Listen, repeat and practise your maritime English.',pose=0){
- const box=$('#oeaAssistant');if(!box)return;
- const s=scene(),files=scenes[s],img=$('#oeaAssistantImage');
- const index=Math.max(0,Math.min(files.length-1,Number(pose)||0));
- if(img){const next=files[index]||files[0];if(img.getAttribute('src')!==next)img.src=next;img.dataset.pose=String(index);}
- const label={bridge:'Bridge · VHF communication',deck:'Main deck · Cargo and safety',engine:'Engine room · Machinery and maintenance',platform:'Offshore platform · Operations'}[s];
- if($('#oeaAssistantScene'))$('#oeaAssistantScene').textContent=label;
- if($('#oeaAssistantStatus'))$('#oeaAssistantStatus').textContent=status;
+window.oeaShowSpeakingBubble=function(){};
+window.oeaHideSpeakingBubble=function(){};
+function updateAssistant(){
+  $('#oeaAssistant')?.remove();
+  $('#oeaSpeakingBubble')?.remove();
 }
 function setAssistantSpeaking(termMode){
- if(termMode){const assistant=$('#oeaAssistant');if(assistant)assistant.classList.add('hidden');return;}
- updateAssistant('Audio playing. Listen carefully and repeat the phrase.',0);
+  window.oeaTermPlayback=!!termMode;
 }
 function installModuleLocks(){
  if(typeof window.modules!=='function'||window.modules.__oeaLocked)return;
