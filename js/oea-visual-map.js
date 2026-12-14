@@ -1008,5 +1008,96 @@
     }, 0);
   }, true);
 
+
+  // Inline teaching illustrations: show the relevant visual inside the lesson content,
+  // not only in the audio overlay. Exact term artwork wins; otherwise use the lesson area.
+  (() => {
+    const STYLE_ID = 'oea-inline-illustration-style';
+    if (!document.getElementById(STYLE_ID)) {
+      const style = document.createElement('style');
+      style.id = STYLE_ID;
+      style.textContent = `
+        .oea-inline-illustration{display:block;width:100%;max-width:430px;margin:10px 0 12px;padding:8px;background:#e8f0f4;border:1px solid #c7d6df;border-radius:10px}
+        .oea-inline-illustration img{display:block;width:100%;max-height:210px;object-fit:contain;object-position:center;background:#fff;border-radius:7px}
+        .oea-inline-illustration figcaption{margin-top:5px;color:#526879;font-size:11px;line-height:1.35}
+        #lesson .dialogue .oea-inline-illustration,#lesson .exam-question .oea-inline-illustration{max-width:300px}
+        @media(max-width:520px){.oea-inline-illustration{max-width:100%}.oea-inline-illustration img{max-height:190px}}
+      `;
+      document.head.appendChild(style);
+    }
+
+    function candidates() {
+      const selectors = [
+        '#lesson .content .word',
+        '#lesson .content .listen-row',
+        '#lesson .content .dialogue',
+        '#lesson .content .exam-question',
+        '#lesson .content > .notice',
+        '#lesson .content > .mastery-note',
+        '#lesson .content > p',
+        '#moduleVocab .word'
+      ];
+      return [...document.querySelectorAll(selectors.join(','))].filter(node => {
+        if (node.closest('.oea-inline-illustration')) return false;
+        if (node.querySelector('.oea-inline-illustration')) return false;
+        const textValue = (node.innerText || node.textContent || '').trim();
+        return textValue.length >= 28;
+      });
+    }
+
+    function lessonContext() {
+      return [
+        document.getElementById('lessonModule')?.textContent || '',
+        document.getElementById('lessonTitle')?.textContent || '',
+        document.getElementById('lessonObjective')?.textContent || ''
+      ].join(' ');
+    }
+
+    function addInlineIllustration(node) {
+      if (!node || node.querySelector(':scope > .oea-inline-illustration')) return;
+      const textValue = (node.innerText || node.textContent || '').trim();
+      const termNode = node.querySelector('[data-word]');
+      const term = termNode?.dataset?.word || '';
+      const exact = term ? termImage(term) : '';
+      const src = exact || sceneFor(textValue + ' ' + lessonContext());
+      if (!src) return;
+
+      const figure = document.createElement('figure');
+      figure.className = 'oea-inline-illustration';
+      figure.dataset.oeaIllustration = '1';
+      const img = document.createElement('img');
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.alt = exact ? ('Illustration of maritime term: ' + term) : 'Illustration of the shipboard area related to this lesson information';
+      img.src = src;
+      img.onerror = () => { figure.remove(); };
+      const caption = document.createElement('figcaption');
+      caption.textContent = exact ? ('Technical term: ' + term) : 'Shipboard visual context';
+      figure.append(img, caption);
+      node.appendChild(figure);
+    }
+
+    function refreshInlineIllustrations() {
+      if (document.getElementById('lesson')?.classList.contains('hidden')) return;
+      candidates().forEach(addInlineIllustration);
+    }
+
+    const inlineObserver = new MutationObserver(() => {
+      if (inlineObserver._queued) return;
+      inlineObserver._queued = true;
+      requestAnimationFrame(() => {
+        inlineObserver._queued = false;
+        refreshInlineIllustrations();
+      });
+    });
+    inlineObserver.observe(document.getElementById('lesson') || document.body, { childList:true, subtree:true });
+    document.addEventListener('click', event => {
+      if (event.target.closest('[data-l],[data-m],[data-tab]')) setTimeout(refreshInlineIllustrations, 80);
+    });
+    window.addEventListener('pageshow', refreshInlineIllustrations);
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', refreshInlineIllustrations, {once:true});
+    else refreshInlineIllustrations();
+  })();
+
   window.oeaTermImageFor = termImage;
 })();
