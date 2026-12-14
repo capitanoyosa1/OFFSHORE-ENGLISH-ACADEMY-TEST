@@ -910,16 +910,20 @@
 
   function sceneFor(value) {
     const text = normalize(value);
-    if (/engine|machinery|pump|generator|valve|maintenance|hydraulic|electrical|pressure|actuator|shaft|compressor/.test(text)) return 'assets/engine-room.jpg';
-    if (/platform|offshore|rig|installation|personnel transfer|wellhead|subsea|weather|wind|wave|current|sea state|swell|visibility/.test(text)) return 'assets/offshore-platform.jpg';
-    if (/deck|cargo|crane|mooring|inspection|lifting|secur|hose|bollard|anchor|winch|lashing/.test(text)) return 'assets/deck-cargo.jpg';
-    if (/radio|vhf|gmdss|communication|call sign|pa system|public address|announcement/.test(text)) return 'assets/radio-vhf.jpg';
-    if (/radar|navigation|bridge|watch|passage plan|heading|collision|compass|ecdis|ais|pilotage/.test(text)) return 'assets/bridge-navigation.jpg';
-    if (/safety|fire|emergency|muster|lifeboat|risk|hazard|medical|injury|spill|evacuation|man overboard/.test(text)) return 'assets/safety-emergency.jpg';
-    if (/dynamic positioning|\bdp\b|thruster|joystick|reference|station keeping/.test(text)) return 'assets/dp-operations.jpg';
-    if (/crew|personnel|team|officer|department|rank|supervisor|meeting|handover/.test(text)) return 'assets/module-photos/13_team-leadership.jpg';
-    if (/document|report|checklist|permit|certificate|manifest|invoice|record|email|quotation|purchase order/.test(text)) return 'assets/terms/document.svg';
-    return '';
+    // Specific shipboard locations take priority over broad terms such as "operation" or "communication".
+    if (/chart table|chartroom|nautical chart|passage plan|chart correction|bearing|route planning|navigation|bridge watch|watchkeeping/.test(text)) return 'assets/01_mesa_de_cartas.jpg';
+    if (/bow control|forecastle control|foredeck station|bow station|anchor handling|windlass|forward mooring|bow thruster control/.test(text)) return 'assets/02_controles_de_proa.jpg';
+    if (/dynamic positioning|\\bdp\\b|dp console|thruster allocation|position reference|consequence analysis|joystick|station keeping/.test(text)) return 'assets/03_consola_dp.jpg';
+    if (/socaire|mooring station|mooring operation|mooring line|bollard|fairlead|capstan|winch|heaving line|tugger/.test(text)) return 'assets/04_socaire.jpg';
+    if (/deck operation|deck inspection|cargo|loading|discharg|crane|lifting|hose handling|lashing|rigging|worksite|permit to work/.test(text)) return 'assets/05_cubierta.jpg';
+    if (/engine|machinery|pump|generator|valve|maintenance|hydraulic|electrical|pressure|actuator|shaft|compressor|fuel|lubricat|cooling/.test(text)) return 'assets/06_departamento_de_maquinas.jpg';
+    if (/galley|kitchen|cook|catering|food hygiene|food preparation|cold room|provision|meal service/.test(text)) return 'assets/07_cocina.jpg';
+    if (/general communication|general instruction|general briefing|course objective|learning objective|grammar|vocabulary|pronunciation|interview|leadership|crew communication/.test(text)) return 'assets/08_instruccion_general_monitor.jpg';
+    if (/platform|offshore|rig|installation|personnel transfer|wellhead|subsea|weather|wind|wave|current|sea state|swell|visibility/.test(text)) return 'assets/08_instruccion_general_monitor.jpg';
+    if (/radio|vhf|gmdss|communication|call sign|pa system|public address|announcement/.test(text)) return 'assets/08_instruccion_general_monitor.jpg';
+    if (/safety|fire|emergency|muster|lifeboat|risk|hazard|medical|injury|spill|evacuation|man overboard/.test(text)) return 'assets/05_cubierta.jpg';
+    if (/crew|personnel|team|officer|department|rank|supervisor|meeting|handover|document|report|checklist|permit|certificate|manifest|invoice|record|email|quotation|purchase order/.test(text)) return 'assets/08_instruccion_general_monitor.jpg';
+    return 'assets/08_instruccion_general_monitor.jpg';
   }
   function termImage(value) {
     const key = normalize(value);
