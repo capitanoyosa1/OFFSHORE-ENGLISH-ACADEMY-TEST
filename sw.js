@@ -27,10 +27,10 @@ const CORE = [
   "./", "./index.html", "./manifest.webmanifest", "./assets/cover-ship.jpg",
   "./assets/icon-192.png", "./assets/icon-512.png", "./oea-update.js",
   "./assessment-engine.js", "./js/oea-scene-enhancer.js", "./js/oea-visual-map.js",
-  "./assets/assistant-radio.png", "./assets/assistant-radio-speaking.png",
-  "./assets/assistant-encouraging.png", "./assets/assistant-deck.png",
-  "./assets/assistant-deck-explaining.png", "./assets/assistant-deck-listening.png",
-  "./assets/assistant-engine.png", "./assets/assistant-engine-thinking.png",
+   
+   
+   
+   
 
   "./assets/terms/logbook.svg", "./assets/terms/crew.svg", "./assets/terms/bollard.svg", "./assets/terms/document.svg",
   "./assets/terms/department-assignment.svg", "./assets/terms/reporting-line.svg",
