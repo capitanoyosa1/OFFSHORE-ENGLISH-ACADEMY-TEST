@@ -6,16 +6,14 @@
   window.OEASceneEnhancerInstalled = true;
 
   const SCENES = [
-    { id: 'bridge', re: /bridge|navigation|watchkeep|radar|passage plan|captain|master|watch handover|position|heading|course|collision|lookout/i, src: 'assets/bridge-navigation.jpg' },
-    { id: 'radio', re: /vhf|radio|gmdss|mayday|pan-pan|communication|call sign|channel|distress|urgency/i, src: 'assets/radio-vhf.jpg' },
-    { id: 'engine', re: /engine|machinery|generator|pump|compressor|valve|maintenance|lubricat|cooling|fuel|electrical/i, src: 'assets/engine-room.jpg' },
-    { id: 'dp', re: /dynamic positioning|\bdp\b|thruster|position reference|consequence analysis|joystick/i, src: 'assets/dp-operations.jpg' },
-    { id: 'deck', re: /deck|cargo|loading|discharg|crane|lifting|mooring|hose|secur|anchor|winch/i, src: 'assets/deck-cargo.jpg' },
-    { id: 'safety', re: /safety|fire|lifeboat|lifejacket|emergency|muster|evacuat|hazard|risk|danger|warning|unsafe|permit to work|stop work/i, src: 'assets/safety-emergency.jpg' },
-    { id: 'platform', re: /platform|offshore installation|jack-up|rig|production|wellhead|subsea|personnel transfer/i, src: 'assets/offshore-platform.jpg' },
-    { id: 'listening', re: /listening|question|repeat|read.?back|understand|confirm|clarif/i, src: 'assets/listening-questions.jpg' },
-    { id: 'technical', re: /technical|explain|procedure|specification|inspection|report|documentation|grammar|vocabulary/i, src: 'assets/technical-explanation.jpg' },
-    { id: 'encouragement', re: /review|assessment|exam|completion|congratulat|well done|excellent|progress/i, src: 'assets/encouragement.jpg' }
+    { id: 'chart-table', re: /chart table|chartroom|nautical chart|passage plan|chart correction|bearing|route planning|navigation|bridge watch|watchkeeping/i, src: 'assets/01_mesa_de_cartas.jpg' },
+    { id: 'bow-controls', re: /bow control|forecastle control|foredeck station|bow station|anchor handling|windlass|forward mooring|bow thruster control/i, src: 'assets/02_controles_de_proa.jpg' },
+    { id: 'dp-console', re: /dynamic positioning|\bdp\b|dp console|thruster allocation|position reference|consequence analysis|joystick|station keeping/i, src: 'assets/03_consola_dp.jpg' },
+    { id: 'socaire', re: /socaire|mooring station|mooring operation|mooring line|bollard|fairlead|capstan|winch|heaving line|tugger/i, src: 'assets/04_socaire.jpg' },
+    { id: 'deck', re: /deck operation|deck inspection|cargo|loading|discharg|crane|lifting|hose handling|lashing|rigging|worksite|permit to work/i, src: 'assets/05_cubierta.jpg' },
+    { id: 'engine', re: /engine|machinery|generator|pump|compressor|valve|maintenance|lubricat|cooling|fuel|electrical|hydraulic|workshop/i, src: 'assets/06_departamento_de_maquinas.jpg' },
+    { id: 'galley', re: /galley|kitchen|cook|catering|food hygiene|food preparation|cold room|provision|meal service/i, src: 'assets/07_cocina.jpg' },
+    { id: 'general-monitor', re: /general communication|general instruction|general briefing|course objective|learning objective|grammar|vocabulary|pronunciation|interview|leadership|crew communication/i, src: 'assets/08_instruccion_general_monitor.jpg' }
   ];
   let lastPhrase = '';
   let lastSrc = '';
