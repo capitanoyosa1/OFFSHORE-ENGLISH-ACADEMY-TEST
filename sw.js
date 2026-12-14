@@ -31,7 +31,7 @@ const CORE = [
   "./assets/assistant-encouraging.png", "./assets/assistant-deck.png",
   "./assets/assistant-deck-explaining.png", "./assets/assistant-deck-listening.png",
   "./assets/assistant-engine.png", "./assets/assistant-engine-thinking.png",
-  "./assets/assistant-platform.png",
+
   "./assets/terms/logbook.svg", "./assets/terms/crew.svg", "./assets/terms/bollard.svg", "./assets/terms/document.svg",
   "./assets/terms/department-assignment.svg", "./assets/terms/reporting-line.svg",
   "./assets/terms/crew-rank-officers.jpg", "./assets/terms/crew-complement.svg",
