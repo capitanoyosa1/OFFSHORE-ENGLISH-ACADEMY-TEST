@@ -161,16 +161,28 @@ function awardParts(){
  updateShip();
 }
 function addAssistant(){
-  // Instructor artwork is temporarily disabled while the replacement set is created.
+  // Old instructor artwork stays disabled; audio uses a clean area-scene panel instead.
   $('#oeaAssistant')?.remove();
-  $('#oeaSpeakingBubble')?.remove();
 }
 window.oeaTermPlayback=false;
-window.oeaShowSpeakingBubble=function(){};
-window.oeaHideSpeakingBubble=function(){};
+window.oeaShowSpeakingBubble=function(text,termMode){
+  let bubble=document.getElementById('oeaSpeakingBubble');
+  if(!bubble){
+    bubble=document.createElement('div');bubble.id='oeaSpeakingBubble';bubble.className='oea-speaking-bubble';
+    const img=document.createElement('img');img.alt='Maritime training scene';
+    const copy=document.createElement('div');copy.className='oea-speaking-copy';
+    const heading=document.createElement('b');heading.textContent='MARITIME ENGLISH · LISTENING';
+    const spoken=document.createElement('span');spoken.setAttribute('aria-live','polite');
+    copy.append(heading,spoken);bubble.append(img,copy);document.body.appendChild(bubble);
+  }
+  const spoken=bubble.querySelector('span');if(spoken)spoken.textContent=String(text||'');
+  bubble.classList.toggle('term-mode',!!termMode);bubble.classList.add('show');
+  window.oeaTermPlayback=!!termMode;
+};
+window.oeaHideSpeakingBubble=function(){const bubble=document.getElementById('oeaSpeakingBubble');if(bubble)bubble.classList.remove('show');window.oeaTermPlayback=false;};
 function updateAssistant(){
   $('#oeaAssistant')?.remove();
-  $('#oeaSpeakingBubble')?.remove();
+  window.oeaHideSpeakingBubble?.();
 }
 function setAssistantSpeaking(termMode){
   window.oeaTermPlayback=!!termMode;
