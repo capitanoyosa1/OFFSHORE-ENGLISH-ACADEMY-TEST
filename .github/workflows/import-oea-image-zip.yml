@@ -1,0 +1,51 @@
+name: Import OEA image batches 13-38
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_import:
+        description: "Type IMPORT to extract and commit the 643 PNG files"
+        required: true
+        type: string
+permissions:
+  contents: write
+jobs:
+  import:
+    if: ${{ inputs.confirm_import == 'IMPORT' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out audit branch
+        uses: actions/checkout@v4
+        with:
+          ref: image-inventory-audit-2026-12-15
+          fetch-depth: 0
+      - name: Reassemble and validate ZIP
+        shell: bash
+        run: |
+          set -euo pipefail
+          parts_dir="assets/import-zip-parts"
+          test -d "$parts_dir"
+          count=$(find "$parts_dir" -maxdepth 1 -type f -name 'OEA_BATCHES_PART_*' | wc -l)
+          test "$count" -eq 4
+          cat "$parts_dir"/OEA_BATCHES_PART_* > /tmp/OEA_ALL_BATCHES_13-38_643_PNG.zip
+          unzip -tq /tmp/OEA_ALL_BATCHES_13-38_643_PNG.zip
+          png_count=$(unzip -Z1 /tmp/OEA_ALL_BATCHES_13-38_643_PNG.zip | grep -E '\.png$' | wc -l)
+          test "$png_count" -eq 643
+      - name: Extract images and remove temporary parts
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p assets/generated_batches
+          unzip -oq /tmp/OEA_ALL_BATCHES_13-38_643_PNG.zip -d assets/generated_batches
+          extracted=$(find assets/generated_batches -type f -name '*.png' | wc -l)
+          test "$extracted" -eq 643
+          rm -rf assets/import-zip-parts
+          printf 'Imported PNG files: %s\n' "$extracted"
+      - name: Commit imported images
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated_batches
+          git commit -m "Import 643 draft images from batches 13-38"
+          git push origin HEAD:image-inventory-audit-2026-12-15
