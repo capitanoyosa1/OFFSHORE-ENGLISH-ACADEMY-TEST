@@ -4,7 +4,7 @@ name: Publish Offshore English Academy V4 preview
 on:
   push:
     branches:
-      - v4-preview-staging-2026-12-12
+      - image-inventory-audit-2026-12-15
 
 permissions:
   contents: read
