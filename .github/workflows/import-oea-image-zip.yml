@@ -40,10 +40,12 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p assets/generated_batches
-          unzip -oq /tmp/OEA_ALL_BATCHES_13-38_643_PNG.zip -d assets/generated_batches
-          extracted=$(find assets/generated_batches -type f -name '*.png' | wc -l)
+          rm -rf /tmp/oea_extract
+          mkdir -p /tmp/oea_extract assets/generated_batches
+          unzip -oq /tmp/OEA_ALL_BATCHES_13-38_643_PNG.zip -d /tmp/oea_extract
+          extracted=$(find /tmp/oea_extract -type f -name '*.png' | wc -l)
           test "$extracted" -eq 643
+          cp -a /tmp/oea_extract/. assets/generated_batches/
           rm -f assets/OEA_BATCHES_PART_*
           printf 'Imported PNG files: %s\n' "$extracted"
       - name: Commit imported images
