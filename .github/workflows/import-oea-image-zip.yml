@@ -1,5 +1,11 @@
 name: Import OEA image batches 13-38
 on:
+  push:
+    branches:
+      - image-inventory-audit-2026-12-15
+    paths:
+      - ".github/workflows/import-oea-image-zip.yml"
+      - "assets/OEA_BATCHES_PART_*"
   workflow_dispatch:
     inputs:
       confirm_import:
@@ -10,7 +16,7 @@ permissions:
   contents: write
 jobs:
   import:
-    if: ${{ inputs.confirm_import == 'IMPORT' }}
+    if: ${{ github.event_name == 'push' || inputs.confirm_import == 'IMPORT' }}
     runs-on: ubuntu-latest
     steps:
       - name: Check out audit branch
