@@ -22,7 +22,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          parts_dir="assets/import-zip-parts"
+          parts_dir="assets"
           test -d "$parts_dir"
           count=$(find "$parts_dir" -maxdepth 1 -type f -name 'OEA_BATCHES_PART_*' | wc -l)
           test "$count" -eq 4
@@ -38,7 +38,7 @@ jobs:
           unzip -oq /tmp/OEA_ALL_BATCHES_13-38_643_PNG.zip -d assets/generated_batches
           extracted=$(find assets/generated_batches -type f -name '*.png' | wc -l)
           test "$extracted" -eq 643
-          rm -rf assets/import-zip-parts
+          rm -f assets/OEA_BATCHES_PART_*
           printf 'Imported PNG files: %s\n' "$extracted"
       - name: Commit imported images
         shell: bash
