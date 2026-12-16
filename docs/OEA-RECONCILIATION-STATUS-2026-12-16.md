@@ -56,7 +56,7 @@ El CSV inicial `OEA-IMAGE-QA-INDIVIDUAL-643-2026-12-15.csv` contiene 643 filas y
 3. Tanda 26: 10 reworks visuales más 2 asuntos de documentos de muestra; mantener 12 pendientes en el balance conservador.
 4. Tanda 28: 9 pendientes declarados frente a 8 nombres listados; falta identificar un archivo.
 5. Tanda 29: `near-miss-report.png` aparece tanto en candidatas como en rework; mientras no se corrija su marca de ejemplo, se considera pendiente y se debe retirar del listado de candidatas. El informe dice 4 reworks pero enumera 5 nombres.
-6. El inventario 414 + 229 = 643 es un balance de estado conservador por diferencia. No significa que los 232 estén todos visualmente inspeccionados a resolución completa ni que todos requieran la misma corrección.
+6. El inventario 414 + 229 = 643 es un balance de estado conservador por diferencia. No significa que los 229 estén todos visualmente inspeccionados a resolución completa ni que todos requieran la misma corrección.
 
 ## Estado de trabajo
 - **414 candidatas aprobadas** para conservar y avanzar a integración didáctica.
