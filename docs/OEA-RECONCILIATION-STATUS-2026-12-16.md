@@ -95,3 +95,24 @@ Se abrieron los 34 PNG pendientes de las tandas 35–38 a tamaño completo y se 
 **Balance de rescate de tandas 35–38: 4 recuperables mediante edición derivada y 30 que requieren rediseño/reconstrucción.** Los 34 originales permanecen intactos. No se han generado todavía las imágenes derivadas ni se han integrado como aprobadas.
 
 La fase de rescate debe producir copias nuevas en carpetas de revisión, conservar los originales, validar terminología/seguridad y someter los resultados a aprobación antes de sustituir referencias en el curso.
+
+
+## Addendum — verificación de integración contra los archivos actuales (16 Dec 2026)
+
+Se volvió a comprobar el contenido real de la rama y no solo los resúmenes anteriores:
+
+- El registro maestro `assets/generated_batches/APPROVED-ASSET-REGISTER-ALL-2026-12-16.csv` contiene **417 filas de recursos aprobados**, con 417 rutas únicas bajo `assets/approved_terms/`.
+- Las 417 rutas del registro aparecen en `js/oea-visual-map.js`; no se encontró ninguna ruta aprobada ausente del mapa.
+- `index.html` carga `js/oea-visual-map.js`.
+- `sw.js` incluye el mapa visual y declara que las imágenes aprobadas de tandas 15–38 se almacenan en caché al primer acceso online satisfactorio (no se precargan todas durante la instalación).
+- El nombre de caché actual es `oea-course-v4-approved-visuals-batches15-38-417-r3-20261216`.
+
+**Estado verificado en esta rama:** 417 aprobadas e integradas en el mapa visual; 226 siguen pendientes (643 del inventario menos 417 del registro aprobado). Por tanto, el recuento anterior de 414 queda sustituido por el registro actual de 417. Esto acredita integración en el mapa/código de la rama TEST, no prueba de visualización en cada lección ni prueba offline en Android.
+
+### Revisión de las pendientes para aprobación adicional
+
+Se contrastaron las colas individuales y la evidencia visual disponible. Las candidatas de tanda 34 (14) ya están en el registro aprobado y sus rutas ya están en el mapa; no deben contarse otra vez. Para tandas 35–38, las decisiones documentadas mantienen 34 imágenes pendientes: 4 de tanda 37 son recuperables mediante edición derivada y 30 requieren reconstrucción/rediseño. Las cuatro recuperables se inspeccionaron visualmente en sus originales: sus tarjetas presentan elementos de encuadre/contenido que deben corregirse; no son aprobables sin cambios. Las restantes listas de rework también mantienen defectos concretos de contenido, texto, tablas o seguridad.
+
+No se añadió ninguna aprobación nueva en esta pasada, porque no se encontró una imagen pendiente que pudiera pasar a aprobación final sin corregirla o sin validación técnica. Tampoco se integró ningún duplicado. La siguiente acción válida es crear versiones derivadas corregidas de las cuatro recuperables y reconstruir los reworks por prioridad; después se inspecciona cada derivado y solo entonces se actualizan el registro y el mapa.
+
+Los PNG originales permanecen intactos. No se modificó `main`.
