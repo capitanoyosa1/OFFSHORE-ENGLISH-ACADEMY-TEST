@@ -62,3 +62,29 @@ No recortar títulos, datos ni listas. Se identifican partes de tarjetas vecinas
 - 0 imágenes originales modificadas.
 - No se recortan títulos ni se alteran originales.
 - No se modificó `main`.
+
+
+## Addendum — reconciliación de clasificación e inspección de PNG (2026-12-16)
+
+Se contrastó el informe con los 25 archivos del lote y su `mapping.csv`. Se corrige una inconsistencia de clasificación del informe inicial: `vessel-particulars.png` aparecía tanto en candidatas como en rework, y `route-validation.png` no estaba asignada a ninguna de las dos listas.
+
+### Clasificación corregida (25/25, sin solapamientos)
+- **14 candidatas visuales retenidas**, todavía sujetas a validación técnica/didáctica: `clearing-bearing.png`, `command-handover.png`, `company-safety-management-system.png`, `crew-retention.png`, `emergency-command-structure.png`, `management-responsibility.png`, `operational-risk-profile.png`, `performance-evidence.png`, `route-monitoring-alarm.png`, `strategic-decision.png`, `tidal-stream-atlas.png`, `training-matrix.png`, `visual-bearing.png`, `wheel-over-calculation.png`.
+- **11 requieren rework**: `bridge-watch-handover-checklist.png`, `distress-call.png`, `echo-sounder-alarm-setting.png`, `navigation-light-configuration.png`, `navigational-equipment-status.png`, `pilot-card.png`, `position-sensor-integrity.png`, `route-validation.png`, `safety-message.png`, `urgency-message.png`, `vessel-particulars.png`.
+- **0 aprobadas para integración final**.
+
+### Hallazgos visuales confirmados en la inspección
+- `route-validation.png`: aparece una franja de la tarjeta contigua en el borde superior; además, el rótulo verde “OK” puede sugerir aprobación universal de una ruta. No basta con recortar el borde: debe revisarse el mensaje didáctico y dejar claro que la validación depende del plan de viaje y los parámetros reales.
+- `vessel-particulars.png`: la lista inferior queda cortada; retirar de la lista de candidatas y mantener en rework hasta recuperar todos los campos.
+- `navigational-equipment-status.png`: la lista inferior queda cortada y los checks verdes pueden interpretarse como autorización real; recuperar contenido y marcar los estados como ejemplo.
+- `navigation-light-configuration.png`: la escena del buque no muestra sectores/arcos reglamentarios; se necesita un diagrama COLREG verificable.
+- `distress-call.png`, `urgency-message.png` y `safety-message.png`: eliminar repeticiones engañosas y reconstruir ejemplos separados que distingan correctamente MAYDAY/DISTRESS, PAN-PAN/URGENCY y SECURITE/SAFETY.
+- `bridge-watch-handover-checklist.png`, `echo-sounder-alarm-setting.png`, `pilot-card.png` y `position-sensor-integrity.png`: contenido inferior recortado; no intentar resolverlo recortando más. Hay que recuperar o rediseñar la información faltante.
+
+### Recorte de bordes
+En las candidatas retenidas puede recortarse únicamente el sobrante de marcos o fragmentos de tarjetas vecinas cuando no se pierdan títulos, rótulos ni información útil. Esto aplica como limpieza de encuadre, no como aprobación técnica. No modificar los PNG originales; las correcciones deben guardarse como nuevas versiones derivadas.
+
+### Protección y estado
+- Se actualiza únicamente este informe en la rama `image-inventory-audit-2026-12-15`.
+- No se modificó `main`, no se tocaron los PNG originales y no se creó ningún mapeo de producción.
+- La tanda sigue siendo material candidato; las 14 retenidas necesitan revisión técnica/didáctica antes de cualquier aprobación.
