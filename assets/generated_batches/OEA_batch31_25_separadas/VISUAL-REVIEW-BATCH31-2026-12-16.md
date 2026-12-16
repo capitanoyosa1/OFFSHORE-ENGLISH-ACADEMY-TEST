@@ -23,13 +23,14 @@ No recortar títulos ni contenido didáctico. Señalar texto o formularios corta
 - spare-stock-availability.png
 - technical-supply-request.png
 - shore-based-operations-office.png
-- shore-based-operations-office.png
 - equipment-repair.png
 - equipment-test.png
 - industrial-isolation-valve.png
 - ship-supply-delivery.png
 
 ### Rework visual / texto, encuadre o datos
+- supplier-quotation.png — tabla inferior de descripción/precio incompleta; ampliar el formulario y rotular precios como ficticios.
+- system-pressure-gauge.png — escala y aguja no permiten inferir rango de operación; añadir especificación de ejemplo/unidades y evitar usar como valor de referencia universal.
 - daily-vessel-report.png — parte inferior del reporte queda cortada; recuperar todas las filas/campos.
 - email-attachment.png — franja residual de otra tarjeta en el borde superior; la dirección supplier@marine.com parece un correo real, sustituir por dirección reservada de ejemplo (supplier@example.com).
 - equipment-isolation.png — la etiqueta “DO NOT OPERATE / EQUIPMENT ISOLATED” queda parcialmente fuera del marco; mostrar el texto completo.
