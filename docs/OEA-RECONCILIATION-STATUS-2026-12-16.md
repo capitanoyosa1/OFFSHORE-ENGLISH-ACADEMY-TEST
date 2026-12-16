@@ -1,0 +1,70 @@
+# OEA — conciliación del inventario y estado de aprobación
+Fecha: 2026-12-16
+Rama: image-inventory-audit-2026-12-15
+
+## Decisión aplicada
+Se aplica la instrucción del usuario: aprobar únicamente las candidatas que pueden conservarse y avanzar; cualquier archivo que necesite corrección, rediseño o revisión técnica queda pendiente por ahora. No se hacen cambios a los PNG originales.
+
+## Total reconciliado
+El inventario comprende 643 imágenes:
+- Tandas 13–37: 25 imágenes por tanda = 625.
+- Tanda 38: 18 imágenes.
+- Total: 643.
+
+La suma de candidatas enumeradas en los informes visuales de las tandas 15–38 es 411. Estas quedan aprobadas para conservar y avanzar a integración didáctica, con las observaciones técnicas particulares aún vigentes.
+El complemento aritmético es 232 imágenes que no deben pasar a integración todavía:
+- Tandas 13–14: 50 pendientes; el QA individual inicial clasifica 41 como REWORK y 9 como NEEDS SUBJECT-MATTER CHECK.
+- Tandas 15–38: 182 pendientes por diferencia entre el inventario del grupo (593) y las 411 candidatas listadas.
+
+## Importante: alcance de la reconciliación
+El CSV inicial `OEA-IMAGE-QA-INDIVIDUAL-643-2026-12-15.csv` contiene 643 filas y decisiones iniciales: 488 REWORK y 155 NEEDS SUBJECT-MATTER CHECK. Su alcance declarado es revisión por contact sheet y validación técnica a resolución completa pendiente. Es un registro de QA inicial, no un registro de aprobación final. Los informes visuales posteriores de las tandas 15–38 reclasifican candidatas para conservar; por eso no se deben sumar los 488/155 del CSV inicial a los contadores posteriores ni interpretar ese CSV como si invalidara las aprobaciones posteriores.
+
+## Reconciliación por tanda
+
+| Tanda | Total | Candidatas aprobadas | Pendientes por diferencia | Nota |
+|---|---:|---:|---:|---|
+| 13 | 25 | 0 | 25 | 22 rework, 3 SME |
+| 14 | 25 | 0 | 25 | 19 rework, 6 SME |
+| 15 | 25 | 24 | 1 | 1 pendiente de comprobación técnica |
+| 16 | 25 | 23 | 2 | 2 rework |
+| 17 | 25 | 22 | 3 | 3 rework |
+| 18 | 25 | 14 | 11 | 11 rework |
+| 19 | 25 | 19 | 6 | Informe dice 5 entradas de revisión/corrección; queda 1 sin clasificar en el conteo |
+| 20 | 25 | 20 | 5 | 5 rework |
+| 21 | 25 | 11 | 14 | 13 rework + 1 archivo de firma/representación |
+| 22 | 25 | 21 | 4 | 4 rework |
+| 23 | 25 | 18 | 7 | 7 rework |
+| 24 | 25 | 17 | 8 | 8 rework |
+| 25 | 25 | 15 | 10 | 8 visuales + 2 aclaraciones de contenido señaladas; confirmar solapamiento antes de cerrar |
+| 26 | 25 | 13 | 12 | Informe enumera 10 reworks y 2 asuntos documentales; mantener ambos fuera de integración |
+| 27 | 25 | 16 | 9 | 9 ajustes |
+| 28 | 25 | 16 | 9 | Informe declara 9; solo enumera 8 nombres, falta identificar el noveno |
+| 29 | 25 | 21 | 4 | Informe declara 4, pero enumera 5 nombres; near-miss-report aparece tanto como candidata como rework |
+| 30 | 25 | 17 | 8 | 8 rework |
+| 31 | 25 | 17 | 8 | 8 rework |
+| 32 | 25 | 19 | 6 | 6 rework |
+| 33 | 25 | 18 | 7 | 7 rework/redibujo |
+| 34 | 25 | 14 | 11 | 11 rework |
+| 35 | 25 | 14 | 11 | 11 rework |
+| 36 | 25 | 17 | 8 | 8 rework |
+| 37 | 25 | 15 | 10 | 10 rework |
+| 38 | 18 | 10 | 8 | 8 rework/SME |
+
+## Discrepancias que quedan abiertas (no se corrigen por inferencia)
+1. Tanda 19: el informe enumera 19 candidatas y 5 entradas para revisión, suma 24; se mantiene 1 pendiente sin archivo identificado hasta contrastar el directorio.
+2. Tanda 25: 8 reworks visuales y 2 aclaraciones de contenido; comprobar si las dos aclaraciones están incluidas entre las 15 candidatas o deben mantenerse como dos archivos adicionales pendientes. Para el balance conservador se retienen 10 pendientes.
+3. Tanda 26: 10 reworks visuales más 2 asuntos de documentos de muestra; mantener 12 pendientes en el balance conservador.
+4. Tanda 28: 9 pendientes declarados frente a 8 nombres listados; falta identificar un archivo.
+5. Tanda 29: `near-miss-report.png` aparece tanto en candidatas como en rework; mientras no se corrija su marca de ejemplo, se considera pendiente y se debe retirar del listado de candidatas. El informe dice 4 reworks pero enumera 5 nombres.
+6. El inventario 411 + 232 = 643 es un balance de estado conservador por diferencia. No significa que los 232 estén todos visualmente inspeccionados a resolución completa ni que todos requieran la misma corrección.
+
+## Estado de trabajo
+- **411 candidatas aprobadas** para conservar y avanzar a integración didáctica.
+- **232 pendientes**; no integrarlas todavía.
+- Dentro de pendientes hay corrección visual/textual, rediseño técnico, validación SME y discrepancias de inventario.
+- Se deja todo lo que requiere edición o comprobación especializada pendiente para una fase posterior.
+- Se conservan los originales y no se modifica `main`.
+- No se afirma que las 411 ya estén asignadas a módulos/lecciones ni visibles en la PWA.
+
+## Próxima conciliación
+Para cerrar los seis puntos abiertos, comparar los nombres de archivo de los informes con los directorios de las tandas 19, 25, 26, 28 y 29; actualizar los informes individuales y el CSV maestro solo con evidencia del archivo real. No rellenar huecos por suposición.
