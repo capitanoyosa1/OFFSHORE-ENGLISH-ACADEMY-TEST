@@ -661,7 +661,7 @@
     'competency interview': "assets/generated_batches/OEA_batch29_25_separadas/competency-interview.png",
     'operational decision': "assets/generated_batches/OEA_batch29_25_separadas/operational-decision.png",
     'emergency leadership': "assets/generated_batches/OEA_batch29_25_separadas/emergency-leadership.png",
-    'crew development plan': "assets/generated_batches/OEA_batch30_25_separadas/crew-development-plan.png",
+    'crew development plan': "assets/generated_batches/OEA_batch29_25_separadas/crew-development-plan.png",
     'delegation': "assets/generated_batches/OEA_batch29_25_separadas/delegation.png",
     'situational awareness': "assets/generated_batches/OEA_batch29_25_separadas/situational-awareness.png",
     'decision-making': "assets/generated_batches/OEA_batch29_25_separadas/decision-making.png",
