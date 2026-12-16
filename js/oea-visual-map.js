@@ -377,28 +377,28 @@
     'reference disagreement': 'assets/terms/reference-disagreement.svg',
     'dp alert consequence': 'assets/terms/dp-alert-consequence.svg',
     'thruster response time': 'assets/terms/thruster-response-time.svg',
-    'power reserve margin': 'assets/terms/power-reserve-margin.svg',
-    'dp operating mode': 'assets/terms/dp-operating-mode.svg',
-    'position keeping capability': 'assets/terms/position-keeping-capability.svg',
+    'power reserve margin': 'assets/generated_batches/OEA_batch18_25_separadas/power-reserve-margin.png',
+    'dp operating mode': 'assets/generated_batches/OEA_batch18_25_separadas/dp-operating-mode.png',
+    'position keeping capability': 'assets/generated_batches/OEA_batch18_25_separadas/position-keeping-capability.png',
     'reference sensor status': 'assets/terms/reference-sensor-status.svg',
     'failure mode effect analysis': 'assets/terms/failure-mode-effect-analysis.svg',
     'thruster feedback signal': 'assets/terms/thruster-feedback-signal.svg',
-    'generator load sharing': 'assets/terms/generator-load-sharing.svg',
-    'dp annual trials': 'assets/terms/dp-annual-trials.svg',
+    'generator load sharing': 'assets/generated_batches/OEA_batch18_25_separadas/generator-load-sharing.png',
+    'dp annual trials': 'assets/generated_batches/OEA_batch18_25_separadas/dp-annual-trials.png',
     'operational capability': 'assets/terms/operational-capability.svg',
     'position reference coverage': 'assets/terms/position-reference-coverage.svg',
     'course over ground': 'assets/terms/course-over-ground.svg',
-    'speed over ground': 'assets/terms/speed-over-ground.svg',
-    'set and drift': 'assets/terms/set-and-drift.svg',
+    'speed over ground': 'assets/generated_batches/OEA_batch18_25_separadas/speed-over-ground.png',
+    'set and drift': 'assets/generated_batches/OEA_batch18_25_separadas/set-and-drift.png',
     'cross-track error': 'assets/terms/cross-track-error.svg',
     'wheel-over position': 'assets/terms/wheel-over-position.svg',
-    'parallel indexing': 'assets/terms/parallel-indexing.svg',
-    'radar overlay': 'assets/terms/radar-overlay-bulk-carrier.jpg',
-    'ais target': 'assets/terms/ais-target.svg',
-    'arpa vector': 'assets/terms/arpa-vector.svg',
-    'cpa limit': 'assets/terms/cpa-limit.svg',
-    'tcpa limit': 'assets/terms/tcpa-limit.svg',
-    'safety contour': 'assets/terms/safety-contour.svg',
+    'parallel indexing': 'assets/generated_batches/OEA_batch18_25_separadas/parallel-indexing.png',
+    'radar overlay': 'assets/generated_batches/OEA_batch18_25_separadas/radar-overlay.png',
+    'ais target': 'assets/generated_batches/OEA_batch18_25_separadas/ais-target.png',
+    'arpa vector': 'assets/generated_batches/OEA_batch18_25_separadas/arpa-vector.png',
+    'cpa limit': 'assets/generated_batches/OEA_batch18_25_separadas/cpa-limit.png',
+    'tcpa limit': 'assets/generated_batches/OEA_batch18_25_separadas/tcpa-limit.png',
+    'safety contour': 'assets/generated_batches/OEA_batch18_25_separadas/safety-contour.png',
     'shallow contour': 'assets/terms/shallow-contour.svg',
     'under-keel clearance': 'assets/terms/under-keel-clearance.svg',
     'squat effect': 'assets/terms/squat-effect.svg',
@@ -899,6 +899,11 @@
     "that's a good point": 'assets/terms/thats-a-good-point.svg',
   });
 
+
+  // Batch 18 images were visually approved for vocabulary illustration only.
+  // They are not operational reference data; vessel manuals/SMS/FMEA take precedence.
+  const BATCH18_APPROVED_TERMS = new Set(["ais target","arpa vector","cpa limit","dp annual trials","dp operating mode","generator load sharing","parallel indexing","position keeping capability","power reserve margin","radar overlay","safety contour","set and drift","speed over ground","tcpa limit"]);
+
   function normalize(value) {
     return String(value || '').toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
   }
@@ -1072,7 +1077,7 @@
       img.src = src;
       img.onerror = () => { figure.remove(); };
       const caption = document.createElement('figcaption');
-      caption.textContent = exact ? ('Technical term: ' + term) : 'Shipboard visual context';
+      caption.textContent = exact ? (BATCH18_APPROVED_TERMS.has(normalize(term)) ? ('Illustrative training visual · verify against approved vessel documentation: ' + term) : ('Technical term: ' + term)) : 'Shipboard visual context';
       figure.append(img, caption);
       node.appendChild(figure);
     }
