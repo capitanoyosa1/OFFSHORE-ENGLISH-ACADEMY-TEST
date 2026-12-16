@@ -23,11 +23,11 @@ No recortar títulos, datos ni listas. Se identifican partes de tarjetas vecinas
 - strategic-decision.png
 - tidal-stream-atlas.png
 - training-matrix.png
-- vessel-particulars.png
 - visual-bearing.png
 - wheel-over-calculation.png
 
 ### Rework visual / texto, listas o encuadre
+- route-validation.png — aparece una franja de tarjeta vecina y el rótulo “OK” puede sugerir aprobación universal; rehacer el mensaje didáctico y marcar que la validación depende del plan de viaje y parámetros reales.
 - bridge-watch-handover-checklist.png — la parte inferior del checklist queda fuera del marco; recuperar todas las comprobaciones y el cierre de relevo.
 - distress-call.png — revisar que la pantalla no presente “MAYDAY” repetido como texto de transmisión completo; debe distinguirse la llamada de socorro formal del ejemplo gráfico.
 - echo-sounder-alarm-setting.png — parte inferior del gráfico y escala queda cortada; recuperar unidades, escala y contexto de alarmas.
