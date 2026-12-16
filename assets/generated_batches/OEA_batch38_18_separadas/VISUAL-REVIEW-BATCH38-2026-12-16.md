@@ -66,3 +66,21 @@ Esta aprobación:
 - No implica que los archivos hayan sido copiados a rutas de producción ni que la aplicación ya los esté mostrando.
 
 **Estado de decisión actualizado:** 10 aprobadas como candidatas; las imágenes de rework permanecen en corrección; ninguna queda certificada como procedimiento operacional por esta decisión.
+
+
+## Decisión de rescate individual — pendientes de tanda 38 (16 Dec 2026)
+
+Se inspeccionaron los ocho PNG originales. Todos requieren cambios de contenido/seguridad, no un simple recorte de bordes:
+
+| Archivo | Decisión | Motivo |
+|---|---|---|
+| position-reference-system.png | REDISEÑAR | Todos los sensores aparecen con checks verdes; mostrar selección/configuración y validación dependiente de FMEA, calidad y ASOG, no aptitud automática. |
+| lifting-beam.png | REDISEÑAR | Solo muestra “SWL” sin placa, identificación ni evidencia de certificación; crear ejemplo didáctico con campos ficticios inequívocos, sin capacidad inventada. |
+| simultaneous-operations-matrix.png | REDISEÑAR | Matriz de colores sin leyenda, autoridad ni mitigaciones; añadir contexto de evaluación y aprobación específica del sitio. |
+| isolation-certificate.png | REDISEÑAR | El certificado vacío más una etiqueta no demuestra aislamiento; incluir identificación de fuentes, límites, energía cero, candados, verificación y autorización según LOTO. |
+| permit-validity-period.png | REWORK DE CONTENIDO | Fechas/horas concretas parecen vigencia real y faltan alcance, área, responsables y condiciones; convertir en ejemplo ficticio completo. |
+| lifting-permit.png | REDISEÑAR | Checks verdes sugieren aprobación automática; exigir evidencias, firmas y autorización explícita. |
+| work-at-height-permit.png | REDISEÑAR | No identifica anclaje/sistema anticaídas compatible ni plan de rescate; reconstruir con controles verificables. |
+| securing-point.png | REDISEÑAR | Punto de amarre sin capacidad, identificación ni evidencia estructural; no puede presentarse como punto certificado. |
+
+**Resultado: 0 recuperables mediante simple recorte / 8 requieren rediseño o reconstrucción de contenido.** Se preservan los originales; no se han generado ni sustituido derivados.
