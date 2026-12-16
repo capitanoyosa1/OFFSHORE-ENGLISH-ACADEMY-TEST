@@ -64,3 +64,16 @@ El usuario indicó expresamente: “Todas las que son candidatas hay que aprobar
 
 ## Informes de respaldo
 Cada tanda 15–38 cuenta con su informe visual individual en su carpeta correspondiente, con un apartado de aprobación del usuario. Este registro maestro consolida sus decisiones y no reemplaza esos informes.
+
+
+## Auditoría complementaria de conciliación — tandas 30–34 (16 Dec 2026)
+
+Se contrastaron los PNG reales con las listas de candidatas y rework, y se corrigieron los informes individuales:
+
+- Tanda 30: 25/25 clasificadas, 17 candidatas y 8 pendientes. `sea-time-calculation.png` permanece candidata visual; sus días de servicio son solo un ejemplo y requieren verificación didáctica, no son cómputo oficial.
+- Tanda 31: 25/25 clasificadas, 16 candidatas y 9 pendientes. `shore-based-operations-office.png` se incorporó como candidata no listada. `supplier-quotation.png` y `system-pressure-gauge.png` quedan en rework por contenido incompleto/ambiguo. El registro QA de contacto marca los PNG como referencias de baja resolución, no masters finales; no se debe confundir `KEEP AS LOW-RES REFERENCE` con aprobación final.
+- Tanda 32: 25/25 clasificadas, 19 candidatas y 6 pendientes.
+- Tanda 33: 25/25 clasificadas, 18 candidatas y 7 pendientes. `crane-load-chart.png` queda en rework por mostrar una tabla vacía; se eliminó la repetición de `emergency-response-party.png`.
+- Tanda 34: 25/25 clasificadas, 14 candidatas y 11 pendientes. Se resolvió el solapamiento de `vessel-particulars.png` y se asignó `route-validation.png` a rework.
+
+Los originales no se sobrescribieron. Estas correcciones son de clasificación documental y no equivalen a crear los nuevos diseños ni a aprobarlos para procedimientos operacionales.
