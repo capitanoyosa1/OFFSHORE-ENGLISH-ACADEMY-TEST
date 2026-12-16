@@ -14,7 +14,7 @@ Se conservan títulos, numeración y traducciones cuando existan. Se señalan fr
 - backload.png
 - call-sign.png
 - cargo-manifold-assembly.png
-- crew-development-plan.png
+- sea-time-calculation.png
 - equipment-defect.png
 - equipment-fault.png
 - general-transfer-hose.png
@@ -66,3 +66,10 @@ Se conservan títulos, numeración y traducciones cuando existan. Se señalan fr
 Por instrucción expresa del usuario, quedan **APROBADAS las 17 candidatas visuales enumeradas en este informe**, para conservarlas y avanzar a integración didáctica en OEA.
 
 La aprobación no incluye imágenes señaladas para rework/corrección y no elimina las observaciones técnicas/didácticas específicas que deben resolverse antes de enseñar procedimientos, límites, configuraciones o valores como referencia operacional. Tampoco significa que los archivos ya estén copiados a rutas de producción, asignados a lecciones o visibles en la PWA. Se conservan los originales y no se modifica la rama principal.
+
+
+## Addendum — corrección de nombre en la lista de candidatas (16 Dec 2026)
+
+La lista de candidatas contenía por error crew-development-plan.png, que pertenece a la tanda 29 y no existe en el directorio de la tanda 30. Se sustituye por sea-time-calculation.png, que sí está en los 25 PNG de esta tanda y cuya ilustración representa un registro de tiempo de servicio. Los valores 90/91/92 días deben identificarse como datos ficticios y verificarse aritméticamente antes de usarse como ejemplo de cómputo; no son un requisito universal.
+
+Balance sin cambio: 17 candidatas aprobadas + 8 pendientes = 25 PNG.
