@@ -67,3 +67,10 @@ Se conserva el texto útil y no se recortan títulos ni frases. Se señalan fran
 Por instrucción expresa del usuario, quedan **APROBADAS las 16 candidatas visuales enumeradas en este informe**, para conservarlas y avanzar a integración didáctica en OEA.
 
 La aprobación no incluye imágenes señaladas para rework/corrección y no elimina las observaciones técnicas/didácticas específicas que deben resolverse antes de enseñar procedimientos, límites, configuraciones o valores como referencia operacional. Tampoco significa que los archivos ya estén copiados a rutas de producción, asignados a lecciones o visibles en la PWA. Se conservan los originales y no se modifica la rama principal.
+
+
+## Addendum — conciliación de la imagen no clasificada (16 Dec 2026)
+
+La comparación del informe con los 25 PNG identificó command-experience.png como el único archivo que no estaba en la lista de candidatas ni en la lista de rework. Se abrió el PNG original: muestra a un oficial usando binoculares desde el puente, por lo que comunica vigilancia/observación, no experiencia de mando. Se clasifica como REWORK: crear una escena que represente experiencia de mando, toma de decisiones y liderazgo a bordo sin confundirla con una guardia de vigía.
+
+**Balance confirmado: 16 candidatas aprobadas + 9 pendientes identificados = 25 PNG.** No se añade ninguna aprobación; el original se conserva.
