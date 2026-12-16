@@ -71,3 +71,10 @@ La aprobación es visual/didáctica para conservar los archivos y continuar con 
 ## Trazabilidad
 
 Este archivo reconcilia el documento `VISUAL-REVIEW-BATCH18-2026-12-16.md`, el `mapping.csv` del lote y la instrucción del usuario de excluir `thruster-response-time.png`. La QA CSV del 2026-12-15 se conserva como registro preliminar histórico y no se sobrescribe con esta reconciliación.
+
+
+## Publicación de vista previa — seguimiento
+
+- El flujo de GitHub Actions fue ajustado para evitar el bloqueo del entorno protegido en la rama de staging.
+- Se agregó permiso `actions: read` para que `actions/deploy-pages` pueda consultar los metadatos del artefacto `github-pages`.
+- La sintaxis JavaScript y la carga del artefacto se validaron en una ejecución; la publicación aún debe confirmarse en una ejecución posterior.
