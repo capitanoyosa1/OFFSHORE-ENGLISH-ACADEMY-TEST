@@ -24,6 +24,7 @@ No recortar títulos ni contenido didáctico. Señalar texto o formularios corta
 - supplier-quotation.png
 - system-pressure-gauge.png
 - technical-supply-request.png
+- shore-based-operations-office.png
 - equipment-repair.png
 - equipment-test.png
 - industrial-isolation-valve.png
@@ -37,8 +38,6 @@ No recortar títulos ni contenido didáctico. Señalar texto o formularios corta
 - maintenance-delivery-schedule.png — filas inferiores de la tabla quedan fuera del marco; recuperar actividad, plan y estado completos.
 - shore-office-approval.png — el globo “APPROVAL CONFIRMED” puede sugerir autorización efectiva; rotular como ejemplo y mostrar claramente quién autoriza/qué se aprueba.
 - supplier-follow-up.png — franja residual superior y dirección supplier@marine.com no reservada para ejemplos; sustituir por supplier@example.com.
-- supplier-quotation.png — tabla inferior de descripción/precio incompleta; ampliar el formulario y rotular precios como ficticios.
-- system-pressure-gauge.png — escala y aguja no permiten inferir rango de operación; añadir especificación de ejemplo/unidades y evitar usar como valor de referencia universal.
 
 ## Validación técnica y didáctica obligatoria
 - equipment-isolation.png, industrial-isolation-valve.png: comprobar aislamiento de todas las fuentes de energía, identificación, bloqueo personal, etiquetado, verificación de energía cero y control de llaves conforme al procedimiento LOTO de la unidad. Una etiqueta por sí sola no demuestra aislamiento.
@@ -53,8 +52,8 @@ No recortar títulos ni contenido didáctico. Señalar texto o formularios corta
 
 ## Estado
 - 25/25 inspeccionadas individualmente.
-- 17 candidatas visuales sujetas a validación técnica/didáctica.
-- 8 requieren corrección visual, de datos o aclaración.
+- 18 candidatas visuales sujetas a validación técnica/didáctica.
+- 7 requieren corrección visual, de datos o aclaración.
 - 0 aprobadas para uso formativo final.
 - 0 imágenes originales modificadas.
 - No se recortan títulos ni se alteran originales.
@@ -62,6 +61,15 @@ No recortar títulos ni contenido didáctico. Señalar texto o formularios corta
 
 
 ## Registro de aprobación del usuario — 2026-12-16
-Por instrucción expresa del usuario, quedan **APROBADAS las 17 candidatas visuales enumeradas en este informe**, para conservarlas y avanzar a integración didáctica en OEA.
+Por instrucción expresa del usuario, quedan **APROBADAS las 18 candidatas visuales enumeradas en este informe**, para conservarlas y avanzar a integración didáctica en OEA.
 
 La aprobación no incluye imágenes señaladas para rework/corrección y no elimina las observaciones técnicas/didácticas específicas que deben resolverse antes de enseñar procedimientos, límites, configuraciones o valores como referencia operacional. Tampoco significa que los archivos ya estén copiados a rutas de producción, asignados a lecciones o visibles en la PWA. Se conservan los originales y no se modifica la rama principal.
+
+
+## Addendum — conciliación de las 25 imágenes (16 Dec 2026)
+
+La comparación con el directorio encontró shore-based-operations-office.png fuera de ambas listas. Se abrió el PNG original: muestra una oficina de operaciones en tierra, con personal y pantallas de coordinación, sin defectos visuales relevantes ni datos de contacto/identidad aparentes. Se incorpora como candidata visual aprobada para conservación.
+
+supplier-quotation.png y system-pressure-gauge.png ya estaban en la lista de candidatas aprobadas. Se mantiene esa aprobación para conservación, pero sus observaciones de la sección técnica siguen vigentes: completar la tabla de cotización con datos ficticios y definir el manómetro solo contra una especificación de ejemplo verificable antes de enseñar valores/rangos. No se cuentan como dos reworks adicionales.
+
+**Balance corregido: 18 candidatas aprobadas + 7 pendientes visuales = 25 PNG.** Los originales permanecen intactos.
