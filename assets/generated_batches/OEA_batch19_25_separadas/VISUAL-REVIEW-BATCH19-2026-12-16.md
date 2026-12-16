@@ -63,3 +63,17 @@ No eliminar encabezados ni numeración. No recortar texto útil. Distinguir pres
 Por instrucción expresa del usuario —“Todas las que son candidatas hay que aprobarlas”— quedan **APROBADAS las 19 candidatas visuales enumeradas en este informe**, para conservarlas y avanzar a integración didáctica en OEA.
 
 Esta aprobación aplica únicamente a los archivos incluidos en la lista “Candidatas visuales” de este informe. No aprueba las imágenes señaladas para rework/corrección, ni elimina las observaciones técnicas/didácticas específicas que deben resolverse antes de enseñar procedimientos, límites, configuraciones o valores como referencia operacional. No significa que estos archivos ya estén copiados a rutas de producción, asignados a lecciones o visibles en la PWA. Se conservan los originales y no se modifica la rama principal.
+
+
+## Addendum — conciliación de las 25 imágenes pendientes (16 Dec 2026)
+
+La comparación del informe con los 25 PNG reales de la carpeta identificó dos archivos que no estaban incluidos ni en la lista de candidatas ni en la lista de rework. Se inspeccionaron directamente los originales a resolución completa:
+
+| Archivo | Hallazgo | Disposición |
+|---|---|---|
+| sound-signal-interval.png | Muestra un intervalo fijo de “2 min”. No debe enseñarse como regla universal; el contexto depende de COLREG, tipo/estado del buque y circunstancias. | REWORK: retirar el valor fijo o contextualizarlo inequívocamente como ejemplo no normativo y verificar el contenido. |
+| squat-effect.png | La ilustración comunica visualmente el concepto, pero muestra el nombre “SAAVEDRA TIDE”, lo que puede atribuir la representación genérica a un buque concreto sin referencia auténtica. | HOLD / REWORK: eliminar el nombre identificable o marcarlo claramente como ilustración genérica antes de aprobar. |
+
+La revisión visual directa confirma seis pendientes en total: engine-readiness-status.png, fog-lookout-sector.png, pilot-boarding-speed.png, position-cross-check.png, sound-signal-interval.png y squat-effect.png. Los cuatro primeros mantienen los defectos ya descritos en el informe: contenido cortado, ambigüedad de sectores, transferencia de práctico que requiere comprobación de seguridad y posiciones incompatibles etiquetadas como “CONSISTENT”.
+
+**Resultado conciliado de la tanda 19: 19 candidatas aprobadas para conservación + 6 pendientes identificados = 25 PNG.** No se añade ninguna aprobación nueva. Los seis originales se conservan y no se integran como material final hasta resolver sus observaciones.
