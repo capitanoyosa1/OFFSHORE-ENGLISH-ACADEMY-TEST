@@ -69,3 +69,23 @@ Esta aprobación:
 - No implica que los archivos hayan sido copiados a rutas de producción ni que la aplicación ya los esté mostrando.
 
 **Estado de decisión actualizado:** 15 aprobadas como candidatas; las imágenes de rework permanecen en corrección; ninguna queda certificada como procedimiento operacional por esta decisión.
+
+
+## Decisión de rescate individual — pendientes de tanda 37 (16 Dec 2026)
+
+Se abrieron los diez originales. Se separan los casos en que el arte puede conservarse mediante una copia derivada corregida y los que requieren reconstruir el contenido:
+
+| Archivo | Decisión | Motivo |
+|---|---|---|
+| compass-deviation-card.png | REDISEÑAR | Tabla inferior cortada y cifras con apariencia de datos reales; reconstruir tabla completa con valores didácticos ficticios y explicar variación/desviación. |
+| station-keeping-margin.png | RESCATABLE CON EDICIÓN | Ampliar/recomponer el área de texto cortada y añadir que los márgenes dependen de límites específicos del buque/operación. |
+| weathervaning-mode.png | RESCATABLE CON EDICIÓN | Recuperar el rótulo inferior y añadir que el modo depende de configuración DP, condiciones ambientales y límites aprobados. |
+| position-excursion.png | RESCATABLE CON EDICIÓN | Recuperar “Initial Position” y mostrar ejes/escala claramente ilustrativos. |
+| propeller-pitch-demand.png | RESCATABLE CON EDICIÓN | Limpiar fragmento de tarjeta vecina en el borde superior y añadir que pitch demand no equivale por sí solo a thrust disponible. |
+| thrust-loss.png | REDISEÑAR | Composición contaminada por fragmentos de tarjeta vecina y encuadre incompleto del propulsor/aviso. |
+| drive-off-alert.png | REDISEÑAR | Fragmentos de tarjeta vecina y panel incompleto; además, diferenciar drive-off de drift-off. |
+| consequence-analysis.png | REDISEÑAR | Checks verdes en todas las categorías sugieren aceptación; reconstruir como análisis de consecuencias sin aprobación automática. |
+| blackout-recovery.png | REDISEÑAR | Secuencia simplificada podría enseñarse como procedimiento universal; sustituir por esquema de alto nivel condicionado a FMEA/SMS y autorización. |
+| bus-tie-breaker.png | REDISEÑAR | No se distinguen claramente estados/condiciones del breaker; reconstruir como esquema didáctico y advertir que la maniobra depende de PMS, protecciones, FMEA y procedimientos. |
+
+**Resultado preliminar: 4 rescatables mediante edición derivada / 6 requieren rediseño.** No se alteraron originales ni se generaron todavía los derivados.
