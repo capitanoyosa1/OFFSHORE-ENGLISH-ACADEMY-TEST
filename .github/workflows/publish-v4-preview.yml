@@ -22,15 +22,19 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Check out the V4 test application
+      - name: Check out the audited V4 integration application
         uses: actions/checkout@v4
         with:
+          repository: capitanoyosa1/OFFSHORE-ENGLISH-ACADEMY
+          ref: integration-audited-v4
           path: site
+          persist-credentials: false
 
       - name: Validate application JavaScript
         run: |
           node --check site/oea-update.js
           node --check site/js/oea-scene-enhancer.js
+          node --check site/js/oea-term-image-map.js
           node --check site/js/oea-visual-map.js
           node --check site/assessment-engine.js
           for file in site/course-data*.js; do node --check "$file"; done
