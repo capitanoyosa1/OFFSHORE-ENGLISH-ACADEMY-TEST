@@ -61,3 +61,14 @@ No recortar títulos ni traducciones. Corregir solo el encuadre o la composició
 Por instrucción expresa del usuario, quedan **APROBADAS las 13 candidatas visuales enumeradas en este informe**, para conservarlas y avanzar a integración didáctica en OEA.
 
 La aprobación no incluye imágenes señaladas para rework/corrección y no elimina las observaciones técnicas/didácticas específicas que deben resolverse antes de enseñar procedimientos, límites, configuraciones o valores como referencia operacional. Tampoco significa que los archivos ya estén copiados a rutas de producción, asignados a lecciones o visibles en la PWA. Se conservan los originales y no se modifica la rama principal.
+
+
+## Addendum — conciliación de los 25 PNG (16 Dec 2026)
+
+La comparación con el directorio real encontró dos archivos que no aparecían en las listas de candidatas ni en la lista de diez reworks:
+- inspection-close-out.png: el panel de cierre y la firma quedan parcialmente cortados; además, todos los checks verdes y el rótulo “CLOSED” pueden sugerir cierre automático sin verificación independiente. Mantener en REWORK hasta reconstruir la hoja completa y dejar claro que el cierre exige evidencia y autorización.
+- rest-hour-record.png: muestra 12 horas de trabajo y 12 de descanso durante cada día del ejemplo. No debe conservarse como ejemplo de cumplimiento; rehacer con datos didácticos revisados frente a los requisitos de descanso aplicables y rotularlos como ficticios.
+
+Los diez archivos de rework ya enumerados permanecen pendientes porque faltan filas/campos o se corta texto útil; no se resuelven eliminando bordes. En off-duty-period.png el texto de la traducción también está cortado. equipment-certificate.png y service-provider-report.png requieren además eliminar cualquier apariencia de documento/certificado auténtico y usar datos inequívocamente ficticios.
+
+**Balance confirmado: 13 candidatas aprobadas + 12 pendientes identificados = 25 PNG.** No se añade ninguna aprobación; se conservan los originales sin modificación.
