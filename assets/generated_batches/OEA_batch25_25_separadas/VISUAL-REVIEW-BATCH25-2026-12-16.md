@@ -79,3 +79,9 @@ Se confirmó visualmente además:
 - `work-order-number.png`: recuperar la parte inferior del formulario, incluido el estado.
 
 La inspección visual de esta tanda queda registrada, pero no se ejecutó edición ni sustitución de PNG. El inventario de rework y las validaciones técnicas anteriores siguen vigentes.
+
+
+## Registro de aprobación del usuario — 2026-12-16
+Por instrucción expresa del usuario, quedan **APROBADAS las 15 candidatas visuales enumeradas en este informe**, para conservarlas y avanzar a integración didáctica en OEA.
+
+La aprobación no incluye imágenes señaladas para rework/corrección y no elimina las observaciones técnicas/didácticas específicas que deben resolverse antes de enseñar procedimientos, límites, configuraciones o valores como referencia operacional. Tampoco significa que los archivos ya estén copiados a rutas de producción, asignados a lecciones o visibles en la PWA. Se conservan los originales y no se modifica la rama principal.
