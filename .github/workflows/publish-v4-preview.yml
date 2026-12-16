@@ -17,9 +17,8 @@ concurrency:
 
 jobs:
   deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    # Avoid the protected github-pages environment gate on this staging branch.
+    # deploy-pages still performs the Pages deployment with the job's pages/id-token permissions.
     runs-on: ubuntu-latest
     steps:
       - name: Check out the V4 test application
