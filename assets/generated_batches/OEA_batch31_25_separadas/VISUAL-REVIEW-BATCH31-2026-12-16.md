@@ -21,9 +21,8 @@ No recortar títulos ni contenido didáctico. Señalar texto o formularios corta
 - offshore-logistics.png
 - spare-part-component.png
 - spare-stock-availability.png
-- supplier-quotation.png
-- system-pressure-gauge.png
 - technical-supply-request.png
+- shore-based-operations-office.png
 - shore-based-operations-office.png
 - equipment-repair.png
 - equipment-test.png
@@ -73,3 +72,8 @@ La comparación con el directorio encontró shore-based-operations-office.png fu
 supplier-quotation.png y system-pressure-gauge.png ya estaban en la lista de candidatas aprobadas. Se mantiene esa aprobación para conservación, pero sus observaciones de la sección técnica siguen vigentes: completar la tabla de cotización con datos ficticios y definir el manómetro solo contra una especificación de ejemplo verificable antes de enseñar valores/rangos. No se cuentan como dos reworks adicionales.
 
 **Balance corregido: 18 candidatas aprobadas + 7 pendientes visuales = 25 PNG.** Los originales permanecen intactos.
+
+
+## Addendum — conciliación de archivos y duplicidades (16 Dec 2026)
+
+El directorio contiene 25 PNG. shore-based-operations-office.png no estaba clasificada; se inspeccionó y se añade como candidata visual para conservar, sujeta a validación didáctica. supplier-quotation.png y system-pressure-gauge.png aparecían a la vez como candidatas y rework: se retiran de candidatas y permanecen en REWORK porque la tabla de cotización está incompleta y el manómetro no permite establecer rango/unidades de referencia. Balance final: 16 candidatas + 9 pendientes = 25 PNG.
