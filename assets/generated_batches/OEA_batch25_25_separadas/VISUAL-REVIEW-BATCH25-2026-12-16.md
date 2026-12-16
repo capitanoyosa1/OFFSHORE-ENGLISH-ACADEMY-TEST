@@ -85,3 +85,14 @@ La inspección visual de esta tanda queda registrada, pero no se ejecutó edici�
 Por instrucción expresa del usuario, quedan **APROBADAS las 15 candidatas visuales enumeradas en este informe**, para conservarlas y avanzar a integración didáctica en OEA.
 
 La aprobación no incluye imágenes señaladas para rework/corrección y no elimina las observaciones técnicas/didácticas específicas que deben resolverse antes de enseñar procedimientos, límites, configuraciones o valores como referencia operacional. Tampoco significa que los archivos ya estén copiados a rutas de producción, asignados a lecciones o visibles en la PWA. Se conservan los originales y no se modifica la rama principal.
+
+
+## Addendum — disposición de los 10 pendientes (16 Dec 2026)
+
+Se revisaron los PNG pendientes directamente. Los ocho archivos de integridad visual mantienen información útil cortada en el borde inferior; no es posible recuperarla mediante un recorte exterior. Se mantienen en REWORK: defect-register.png, lifeboat-inventory-sheet.png, likelihood-rating.png, operational-readiness.png, risk-matrix.png, risk-tolerance.png, severity-rating.png y work-order-number.png.
+
+Se identificaron además dos archivos fuera de la lista de candidatas que requieren corrección de contenido antes de conservarlos como recursos didácticos:
+- class-recommendation.png: “Maintain class” puede parecer una recomendación auténtica o automática de una sociedad de clasificación. Mantener solo como caso ficticio, con marca visible “SAMPLE / TRAINING EXAMPLE” y sin emblemas/datos que sugieran un survey real.
+- service-due-date.png: muestra “15 DEC 2026”, fecha anterior a la auditoría del 16 DEC 2026. Marcar como ejemplo histórico/ficticio y evitar que parezca una fecha de mantenimiento vigente.
+
+**Balance confirmado: 15 candidatas aprobadas + 10 pendientes identificados = 25 PNG.** No se añade ninguna aprobación. Los derivados deben guardarse en rutas nuevas; los originales permanecen intactos.
