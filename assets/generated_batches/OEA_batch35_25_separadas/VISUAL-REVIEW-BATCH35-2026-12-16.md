@@ -72,4 +72,4 @@ Esta aprobación:
 - No aprueba las imágenes enumeradas en la sección de rework.
 - No implica que los archivos hayan sido copiados a rutas de producción ni que la aplicación ya los esté mostrando.
 
-**Estado de decisión actualizado:** 14 aprobadas como candidatas; las imágenes de rework permanecen en corrección; ninguna queda certificada como procedimiento operacional por esta decisión.
+**Estado de decisión actualizado:** 17 aprobadas como candidatas; las imágenes de rework permanecen en corrección; ninguna queda certificada como procedimiento operacional por esta decisión.
