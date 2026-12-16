@@ -33,6 +33,7 @@ No recortar títulos ni diagramas informativos. Corregir texto truncado, errores
 
 ### Rework visual / errores de texto, encuadre o integridad
 - crane-slew-limit.png — el letrero dice “CRANG SLEW LIMIT” en vez de “CRANE SLEW LIMIT”; corregir el error tipográfico.
+- crane-load-chart.png — la tabla de capacidad aparece vacía/sin valores y no enseña cómo leer una curva o tabla de carga; reconstruir como ejemplo didáctico claramente ficticio, legible y condicionado a radio, configuración, pluma y manual del fabricante.
 - crane-wire-termination.png — la ilustración de terminación con clips requiere comprobar orientación, número, separación y montaje; no aprobar como guía de instalación sin redibujo técnico.
 - emergency-response-party.png — título “Emergency Response Party” queda truncado a la derecha; reencuadrar sin perder la palabra completa.
 - lifting-point-identification.png — el letrero inferior “LIFTING POINT” queda cortado por el borde inferior; recuperar el rótulo completo.
@@ -75,3 +76,8 @@ La aprobación no incluye imágenes señaladas para rework/corrección y no elim
 La comparación con los 25 PNG encontró crane-load-chart.png fuera de las listas de candidatas y rework. Se inspeccionó el original: el título está completo, el diagrama de grúa y la cuadrícula vacía son legibles y no se muestran capacidades, radios ni valores operativos concretos. Se incorpora como candidata visual aprobada para conservación, con la condición de que cualquier versión didáctica lleve una indicación visible de “ILLUSTRATIVE ONLY” y nunca se use como tabla de carga real. La capacidad depende de la configuración, radio, pluma, reeving, condiciones y tabla del fabricante.
 
 **Balance corregido: 19 candidatas aprobadas + 6 pendientes visuales = 25 PNG.** Los originales permanecen intactos.
+
+
+## Addendum — conciliación de archivos (16 Dec 2026)
+
+Se eliminó la repetición de emergency-response-party.png en la lista de rework. crane-load-chart.png no estaba clasificada: el PNG original muestra una tabla sin valores ni leyenda de lectura, por lo que se añade a REWORK y no se aprueba como recurso explicativo. Balance final: 18 candidatas + 7 pendientes = 25 PNG.
