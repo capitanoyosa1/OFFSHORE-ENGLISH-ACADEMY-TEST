@@ -52,3 +52,17 @@ Alcance: inspección individual de los 18 PNG identificados en `mapping.csv` (fi
 
 ## Estado
 Tanda 38 auditada visualmente: 10 candidatas retenidas, 8 en rework y 0 aprobadas para integración final. Las candidatas aún requieren validación técnica/didáctica; esta inspección visual no certifica equipos de izaje, permisos, puntos de amarre ni configuración DP.
+
+
+## Decisión del responsable del proyecto — aprobación de candidatas (2026-12-16)
+
+Por instrucción del usuario, las **10 imágenes incluidas en la sección de candidatas visuales quedan APROBADAS como recursos candidatos para conservar y avanzar en el curso OEA**. Ya no se consideran pendientes de aceptación visual.
+
+Esta aprobación:
+- Autoriza conservarlas y pasarlas a la etapa de integración didáctica y asignación a lecciones.
+- No elimina las correcciones específicas de texto/encuadre que pudieran detectarse durante el montaje.
+- No certifica exactitud operacional ni reemplaza validación de SME contra manuales, FMEA, SMS, GMDSS, SMCP, normas y documentación del equipo.
+- No aprueba las imágenes enumeradas en la sección de rework.
+- No implica que los archivos hayan sido copiados a rutas de producción ni que la aplicación ya los esté mostrando.
+
+**Estado de decisión actualizado:** 10 aprobadas como candidatas; las imágenes de rework permanecen en corrección; ninguna queda certificada como procedimiento operacional por esta decisión.
