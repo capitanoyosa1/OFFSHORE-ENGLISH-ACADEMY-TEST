@@ -25,6 +25,7 @@ Se conservan títulos, numeración y traducciones cuando existan. Se señalan fr
 - professional-development.png
 - sea-state.png
 - task-completed-status.png
+- sea-time-calculation.png — el registro muestra 90/91/92 días sin fechas completas ni regla de cómputo; rehacer como ejemplo claramente ficticio, con fechas verificables y método de cálculo explicado. No presentarlo como cómputo válido de servicio.
 - transfer-hose-disconnection.png
 - vhf-radio.png
 - weather-window.png
@@ -54,8 +55,8 @@ Se conservan títulos, numeración y traducciones cuando existan. Se señalan fr
 
 ## Estado
 - 25/25 inspeccionadas individualmente.
-- 17 candidatas visuales sujetas a validación técnica/didáctica.
-- 8 requieren corrección visual o aclaración de contenido/documento.
+- 16 candidatas visuales sujetas a validación técnica/didáctica.
+- 9 requieren corrección visual o aclaración de contenido/documento.
 - 0 aprobadas para uso formativo final.
 - 0 imágenes originales modificadas.
 - No se recortan títulos ni se alteran originales.
@@ -73,3 +74,8 @@ La aprobación no incluye imágenes señaladas para rework/corrección y no elim
 La lista de candidatas contenía por error crew-development-plan.png, que pertenece a la tanda 29 y no existe en el directorio de la tanda 30. Se sustituye por sea-time-calculation.png, que sí está en los 25 PNG de esta tanda y cuya ilustración representa un registro de tiempo de servicio. Los valores 90/91/92 días deben identificarse como datos ficticios y verificarse aritméticamente antes de usarse como ejemplo de cómputo; no son un requisito universal.
 
 Balance sin cambio: 17 candidatas aprobadas + 8 pendientes = 25 PNG.
+
+
+## Addendum — conciliación de archivos (16 Dec 2026)
+
+El directorio contiene 25 PNG. crew-development-plan.png no pertenece a esta carpeta (se elimina de este informe). sea-time-calculation.png no estaba clasificada: se inspeccionó el original y queda en REWORK por mostrar cifras de días de servicio sin fechas ni regla de cómputo verificables. Balance final: 16 candidatas + 9 pendientes = 25 PNG.
