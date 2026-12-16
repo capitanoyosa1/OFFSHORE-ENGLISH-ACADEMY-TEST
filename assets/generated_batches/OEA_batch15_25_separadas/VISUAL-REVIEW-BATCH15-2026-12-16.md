@@ -56,3 +56,9 @@ Las 25 imágenes mantienen una línea gráfica coherente de ilustración digital
 - 1 imagen requiere corrección/confirmación de contenido: collision-bulkhead.png.
 - Los títulos y traducciones se conservan; no se recortan.
 - No se modificó `main`.
+
+
+## Registro de aprobación del usuario — 2026-12-16
+Por instrucción expresa del usuario —“Todas las que son candidatas hay que aprobarlas”— quedan **APROBADAS las 24 candidatas visuales enumeradas en este informe**, para conservarlas y avanzar a integración didáctica en OEA.
+
+Esta aprobación aplica únicamente a los archivos incluidos en la lista “Candidatas visuales” de este informe. No aprueba las imágenes señaladas para rework/corrección, ni elimina las observaciones técnicas/didácticas específicas que deben resolverse antes de enseñar procedimientos, límites, configuraciones o valores como referencia operacional. No significa que estos archivos ya estén copiados a rutas de producción, asignados a lecciones o visibles en la PWA. Se conservan los originales y no se modifica la rama principal.
