@@ -12,7 +12,6 @@ No recortar títulos ni diagramas informativos. Corregir texto truncado, errores
 
 ### Candidatas visuales para conservar, sujetas a validación técnica/didáctica
 - cargo-shift.png
-- crane-load-chart.png
 - chart-datum.png
 - container-lashing-bridge.png
 - deck-cargo-securing-manual.png
@@ -32,8 +31,8 @@ No recortar títulos ni diagramas informativos. Corregir texto truncado, errores
 - vessel-damage-report.png
 
 ### Rework visual / errores de texto, encuadre o integridad
-- crane-slew-limit.png — el letrero dice “CRANG SLEW LIMIT” en vez de “CRANE SLEW LIMIT”; corregir el error tipográfico.
 - crane-load-chart.png — la tabla de capacidad aparece vacía/sin valores y no enseña cómo leer una curva o tabla de carga; reconstruir como ejemplo didáctico claramente ficticio, legible y condicionado a radio, configuración, pluma y manual del fabricante.
+- crane-slew-limit.png — el letrero dice “CRANG SLEW LIMIT” en vez de “CRANE SLEW LIMIT”; corregir el error tipográfico.
 - crane-wire-termination.png — la ilustración de terminación con clips requiere comprobar orientación, número, separación y montaje; no aprobar como guía de instalación sin redibujo técnico.
 - emergency-response-party.png — título “Emergency Response Party” queda truncado a la derecha; reencuadrar sin perder la palabra completa.
 - lifting-point-identification.png — el letrero inferior “LIFTING POINT” queda cortado por el borde inferior; recuperar el rótulo completo.
