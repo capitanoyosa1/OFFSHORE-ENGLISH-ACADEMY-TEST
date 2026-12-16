@@ -61,3 +61,9 @@ Los títulos bilingües son parte del material didáctico y no se recortan. Se i
 - 0 imágenes originales modificadas.
 - No se recortan títulos ni se alteran originales.
 - No se modificó `main`.
+
+
+## Registro de aprobación del usuario — 2026-12-16
+Por instrucción expresa del usuario —“Todas las que son candidatas hay que aprobarlas”— quedan **APROBADAS las 11 candidatas visuales enumeradas en este informe**, para conservarlas y avanzar a integración didáctica en OEA.
+
+Esta aprobación aplica únicamente a los archivos incluidos en la lista “Candidatas visuales” de este informe. No aprueba las imágenes señaladas para rework/corrección, ni elimina las observaciones técnicas/didácticas específicas que deben resolverse antes de enseñar procedimientos, límites, configuraciones o valores como referencia operacional. No significa que estos archivos ya estén copiados a rutas de producción, asignados a lecciones o visibles en la PWA. Se conservan los originales y no se modifica la rama principal.
