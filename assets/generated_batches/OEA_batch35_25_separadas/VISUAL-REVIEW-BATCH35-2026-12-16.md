@@ -59,3 +59,17 @@ Hay fragmentos de marcos o tarjetas vecinas en algunos bordes superior/inferior.
 
 ## Estado y siguiente paso
 La tanda queda auditada visualmente, pero ninguna imagen está aprobada para uso formativo final. Las ocho marcadas como rework deben corregirse primero; las otras 17 requieren validación técnica/didáctica y comprobación de mapeo antes de integrarse. Mantener intactos los originales y guardar cada corrección como archivo derivado nuevo.
+
+
+## Decisión del responsable del proyecto — aprobación de candidatas (2026-12-16)
+
+Por instrucción del usuario, las **14 imágenes incluidas en la sección de candidatas visuales quedan APROBADAS como recursos candidatos para conservar y avanzar en el curso OEA**. Ya no se consideran pendientes de aceptación visual.
+
+Esta aprobación:
+- Autoriza conservarlas y pasarlas a la etapa de integración didáctica y asignación a lecciones.
+- No elimina las correcciones específicas de texto/encuadre que pudieran detectarse durante el montaje.
+- No certifica exactitud operacional ni reemplaza validación de SME contra manuales, FMEA, SMS, GMDSS, SMCP, normas y documentación del equipo.
+- No aprueba las imágenes enumeradas en la sección de rework.
+- No implica que los archivos hayan sido copiados a rutas de producción ni que la aplicación ya los esté mostrando.
+
+**Estado de decisión actualizado:** 14 aprobadas como candidatas; las imágenes de rework permanecen en corrección; ninguna queda certificada como procedimiento operacional por esta decisión.
