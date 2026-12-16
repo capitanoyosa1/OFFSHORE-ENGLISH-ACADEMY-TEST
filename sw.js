@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-inline-term-bubbles-audio-only-08-20261215";
+const CACHE = "oea-course-v4-batch18-approved-visuals-20261216";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -26,6 +26,21 @@ const MODULE_IMAGES = [
 const CORE = [
   "./", "./index.html", "./manifest.webmanifest", "./assets/cover-ship.jpg",
   "./assets/icon-192.png", "./assets/icon-512.png",
+  // Batch 18: 14 visually approved term illustrations (technical caveats shown in the viewer).
+  "./assets/generated_batches/OEA_batch18_25_separadas/ais-target.png",
+  "./assets/generated_batches/OEA_batch18_25_separadas/arpa-vector.png",
+  "./assets/generated_batches/OEA_batch18_25_separadas/cpa-limit.png",
+  "./assets/generated_batches/OEA_batch18_25_separadas/dp-annual-trials.png",
+  "./assets/generated_batches/OEA_batch18_25_separadas/dp-operating-mode.png",
+  "./assets/generated_batches/OEA_batch18_25_separadas/generator-load-sharing.png",
+  "./assets/generated_batches/OEA_batch18_25_separadas/parallel-indexing.png",
+  "./assets/generated_batches/OEA_batch18_25_separadas/position-keeping-capability.png",
+  "./assets/generated_batches/OEA_batch18_25_separadas/power-reserve-margin.png",
+  "./assets/generated_batches/OEA_batch18_25_separadas/radar-overlay.png",
+  "./assets/generated_batches/OEA_batch18_25_separadas/safety-contour.png",
+  "./assets/generated_batches/OEA_batch18_25_separadas/set-and-drift.png",
+  "./assets/generated_batches/OEA_batch18_25_separadas/speed-over-ground.png",
+  "./assets/generated_batches/OEA_batch18_25_separadas/tcpa-limit.png",
   "./assets/01_mesa_de_cartas.jpg", "./assets/02_controles_de_proa.jpg",
   "./assets/03_consola_dp.jpg", "./assets/04_socaire.jpg",
   "./assets/05_cubierta.jpg", "./assets/06_departamento_de_maquinas.jpg",
