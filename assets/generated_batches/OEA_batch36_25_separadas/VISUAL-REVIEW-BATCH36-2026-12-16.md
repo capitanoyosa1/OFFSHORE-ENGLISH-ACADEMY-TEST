@@ -73,3 +73,21 @@ Esta aprobación:
 - No implica que los archivos hayan sido copiados a rutas de producción ni que la aplicación ya los esté mostrando.
 
 **Estado de decisión actualizado:** 17 aprobadas como candidatas; las imágenes de rework permanecen en corrección; ninguna queda certificada como procedimiento operacional por esta decisión.
+
+
+## Decisión de rescate individual — pendientes de tanda 36 (16 Dec 2026)
+
+Se inspeccionaron los ocho PNG originales a tamaño completo. No hay un defecto que se resuelva solo recortando el borde: todos requieren corregir contenido o reconstruir el ejemplo. Se conserva el arte original como referencia, sin aprobarlo para uso final.
+
+| Archivo | Decisión | Motivo |
+|---|---|---|
+| status-update-interval.png | REWORK DE CONTENIDO | Los intervalos 15/30/60 min se presentan como universales; sustituir por “as defined by the approved plan/authority”. |
+| correction-procedure.png | REWORK DE CONTENIDO | Incluye coordenadas concretas como dato operativo; convertirlas en coordenadas ficticias marcadas y mostrar un read-back completo. |
+| critical-message-format.png | REDISEÑAR | Incluye nombre de buque, destinatarios, posición y emergencia como si fueran datos reales; usar campos vacíos/ejemplo ficticio. |
+| emergency-call-sign.png | REDISEÑAR | Repite “SAAVEDRA TIDE” y un call sign inventado; usar [VESSEL NAME AS ASSIGNED] y [CALL SIGN AS ASSIGNED]. |
+| message-acknowledgement-time.png | REWORK DE CONTENIDO | ID y timestamps exactos parecen registro real; dejar campos vacíos o marcarlos de forma visible como datos ficticios. |
+| emergency-contact-list.png | REDISEÑAR | Los teléfonos con formato real podrían memorizarse/llamarse por error; sustituirlos por campos vacíos que se completen desde la lista oficial vigente. |
+| message-authentication.png | REDISEÑAR | “AUTHENTICATED” y checks genéricos prometen una verificación automática; explicar verificación según canales/procedimientos aprobados. |
+| readiness-declaration.png | REDISEÑAR | Declara readiness del buque/tripulación/sistemas sin comprobación ni autorización; convertir en plantilla condicionada a evidencias y autoridad. |
+
+**Resultado de rescate por simple recorte: 0/8.** Cuatro requieren sustitución importante de datos/texto y cuatro reconstrucción didáctica; el arte original puede servir de referencia visual, pero ninguno queda aprobado en su estado actual.
