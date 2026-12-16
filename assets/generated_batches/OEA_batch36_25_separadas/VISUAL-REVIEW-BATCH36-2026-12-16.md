@@ -59,3 +59,17 @@ Solo recortar sobrantes de marcos o fragmentos de tarjetas vecinas si no se pier
 
 ## Estado
 Tanda 36 auditada visualmente: 17 retenidas como candidatas, 8 en rework y 0 aprobadas para integración final. El registro no implica que las imágenes estén técnicamente verificadas ni listas para uso operativo.
+
+
+## Decisión del responsable del proyecto — aprobación de candidatas (2026-12-16)
+
+Por instrucción del usuario, las **17 imágenes incluidas en la sección de candidatas visuales quedan APROBADAS como recursos candidatos para conservar y avanzar en el curso OEA**. Ya no se consideran pendientes de aceptación visual.
+
+Esta aprobación:
+- Autoriza conservarlas y pasarlas a la etapa de integración didáctica y asignación a lecciones.
+- No elimina las correcciones específicas de texto/encuadre que pudieran detectarse durante el montaje.
+- No certifica exactitud operacional ni reemplaza validación de SME contra manuales, FMEA, SMS, GMDSS, SMCP, normas y documentación del equipo.
+- No aprueba las imágenes enumeradas en la sección de rework.
+- No implica que los archivos hayan sido copiados a rutas de producción ni que la aplicación ya los esté mostrando.
+
+**Estado de decisión actualizado:** 17 aprobadas como candidatas; las imágenes de rework permanecen en corrección; ninguna queda certificada como procedimiento operacional por esta decisión.
