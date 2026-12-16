@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-batch18-approved-visuals-20261216";
+const CACHE = "oea-course-v4-approved-visuals-batches15-33-20261216";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -89,6 +89,9 @@ const CORE = [
   "./assets/terms/vessel-call-sign.svg",
   ...MODULE_IMAGES, ...MODULES
 ];
+  // Approved visual assets from batches 15–33 are routed by js/oea-visual-map.js.
+  // They are intentionally cached on first successful online request by the fetch handler below,
+  // rather than bulk-precached, to avoid a large all-or-nothing PWA install.
 const OPTIONAL_SCENES = [
   "./assets/bridge-navigation.jpg", "./assets/radio-vhf.jpg",
   "./assets/engine-room.jpg", "./assets/dp-operations.jpg",
