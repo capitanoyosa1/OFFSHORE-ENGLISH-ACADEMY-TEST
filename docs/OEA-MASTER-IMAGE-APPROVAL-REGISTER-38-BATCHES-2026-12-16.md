@@ -12,9 +12,9 @@ El usuario indicó expresamente: “Todas las que son candidatas hay que aprobar
 | Tandas 1–6 | 27 paneles descritos en el registro histórico | No contabilizadas como aprobadas | Repeticiones y recortes por resolver | Inventario preliminar de collages |
 | Tandas 7–12 | No reconciliado en esta rama | — | — | Pendiente de recuperar registro y revisar |
 | Tandas 13–14 | 50 PNG (25 por tanda) | 0 | 50 sin decisión individual | Screening de contacto/archivo, sin informe visual individual de aprobación |
-| Tandas 15–33 | 475 PNG (19 × 25) | 341 | 134 | Aprobación registrada en informes individuales |
+| Tandas 15–33 | 475 PNG (19 × 25) | 343 | 132 | Aprobación registrada en informes individuales |
 | Tandas 34–38 | 118 PNG (25+25+25+25+18) | 73 | 45 | Aprobación registrada en informes individuales |
-| **Tandas 13–38** | **643 PNG** | **414 aprobadas** | **229 sin aprobación individual** | **Estado parcial documentado** |
+| **Tandas 13–38** | **643 PNG** | **416 aprobadas** | **227 sin aprobación individual** | **Estado parcial documentado** |
 
 ## Desglose de candidatas aprobadas y rework
 
@@ -36,15 +36,15 @@ El usuario indicó expresamente: “Todas las que son candidatas hay que aprobar
 | 28 | 25 | 16 | 9 |
 | 29 | 25 | 21 | 4 |
 | 30 | 25 | 17 | 8 |
-| 31 | 25 | 17 | 8 |
+| 31 | 25 | 18 | 7 |
 | 32 | 25 | 19 | 6 |
-| 33 | 25 | 18 | 7 |
+| 33 | 25 | 19 | 6 |
 | 34 | 25 | 14 | 11 |
 | 35 | 25 | 17 | 8 |
 | 36 | 25 | 17 | 8 |
 | 37 | 25 | 15 | 10 |
 | 38 | 18 | 10 | 8 |
-| **15–38** | **593** | **414** | **179** |
+| **15–38** | **593** | **416** | **177** |
 
 * En las tandas 19, 21, 25 y 26 el texto de los informes describe observaciones superpuestas o entradas que requieren aclaración técnica/didáctica; la cifra de rework de esta tabla se calcula como total de PNG menos candidatas enumeradas, no como conteo de defectos únicos. No implica que todas esas entradas tengan el mismo tipo de corrección.
 
@@ -59,7 +59,7 @@ El usuario indicó expresamente: “Todas las que son candidatas hay que aprobar
 ## Pendientes para cerrar las 38 tandas
 1. Recuperar e inspeccionar los registros y recursos de las tandas 1–12; no se asigna un estado por suposición.
 2. Realizar revisión individual de las tandas 13 y 14, que están presentes en el inventario de 643 PNG pero carecen de informes de aprobación por tanda.
-3. Corregir las 179 imágenes pendientes de las tandas 15–38 de las tandas 15–38.
+3. Corregir las 177 imágenes pendientes de las tandas 15–38 de las tandas 15–38.
 4. Después, asignar las candidatas aprobadas a los términos, módulos, lecciones y secciones correctos; verificar duplicados y visualización/offline en Android y Apple.
 
 ## Informes de respaldo
