@@ -81,3 +81,17 @@ Se contrastaron los PNG reales con las listas de candidatas y rework, y se corri
 - Tanda 34: 25/25 clasificadas, 14 candidatas y 11 pendientes. Se resolvió el solapamiento de `vessel-particulars.png` y se asignó `route-validation.png` a rework.
 
 Los originales no se sobrescribieron. Estas correcciones son de clasificación documental y no equivalen a crear los nuevos diseños ni a aprobarlos para procedimientos operacionales.
+
+
+## Revisión de rescate individual — tandas 35–38 (16 Dec 2026)
+
+Se abrieron los 34 PNG pendientes de las tandas 35–38 a tamaño completo y se registró una decisión por archivo:
+
+- Tanda 35: 8/8 requieren rediseño del contenido; 0 se recuperan con simple recorte. Problemas de fraseología SMCP, contenido incompleto, jerarquía de prioridades y respuestas inseguras.
+- Tanda 36: 8/8 requieren corrección/rediseño de contenido; 0 se recuperan con simple recorte. Se eliminarán identificadores, posiciones, teléfonos, timestamps y declaraciones de readiness que parezcan datos/estados reales.
+- Tanda 37: 4/10 son rescatables mediante edición derivada (station-keeping-margin, weathervaning-mode, position-excursion, propeller-pitch-demand); 6/10 requieren rediseño (compass-deviation-card, thrust-loss, drive-off-alert, consequence-analysis, blackout-recovery, bus-tie-breaker).
+- Tanda 38: 8/8 requieren rediseño o reconstrucción de contenido; 0 se recuperan con simple recorte. Los temas incluyen referencias DP, izaje, SIMOPS, aislamiento, permisos y puntos de sujeción.
+
+**Balance de rescate de tandas 35–38: 4 recuperables mediante edición derivada y 30 que requieren rediseño/reconstrucción.** Los 34 originales permanecen intactos. No se han generado todavía las imágenes derivadas ni se han integrado como aprobadas.
+
+La fase de rescate debe producir copias nuevas en carpetas de revisión, conservar los originales, validar terminología/seguridad y someter los resultados a aprobación antes de sustituir referencias en el curso.
