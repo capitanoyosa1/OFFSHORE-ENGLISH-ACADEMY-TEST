@@ -61,3 +61,9 @@ Se conserva el texto útil y no se recortan títulos ni frases. Se señalan fran
 - 0 imágenes originales modificadas.
 - No se recortan títulos ni se alteran originales.
 - No se modificó `main`.
+
+
+## Registro de aprobación del usuario — 2026-12-16
+Por instrucción expresa del usuario, quedan **APROBADAS las 16 candidatas visuales enumeradas en este informe**, para conservarlas y avanzar a integración didáctica en OEA.
+
+La aprobación no incluye imágenes señaladas para rework/corrección y no elimina las observaciones técnicas/didácticas específicas que deben resolverse antes de enseñar procedimientos, límites, configuraciones o valores como referencia operacional. Tampoco significa que los archivos ya estén copiados a rutas de producción, asignados a lecciones o visibles en la PWA. Se conservan los originales y no se modifica la rama principal.
