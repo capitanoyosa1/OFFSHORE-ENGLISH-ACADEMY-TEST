@@ -12,6 +12,7 @@ Los títulos bilingües son parte del material didáctico y no se recortan. Se i
 
 ### Candidatas visuales para conservar, sujetas a validación técnica
 - bulk-tank-valve.png
+- client-representative.png
 - bulk-transfer-checklist.png
 - cargo-hose-pressure-rating.png
 - cargo-sample-bottle.png
@@ -64,6 +65,13 @@ Los títulos bilingües son parte del material didáctico y no se recortan. Se i
 
 
 ## Registro de aprobación del usuario — 2026-12-16
-Por instrucción expresa del usuario —“Todas las que son candidatas hay que aprobarlas”— quedan **APROBADAS las 11 candidatas visuales enumeradas en este informe**, para conservarlas y avanzar a integración didáctica en OEA.
+Por instrucción expresa del usuario —“Todas las que son candidatas hay que aprobarlas”— quedan **APROBADAS las 12 candidatas visuales enumeradas en este informe**, para conservarlas y avanzar a integración didáctica en OEA.
 
 Esta aprobación aplica únicamente a los archivos incluidos en la lista “Candidatas visuales” de este informe. No aprueba las imágenes señaladas para rework/corrección, ni elimina las observaciones técnicas/didácticas específicas que deben resolverse antes de enseñar procedimientos, límites, configuraciones o valores como referencia operacional. No significa que estos archivos ya estén copiados a rutas de producción, asignados a lecciones o visibles en la PWA. Se conservan los originales y no se modifica la rama principal.
+
+
+## Addendum — clasificación de client-representative.png (16 Dec 2026)
+
+La comparación con los 25 PNG identificó client-representative.png como el único archivo sin clasificación. Se abrió el original: la escena muestra claramente a un representante del cliente en una instalación offshore conversando con un oficial del buque; no se observan títulos cortados, franjas residuales ni datos identificables. Se incorpora como candidata visual aprobada para conservación. Los roles y la autoridad del representante deben contextualizarse según contrato, sitio y SMS; la imagen no establece una cadena de mando universal.
+
+**Balance corregido: 12 candidatas aprobadas + 13 pendientes = 25 PNG.**
