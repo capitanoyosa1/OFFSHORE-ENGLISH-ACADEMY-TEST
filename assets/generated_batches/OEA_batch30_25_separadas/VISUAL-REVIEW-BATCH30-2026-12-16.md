@@ -21,6 +21,7 @@ Se conservan títulos, numeración y traducciones cuando existan. Se señalan fr
 - marine-maintenance-technician.png
 - operational-judgement.png
 - performance-gap.png
+- sea-time-calculation.png
 - professional-development.png
 - sea-state.png
 - task-completed-status.png
@@ -29,7 +30,6 @@ Se conservan títulos, numeración y traducciones cuando existan. Se señalan fr
 - weather-window.png
 
 ### Rework visual / composición y contenido
-- sea-time-calculation.png — el registro muestra 90/91/92 días sin fechas completas ni regla de cómputo; rehacer como ejemplo claramente ficticio, con fechas verificables y método de cálculo explicado. No presentarlo como cómputo válido de servicio.
 - appraisal-record.png — la parte inferior de la lista del formulario queda cortada; recuperar todos los campos.
 - career-progression.png — la categoría inicial “A/B” queda parcialmente fuera del borde inferior/izquierdo; reencuadrar para mostrar toda la progresión.
 - command-endorsement.png — documento con sello/emblema y formato de credencial; rediseñar como esquema didáctico claramente ficticio, sin apariencia de endoso oficial.
