@@ -1,0 +1,63 @@
+# OEA – revisión visual de la tanda 25
+
+Fecha: 2026-12-16  
+Rama: `image-inventory-audit-2026-12-15`  
+Alcance: inspección visual individual de los 25 PNG de la tanda 25.
+
+## Criterio aplicado
+Conservar encabezados y traducciones. No recortar títulos para ocultar problemas de composición. Las tablas y listas deben quedar completas; los datos de mantenimiento, riesgo y clase deben rotularse como ejemplos y no como decisiones reales.
+
+## Resultado visual
+25/25 imágenes abiertas e inspeccionadas. Temas: PMS, defectos, órdenes de trabajo, mantenimiento, equipos de emergencia, SCBA, inspecciones estatutarias, riesgo y acciones correctivas.
+
+### Candidatas visuales para conservar, sujetas a validación técnica
+- additional-safeguard.png
+- breathing-apparatus-facepiece.png
+- close-out-evidence.png
+- corrective-action-owner.png
+- emergency-light-battery.png
+- fire-damper-test.png
+- fire-extinguisher-seal.png
+- lesson-learned-bulletin.png
+- maintenance-history.png
+- overdue-task.png
+- planned-maintenance-system.png
+- replacement-record.png
+- safety-committee-minutes.png
+- safety-observation-card.png
+- statutory-survey.png
+
+### Rework visual / integridad de contenido
+- defect-register.png — la tabla inferior queda cortada; faltan filas/estados completos.
+- lifeboat-inventory-sheet.png — lista inferior parcialmente fuera del cuadro; ampliar el lienzo o reducir el contenido.
+- likelihood-rating.png — la última categoría queda demasiado pegada/cortada al borde inferior; recuperar margen.
+- operational-readiness.png — la última fila de la lista queda parcialmente cortada; mostrar el estado completo.
+- risk-matrix.png — la etiqueta/eje de severidad inferior queda cortado; completar el eje y sus categorías.
+- risk-tolerance.png — parte inferior del gráfico y región aceptable quedan fuera del marco; reencuadrar.
+- severity-rating.png — la última categoría de severidad queda cortada por el borde inferior; recuperar margen.
+- work-order-number.png — la parte inferior del formulario (estado/campos) queda parcialmente cortada; completar la hoja.
+
+### Revisión de datos / contenido antes de aprobación
+- class-recommendation.png — “Maintain class” es una recomendación de surveyor que depende de hallazgos, condiciones y reglas de clase; marcar como caso didáctico ficticio y no como resultado automático.
+- equipment-service-interval.png — frecuencias de 12/24 meses y fechas deben estar etiquetadas como ejemplo; los intervalos reales dependen del equipo, fabricante, bandera, clase y normativa.
+- fire-extinguisher-seal.png — verificar que el sello mostrado corresponda a un dispositivo de control aprobado y no se interprete como evidencia única de que el extintor está operativo.
+- service-due-date.png — fecha de servicio visible debe identificarse como dato ficticio; evitar que parezca una fecha real de mantenimiento.
+- corrective-action-owner.png, replacement-record.png, maintenance-history.png, work-order-number.png — los registros y datos de muestra deben marcarse como ficticios y conservar trazabilidad de responsable, fecha, componente y estado.
+- close-out-evidence.png — fotografías “before/after” no prueban por sí solas que una acción correctiva esté cerrada; asociar a verificación y aprobación.
+- risk-matrix.png, likelihood-rating.png, severity-rating.png, risk-tolerance.png — escala, colores y criterio ALARP deben alinearse con el sistema de gestión de seguridad de la compañía; no son matriz universal.
+- breathing-apparatus-facepiece.png — validar modelo, ajuste, compatibilidad, prueba de presión/estanqueidad y conjunto completo de SCBA con instrucciones del fabricante.
+- emergency-light-battery.png — verificar tensión, química, autonomía, cargador y especificación del equipo.
+- fire-damper-test.png — comprobar procedimiento, acceso, frecuencia y evidencia de prueba según plan de mantenimiento y normativa aplicable.
+- lifeboat-inventory-sheet.png — inventario y cantidades deben coincidir con equipo/certificado real; no asumir que una lista genérica es completa.
+- statutory-survey.png, class-recommendation.png — validar lenguaje y alcance del survey; la imagen no sustituye survey ni decisión de sociedad de clasificación.
+- additional-safeguard.png — confirmar que la protección adicional sea apropiada para el riesgo y no se presente como sustituto de aislamiento/guardas obligatorias.
+
+## Estado
+- 25/25 inspeccionadas individualmente.
+- 15 candidatas visuales sujetas a validación técnica.
+- 8 requieren corrección de encuadre/integridad de tabla.
+- 2 requieren aclaración de contenido didáctico (class recommendation y datos/criterios de ejemplo); además se listan validaciones técnicas específicas.
+- 0 aprobadas para uso operacional/formativo final.
+- 0 imágenes originales modificadas.
+- No se recortan títulos ni se alteran originales.
+- No se modificó `main`.
