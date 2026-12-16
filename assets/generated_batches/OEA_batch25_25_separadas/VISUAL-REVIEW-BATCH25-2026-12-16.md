@@ -61,3 +61,21 @@ Conservar encabezados y traducciones. No recortar títulos para ocultar problema
 - 0 imágenes originales modificadas.
 - No se recortan títulos ni se alteran originales.
 - No se modificó `main`.
+
+
+## Addendum – comprobación visual detallada (16 Dec 2026)
+
+Se confirmó visualmente además:
+- `breathing-apparatus-facepiece.png`: la máscara y el cilindro se identifican con claridad; no se aprueba el conjunto como equipo completo solo por la imagen.
+- `class-recommendation.png`: la frase “Maintain class” debe permanecer claramente dentro de un escenario ficticio y condicionado a los hallazgos.
+- `close-out-evidence.png`: las imágenes antes/después son comparativas ilustrativas; requieren evidencia de verificación independiente.
+- `corrective-action-owner.png`: el nombre del responsable/puesto y la fecha de vencimiento son datos de ejemplo, no asignaciones reales.
+- `emergency-light-battery.png`: la ilustración no permite confirmar tensión, capacidad ni autonomía.
+- `fire-extinguisher-seal.png`: el sello amarillo debe tratarse como un elemento visual del ejemplo, no como criterio único de inspección.
+- `lifeboat-inventory-sheet.png`: la parte inferior de la lista no queda completamente visible; mantener en rework hasta recuperar el contenido.
+- `operational-readiness.png`: el panel de checks puede sugerir autorización automática; el diseño final debe indicar que la decisión requiere verificación y autorización del responsable.
+- `risk-matrix.png`, `risk-tolerance.png`, `likelihood-rating.png` y `severity-rating.png`: completar las etiquetas de ejes/categorías antes de uso; no recortar el marco inferior.
+- `service-due-date.png`: la fecha visible es 15 DEC 2026, anterior al día de auditoría (16 DEC 2026); rotular como ejemplo histórico/ficticio para no sugerir vigencia.
+- `work-order-number.png`: recuperar la parte inferior del formulario, incluido el estado.
+
+La inspección visual de esta tanda queda registrada, pero no se ejecutó edición ni sustitución de PNG. El inventario de rework y las validaciones técnicas anteriores siguen vigentes.
