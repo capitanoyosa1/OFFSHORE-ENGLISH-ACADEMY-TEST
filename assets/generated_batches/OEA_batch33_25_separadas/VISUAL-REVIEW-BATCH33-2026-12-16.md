@@ -12,6 +12,7 @@ No recortar títulos ni diagramas informativos. Corregir texto truncado, errores
 
 ### Candidatas visuales para conservar, sujetas a validación técnica/didáctica
 - cargo-shift.png
+- crane-load-chart.png
 - chart-datum.png
 - container-lashing-bridge.png
 - deck-cargo-securing-manual.png
@@ -55,7 +56,7 @@ No recortar títulos ni diagramas informativos. Corregir texto truncado, errores
 
 ## Estado
 - 25/25 inspeccionadas individualmente.
-- 18 candidatas visuales sujetas a validación técnica/didáctica.
+- 19 candidatas visuales sujetas a validación técnica/didáctica.
 - 7 requieren corrección visual, tipográfica o redibujo/validación adicional.
 - 0 aprobadas para uso formativo final.
 - 0 imágenes originales modificadas.
@@ -64,6 +65,13 @@ No recortar títulos ni diagramas informativos. Corregir texto truncado, errores
 
 
 ## Registro de aprobación del usuario — 2026-12-16
-Por instrucción expresa del usuario, quedan **APROBADAS las 18 candidatas visuales enumeradas en este informe**, para conservarlas y avanzar a integración didáctica en OEA.
+Por instrucción expresa del usuario, quedan **APROBADAS las 19 candidatas visuales enumeradas en este informe**, para conservarlas y avanzar a integración didáctica en OEA.
 
 La aprobación no incluye imágenes señaladas para rework/corrección y no elimina las observaciones técnicas/didácticas específicas que deben resolverse antes de enseñar procedimientos, límites, configuraciones o valores como referencia operacional. Tampoco significa que los archivos ya estén copiados a rutas de producción, asignados a lecciones o visibles en la PWA. Se conservan los originales y no se modifica la rama principal.
+
+
+## Addendum — conciliación de crane-load-chart.png (16 Dec 2026)
+
+La comparación con los 25 PNG encontró crane-load-chart.png fuera de las listas de candidatas y rework. Se inspeccionó el original: el título está completo, el diagrama de grúa y la cuadrícula vacía son legibles y no se muestran capacidades, radios ni valores operativos concretos. Se incorpora como candidata visual aprobada para conservación, con la condición de que cualquier versión didáctica lleve una indicación visible de “ILLUSTRATIVE ONLY” y nunca se use como tabla de carga real. La capacidad depende de la configuración, radio, pluma, reeving, condiciones y tabla del fabricante.
+
+**Balance corregido: 19 candidatas aprobadas + 6 pendientes visuales = 25 PNG.** Los originales permanecen intactos.
