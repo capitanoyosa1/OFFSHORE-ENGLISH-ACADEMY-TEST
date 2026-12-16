@@ -897,6 +897,8 @@
     "manufacturer's part number": 'assets/terms/manufacturers-part-number.svg',
     "i didn't catch the last part": 'assets/terms/i-didnt-catch-the-last-part.svg',
     "that's a good point": 'assets/terms/thats-a-good-point.svg',
+    // Approved visual candidates from batches 15–22; cached on first successful online request.
+
   });
 
 
