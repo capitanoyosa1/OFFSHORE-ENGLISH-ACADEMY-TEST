@@ -26,7 +26,7 @@ El usuario indicó expresamente: “Todas las que son candidatas hay que aprobar
 | 18 | 25 | 14 | 11 |
 | 19 | 25 | 19 | 6* |
 | 20 | 25 | 20 | 5 |
-| 21 | 25 | 11 | 14* |
+| 21 | 25 | 12 | 13 |
 | 22 | 25 | 21 | 4 |
 | 23 | 25 | 18 | 7 |
 | 24 | 25 | 17 | 8 |
