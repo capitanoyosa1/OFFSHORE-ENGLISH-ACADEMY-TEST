@@ -38,7 +38,6 @@ No recortar títulos ni elementos informativos. Se marcan franjas residuales, te
 - crew-development-plan.png — la parte inferior de la lista de desarrollo/carrera queda cortada; recuperar el contenido completo.
 - management-of-change.png — el título queda truncado a la derecha (“Management of Chang…”); ampliar/reencuadrar para mostrar “Change” completo.
 - risk-assessment-matrix.png — revisar que las etiquetas de los ejes se lean completas y que la matriz no se confunda con una matriz corporativa aprobada; agregar “training example”.
-- near-miss-report.png — formulario en blanco válido como plantilla, pero añadir marca visible de ejemplo para evitar que se confunda con un registro real.
 
 ### Validación técnica y didáctica obligatoria
 - accountability.png, corrective-action-plan.png, corrective-measure.png, performance-review.png: los checks y campos no equivalen a cierre autorizado; mostrar evidencia, responsable, verificación y aprobación cuando corresponda.
@@ -66,3 +65,10 @@ No recortar títulos ni elementos informativos. Se marcan franjas residuales, te
 Por instrucción expresa del usuario, quedan **APROBADAS las 21 candidatas visuales enumeradas en este informe**, para conservarlas y avanzar a integración didáctica en OEA.
 
 La aprobación no incluye imágenes señaladas para rework/corrección y no elimina las observaciones técnicas/didácticas específicas que deben resolverse antes de enseñar procedimientos, límites, configuraciones o valores como referencia operacional. Tampoco significa que los archivos ya estén copiados a rutas de producción, asignados a lecciones o visibles en la PWA. Se conservan los originales y no se modifica la rama principal.
+
+
+## Addendum — resolución de duplicidad (16 Dec 2026)
+
+near-miss-report.png aparece en la lista de candidatas y también en la lista de rework. Se inspeccionó el PNG original: es una plantilla en blanco, sin nombres ni datos personales visibles, y el concepto corresponde al término. Se mantiene como candidata aprobada para conservación, pero su uso debe quedar identificado en la interfaz como “TRAINING EXAMPLE / NOT AN OPERATIONAL REPORT”; no debe presentarse como formulario oficial del buque ni sustituir el SMS. La marca de ejemplo debe añadirse antes de integración final o mediante un rótulo visible fuera de la imagen.
+
+**Balance corregido: 21 candidatas aprobadas + 4 pendientes visuales = 25 PNG.** La lista de rework queda en accountability.png, crew-development-plan.png, management-of-change.png y risk-assessment-matrix.png.
