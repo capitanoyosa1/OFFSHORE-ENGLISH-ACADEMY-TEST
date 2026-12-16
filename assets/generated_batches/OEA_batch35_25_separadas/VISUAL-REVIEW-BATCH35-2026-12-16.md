@@ -73,3 +73,21 @@ Esta aprobación:
 - No implica que los archivos hayan sido copiados a rutas de producción ni que la aplicación ya los esté mostrando.
 
 **Estado de decisión actualizado:** 17 aprobadas como candidatas; las imágenes de rework permanecen en corrección; ninguna queda certificada como procedimiento operacional por esta decisión.
+
+
+## Decisión de rescate individual — pendientes de tanda 35 (16 Dec 2026)
+
+Se abrieron los ocho PNG originales a tamaño completo. Ninguno se puede recuperar con un simple recorte de bordes porque los defectos están en el contenido didáctico, no solo en el margen:
+
+| Archivo | Decisión | Motivo |
+|---|---|---|
+| phonetic-alphabet.png | REDISEÑAR | Solo incluye A–F y N–S; faltan letras. Crear A–Z completo con palabras ICAO correctas. |
+| repeat-request.png | REDISEÑAR | La frase objetivo no es la frase SMCP recomendada; enseñar “Say again” con contexto. |
+| message-correction.png | REDISEÑAR | Burbuja de diálogo truncada y no enseña un ejemplo completo de corrección. |
+| position-report.png | REDISEÑAR | Campos inferiores cortados; reconstruir un ejemplo completo y rotularlo como plantilla didáctica. |
+| urgency-priority.png | REDISEÑAR | La jerarquía omite DISTRESS y no enseña las prioridades completas. |
+| incident-timeline.png | REDISEÑAR | El cierre de la línea temporal queda fuera del marco; recuperar secuencia completa y distinguir hechos/acciones. |
+| conflicting-instruction.png | REDISEÑAR | Las dos instrucciones contradictorias aparecen marcadas “Proceed”; debe mostrar retener/detener y confirmar antes de actuar. |
+| acknowledgement-protocol.png | REDISEÑAR | El diálogo duplica “Over” y enseña read-back confuso; reconstruir orden, read-back y confirmación/corrección. |
+
+**Resultado de rescate visual por recorte: 0 recuperables / 8 requieren rediseño de contenido.** Se conservan los ocho originales; todavía no se ha generado ni sustituido ningún archivo.
