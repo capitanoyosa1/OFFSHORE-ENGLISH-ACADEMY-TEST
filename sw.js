@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-rescued-visuals-batches13-38-r6-20261217";
+const CACHE = "oea-course-v4-full-image-audit-r7-20261217";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -155,10 +155,7 @@ const CORE = [
    
    
 
-  "./assets/terms/logbook.svg", "./assets/terms/crew.svg", "./assets/terms/bollard.svg", "./assets/terms/document.svg",
-  "./assets/terms/department-assignment.svg", "./assets/terms/reporting-line.svg",
   "./assets/terms/crew-rank-officers.jpg", "./assets/terms/crew-complement.svg",
-  "./assets/terms/watch.svg",
   "./assets/terms/watch-merchant-bridge.jpg",
   "./assets/terms/radar-range-scale-merchant-tanker.jpg",
   "./assets/terms/radar-overlay-bulk-carrier.jpg",
@@ -166,31 +163,12 @@ const CORE = [
   "./assets/terms/rudder-angle-indicator-passenger-ship.jpg",
   "./assets/terms/engine-telegraph-photo.jpg",
   "./assets/terms/fire-main-photo.jpg",
-  "./assets/terms/handover.svg",
-  "./assets/terms/briefing.svg",
-  "./assets/terms/update.svg",
-  "./assets/terms/permission.svg",
-  "./assets/terms/instruction.svg",
-  "./assets/terms/report.svg",
-  "./assets/terms/status.svg",
-  "./assets/terms/delay.svg",
-  "./assets/terms/condition.svg",
-  "./assets/terms/confirm.svg",
-  "./assets/terms/available.svg",
-  "./assets/terms/proceed.svg",
-  "./assets/terms/underway.svg",
   "./assets/terms/underway-fast-giant.jpg",
   "./assets/terms/offshore-supply-vessel-harvey-condor.jpg",
   "./assets/terms/dp-vessel-hos-black-rock.jpg",
   "./assets/terms/maneuvering-c-rambler.jpg",
   "./assets/terms/entering-port-avery-island.jpg",
   "./assets/terms/alongside-fast-hauler-fast-tiger.jpg",
-  "./assets/terms/vessel-call-sign.svg",
-  "./assets/terms/confirm.svg",
-  "./assets/terms/available.svg",
-  "./assets/terms/proceed.svg",
-  "./assets/terms/underway.svg",
-  "./assets/terms/vessel-call-sign.svg",
   ...MODULE_IMAGES, ...MODULES
 ];
   // Approved visual assets from batches 15–38 are routed by js/oea-visual-map.js.
