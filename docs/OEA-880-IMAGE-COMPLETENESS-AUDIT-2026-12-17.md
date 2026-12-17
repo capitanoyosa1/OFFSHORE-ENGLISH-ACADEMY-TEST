@@ -52,8 +52,9 @@ The visual map contains 888 effective term keys and 887 distinct image target pa
 ## Service worker and offline findings
 - The service-worker CORE list previously contained nonexistent asset URLs that could cause `cache.addAll()` to reject installation.
 - Those nonexistent CORE entries were removed and the cache name was advanced.
-- The current CORE and OPTIONAL_SCENES asset references were checked against the branch tree: **0 missing paths**.
+- The current CORE and OPTIONAL_SCENES lists contain **152 distinct image paths**, all of which exist in the branch tree (0 missing paths).
 - Service-worker JavaScript syntax check: **PASS**.
+- The service worker also caches successful image fetches dynamically. Images outside the 152-item initial cache are not guaranteed offline until they have been requested while online.
 - This only verifies the path list and syntax. It does not prove a deployed browser has installed the worker, downloaded every mapped image, or reopened the app offline.
 
 The service worker currently caches images on successful online fetch as well as the initial CORE set. Many valid mapped paths are not part of the initial CORE list; they are only available offline after being requested while online. A full offline test must exercise the complete course image set or an explicit module-download flow.
