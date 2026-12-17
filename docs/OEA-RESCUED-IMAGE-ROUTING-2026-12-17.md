@@ -40,5 +40,5 @@ Other rescued files without exact filename-to-vocabulary matches remain pending 
 
 - Verified: all 11 alias source paths exist; application loads the semantic visual map; all 92 exact-match routes and 11 aliases are present in the map; tapped-word preview contains the 11 aliases; service-worker cache version and precache list updated. JavaScript syntax checks passed for the semantic map, service worker, and modified preview function.
 - Not yet verified: live browser rendering, Android/iOS display, or a full offline reload after service-worker activation.
-- Therefore these 11 remain `VISUAL_RESCUED_PENDING_INTEGRATION` in the master ledger until runtime checks pass. This document does not declare final approval.
+- Therefore all 108 remain `VISUAL_RESCUED_PENDING_INTEGRATION` in the master ledger until runtime checks pass; the 103 routes are configured but not yet given final approval. This document does not declare final approval.
 - `main` was not modified.
