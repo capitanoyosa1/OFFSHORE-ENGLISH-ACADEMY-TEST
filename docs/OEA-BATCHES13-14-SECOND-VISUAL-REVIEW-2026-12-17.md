@@ -19,7 +19,7 @@ These depictions involve safety equipment, fire systems, or weather-related deci
 Within the 194-record core ledger:
 - 41 visual rescues pending integration
 - 9 technical-review holds
-- 137? remaining rework pending
+- 144 remaining rework pending
 - 7 original unresolved holds remain unchanged
 
 Note: the 8 batch-36 missing SVG-map paths are tracked separately in `OEA-BATCH36-8-MISSING-MAP-PATHS-HOLD-2026-12-17.csv`; they are not mixed into this 194-record ledger.
