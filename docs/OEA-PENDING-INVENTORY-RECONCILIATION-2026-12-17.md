@@ -34,3 +34,28 @@ Cruzar por nombre de archivo las colas de tandas 15–34 con el QA register de 6
 - Se conservaron los originales.
 - No se modificó `main`.
 - Este informe no cambia el mapa visual ni aprueba nuevos recursos.
+
+
+## Addendum — cruce nominal contra QA y registro aprobado
+Fecha: 2026-12-17
+
+Se extrajeron los nombres de archivo de las colas de revisión y se compararon contra el registro aprobado de 451 recursos y el QA register de 643 entradas.
+
+### Hallazgos confirmados
+- Las colas contienen menciones contextuales que no son disposiciones REWORK. Ocho nombres mencionados en notas de cautela aparecen ya en el registro aprobado: `cargo-rejection-notice.png`, `close-out-evidence.png`, `watch-rotation.png`, `watch-relief.png`, `crew-development-plan.png`, `near-miss-report.png`, `supplier-quotation.png` y `system-pressure-gauge.png`. Deben excluirse de cualquier suma automática de pendientes y revisarse solo si existe una decisión explícita posterior que los reabra.
+- Hay repeticiones de nombres entre informes por referencias cruzadas, no ocho ni catorce archivos adicionales: `heavy-weather-precautions.png`, `lifeboat-station.png`, `weather-warning.png`, `emergency-fire-pump.png`, `fire-boundary.png`, `fire-hose-coupling.png`, `fire-main-photo.png`, `hydrant-valve.png`, `weather-related-cancellation.png`, `backload-acceptance.png`, `backload-inspection.png`, `cargo-quantity-record.png`, `off-duty-period.png` y `service-provider-report.png`.
+- La búsqueda nominal no encuentra nombres de las colas fuera del QA register. Sin embargo, las 30 imágenes JPG de tandas 35–38 reemplazan visualmente 30 originales PNG y deben reconciliarse por correspondencia de concepto, no por coincidencia literal del nombre.
+
+### Por qué no se publica todavía un reparto definitivo de 192
+El QA register conserva los nombres originales PNG y el registro aprobado mezcla rutas/nombres finales, incluyendo JPG derivados de 35–38. Además, varios informes de tandas 19, 25, 26, 28 y 29 ya documentan conteos y listados que no coinciden exactamente. Una resta por filas o una extracción automática de cualquier mención de `.png` puede contar notas técnicas, referencias cruzadas o archivos ya aprobados como si fueran reworks.
+
+Por tanto, se corrige el criterio de conteo: una imagen solo contará como pendiente si su archivo/concepto no figura aprobado y existe una disposición explícita de corrección o SME. Las menciones de contexto y los originales sustituidos por JPG aprobados no se cuentan como pendientes adicionales.
+
+### Estado después del cruce
+- **8 menciones falsas de pendiente identificadas**: ya están en el registro aprobado.
+- **14 nombres repetidos identificados** entre informes: requieren una sola fila por concepto.
+- **30 derivados JPG de tandas 35–38**: ya integrados y aprobados didácticamente; no se vuelven a contar.
+- **Saldo exacto por disposición (aprobar sin cambios / retoque / rehacer / SME)**: todavía no se puede certificar con los CSV actuales porque no existe un identificador estable que relacione cada JPG derivado con su PNG original y algunas colas tienen contradicciones internas. No se asignan categorías por inferencia.
+
+### Corrección del informe anterior
+La cifra de 193 se debe leer como suma provisional de menciones/casos de cola, no como 193 archivos únicos pendientes. El saldo aritmético de 192 tampoco es suficiente para repartir categorías hasta normalizar las relaciones entre originales, derivados y decisiones por nombre de archivo. Se conserva la rama TEST y no se toca `main`.
