@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-approved-visuals-batches15-38-417-r3-20261216";
+const CACHE = "oea-course-v4-rescued-visuals-batches13-38-r4-20261217";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -26,7 +26,7 @@ const MODULE_IMAGES = [
 const CORE = [
   "./", "./index.html", "./manifest.webmanifest", "./assets/cover-ship.jpg",
   "./assets/icon-192.png", "./assets/icon-512.png",
-  // Batch 18: 14 visually approved term illustrations (technical caveats shown in the viewer).
+  // Rescued vocabulary illustrations routed by the semantic visual map; pre-cache for offline use.\n  "./assets/generated_batches/OEA_batch21_25_separadas/backload-segregation.png",\n  "./assets/generated_batches/OEA_batch21_25_separadas/cargo-documentation-pack.png",\n  "./assets/generated_batches/OEA_batch21_25_separadas/loading-sequence-revision.png",\n  "./assets/generated_batches/OEA_batch21_25_separadas/offshore-supply-manifest.png",\n  "./assets/generated_batches/OEA_batch22_25_separadas/cargo-delivery-discrepancy.png",\n  "./assets/generated_batches/OEA_batch21_25_separadas/deck-cargo-securing-inspection.png",\n  "./assets/generated_batches/OEA_batch26_25_separadas/service-provider-report.png",\n  "./assets/generated_batches/OEA_batch24_25_separadas/passenger-transfer-manifest.png",\n  "./assets/generated_batches/OEA_batch24_25_separadas/personnel-transfer-record.png",\n  "./assets/generated_batches/OEA_batch26_25_separadas/deficiency-notice.png",\n  "./assets/generated_batches/OEA_batch28_25_separadas/are-you-on-duty-today.png",\n  // Batch 18: 14 visually approved term illustrations (technical caveats shown in the viewer).
   "./assets/generated_batches/OEA_batch18_25_separadas/ais-target.png",
   "./assets/generated_batches/OEA_batch18_25_separadas/arpa-vector.png",
   "./assets/generated_batches/OEA_batch18_25_separadas/cpa-limit.png",
