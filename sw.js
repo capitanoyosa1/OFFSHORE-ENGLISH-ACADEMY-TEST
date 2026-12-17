@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-full-image-audit-r8-20261217";
+const CACHE = "oea-course-v4-full-image-audit-r9-20261217";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -24,6 +24,20 @@ const MODULE_IMAGES = [
   "./assets/module-photos/16_master-interview.jpg"
 ];
 const CORE = [
+  // Newly approved 13-term image batch — included in install precache for offline lessons.
+  "./assets/approved_terms/navigation-light-configuration.png",
+  "./assets/approved_terms/service-due-date.png",
+  "./assets/approved_terms/rest-hour-record.png",
+  "./assets/approved_terms/professional-reference.png",
+  "./assets/approved_terms/echo-sounder-alarm-setting.png",
+  "./assets/approved_terms/lifting-point-identification.png",
+  "./assets/approved_terms/distress-call.png",
+  "./assets/approved_terms/safety-message.png",
+  "./assets/approved_terms/squat-effect.png",
+  "./assets/approved_terms/position-sensor-integrity.png",
+  "./assets/approved_terms/competency-matrix.png",
+  "./assets/approved_terms/thruster-response-time.png",
+  "./assets/approved_terms/emergency-generator.png",
   "./assets/approved_terms/safety-equipment-inventory.png",
   "./assets/approved_terms/inspection-checklist-revision.png",
   "./assets/approved_terms/equipment-certificate.png",
