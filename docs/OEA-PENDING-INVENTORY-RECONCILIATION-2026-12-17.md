@@ -84,3 +84,40 @@ La conciliación general queda así:
 ## Límite de esta pasada
 
 La normalización de tanda 34 sí quedó escrita y subida a la rama TEST. No se ha creado todavía un ledger integral de 643 filas porque el QA inicial registra screening de contact sheet y no puede convertirse mecánicamente en disposición final sin incorporar decisiones posteriores por tanda. Los originales siguen conservados y `main` permanece intacta.
+
+
+## Addendum — normalización individual de tandas 19 y 25–29 (2026-12-17)
+
+Se creó `docs/OEA-BATCHES-19-29-NORMALIZED-DISPOSITION-2026-12-17.csv`, con 150 filas, una por archivo, y una sola disposición por imagen:
+
+| Tanda | Aprobadas | Rework | Retenidas sin decisión | Total |
+|---|---:|---:|---:|---:|
+| 19 | 19 | 4 | 2 | 25 |
+| 25 | 15 | 8 | 2 | 25 |
+| 26 | 13 | 10 | 2 | 25 |
+| 27 | 16 | 9 | 0 | 25 |
+| 28 | 16 | 9 | 0 | 25 |
+| 29 | 20 | 5 | 0 | 25 |
+| **Total** | **99** | **45** | **6** | **150** |
+
+### Discrepancias resueltas
+
+- **Tanda 19:** los cuatro reworks son `engine-readiness-status.png`, `fog-lookout-sector.png`, `pilot-boarding-speed.png` y `position-cross-check.png`. `squat-effect.png` y `sound-signal-interval.png` quedan retenidas como HOLD por las cautelas de contenido del informe; no se cuentan como aprobadas ni como rework visual.
+- **Tanda 25:** los ocho reworks están enumerados en la cola. `class-recommendation.png` y `service-due-date.png` quedan HOLD porque requieren aclaración/etiquetado didáctico antes de aprobarse.
+- **Tanda 26:** los diez reworks enumerados permanecen pendientes. `inspection-close-out.png` y `rest-hour-record.png` quedan HOLD: existen en el lote pero no tienen una disposición aprobada clara en la cola.
+- **Tanda 28:** se identificó el noveno archivo que faltaba en la lista original: `command-experience.png`. La cola se normaliza a nueve reworks y 16 aprobadas.
+- **Tanda 29:** el inventario de carpeta confirma cinco reworks, no cuatro. Se incluyen `accountability.png`, `crew-development-plan.png`, `management-of-change.png`, `risk-assessment-matrix.png` y `near-miss-report.png`.
+
+### Corrección del registro aprobado y del mapa
+
+Dos archivos de tanda 29 estaban indebidamente presentes en el registro maestro como aprobados pese a estar expresamente en la cola de rework: `near-miss-report.png` y `crew-development-plan.png` (este último estaba etiquetado como batch 30 aunque su ruta física pertenece a batch 29). Se retiraron del registro de aprobados y sus términos se retiraron del conjunto `APPROVED_VISUAL_TERMS` del mapa. Los originales y las rutas de referencia se conservaron; el código ya no los trata como visuales aprobados. No se modificó `main`.
+
+### Balance actualizado
+
+- QA inicial: 643 registros.
+- Registro maestro aprobado después de la corrección: **449 recursos**.
+- Diferencia aritmética actual: **194 no aprobados**.
+- Ledger de tandas 19 y 25–29: 99 aprobadas, 45 rework y 6 HOLD, en 150 archivos.
+- Tanda 34 ya dispone de su ledger independiente de 25 archivos (14 aprobadas y 11 rework).
+
+La cifra anterior de 451 aprobados / 192 pendientes queda sustituida por 449 / 194 tras corregir los dos falsos aprobados de tanda 29. Esto resuelve el conflicto documental de esos dos nombres, pero **no certifica todavía el reparto de los 194 restantes**: falta aplicar el mismo cruce a todas las demás tandas y revisar los estados históricos/derivados de 35–38. Los 6 HOLD no se han forzado a aprobación ni a rework visual.
