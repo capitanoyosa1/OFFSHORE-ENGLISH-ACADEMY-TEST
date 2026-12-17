@@ -6,7 +6,7 @@ Branch: `image-inventory-audit-2026-12-15`
 
 The active application uses `js/oea-visual-map.js` for exact vocabulary-image routing, `index.html` for the tapped-word image preview, and `sw.js` for offline caching. It does not require copying these original PNGs into a new `assets/approved_terms/` directory. The source assets remain in their generated-batch folders.
 
-The following 11 rescued PNGs now have explicit term routes in both the semantic visual map and the tapped-word preview:
+A total of 103 of the 108 rescued images now have vocabulary routes: 92 exact filename-to-term matches were added to the semantic visual map, and 11 additional semantic aliases were added to both the semantic visual map and the tapped-word preview. The 11 alias routes are:
 
 | Course vocabulary term | Source image |
 |---|---|
@@ -22,7 +22,7 @@ The following 11 rescued PNGs now have explicit term routes in both the semantic
 | defect notification | `assets/generated_batches/OEA_batch26_25_separadas/deficiency-notice.png` |
 | watch rotation | `assets/generated_batches/OEA_batch28_25_separadas/are-you-on-duty-today.png` |
 
-All 11 source paths were fetched successfully from this branch and confirmed to exist. The paths are included in the service-worker precache list. The service-worker cache version was incremented so clients request the updated asset set.
+All 11 source paths were fetched successfully from this branch and confirmed to exist. The 11 alias-route images are included in the service-worker precache list. The other exact-name assets are cached automatically on their first successful request by the service worker, avoiding a large all-at-once download. The service-worker cache version was incremented so clients request the updated asset set.
 
 ## Not force-mapped
 
@@ -38,7 +38,7 @@ Other rescued files without exact filename-to-vocabulary matches remain pending 
 
 ## Validation boundary
 
-- Verified: source paths exist; application loads the semantic visual map; both map and tapped-word preview contain the new aliases; service-worker cache version and precache list updated.
+- Verified: all 11 alias source paths exist; application loads the semantic visual map; all 92 exact-match routes and 11 aliases are present in the map; tapped-word preview contains the 11 aliases; service-worker cache version and precache list updated. JavaScript syntax checks passed for the semantic map, service worker, and modified preview function.
 - Not yet verified: live browser rendering, Android/iOS display, or a full offline reload after service-worker activation.
 - Therefore these 11 remain `VISUAL_RESCUED_PENDING_INTEGRATION` in the master ledger until runtime checks pass. This document does not declare final approval.
 - `main` was not modified.
