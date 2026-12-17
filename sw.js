@@ -24,6 +24,12 @@ const MODULE_IMAGES = [
   "./assets/module-photos/16_master-interview.jpg"
 ];
 const CORE = [
+  "./assets/approved_terms/safety-equipment-inventory.png",
+  "./assets/approved_terms/inspection-checklist-revision.png",
+  "./assets/approved_terms/equipment-certificate.png",
+  "./assets/approved_terms/offshore-service-report.png",
+  "./assets/approved_terms/deck-cargo-lashing-inspection.png",
+  "./assets/approved_terms/cargo-segregation-plan.png",
   "./assets/approved_terms/sea-time-calculation.png",
   "./assets/approved_terms/class-recommendation.png",
   "./assets/approved_terms/heavy-weather-precautions.png",
