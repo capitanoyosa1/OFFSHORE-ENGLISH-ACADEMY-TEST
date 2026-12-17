@@ -24,6 +24,8 @@ const MODULE_IMAGES = [
   "./assets/module-photos/16_master-interview.jpg"
 ];
 const CORE = [
+  "./assets/approved_terms/sea-time-calculation.png",
+  "./assets/approved_terms/class-recommendation.png",
   "./assets/approved_terms/heavy-weather-precautions.png",
   "./assets/approved_terms/lifeboat-station.png",
   "./assets/approved_terms/weather-warning.png",
