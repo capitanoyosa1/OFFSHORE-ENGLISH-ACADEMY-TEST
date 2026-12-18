@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-full-image-audit-r14-20261218";
+const CACHE = "oea-course-v4-full-image-audit-r15-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -24,6 +24,11 @@ const MODULE_IMAGES = [
   "./assets/module-photos/16_master-interview.jpg"
 ];
 const CORE = [
+  // Three approved English-only marine concept illustrations recovered by semantic review.
+  "./assets/generated_batches/OEA_batch29_25_separadas/unsafe-condition.png",
+  "./assets/generated_batches/OEA_batch32_25_separadas/proceed-to-location.png",
+  "./assets/generated_batches/OEA_batch19_25_separadas/under-keel-clearance.png",
+
   // Six exact maritime concept equivalents, visually checked and already approved.
   "./assets/generated_batches/OEA_batch36_25_separadas/radio-watch.png",
   "./assets/generated_batches/OEA_batch34_25_separadas/command-handover.png",
