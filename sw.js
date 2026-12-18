@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-full-image-audit-r26-20261218";
+const CACHE = "oea-course-v4-full-image-audit-r27-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -24,8 +24,6 @@ const MODULE_IMAGES = [
   "./assets/module-photos/16_master-interview.jpg"
 ];
 const CORE = [
-  "./assets/approved_terms/service-due-date.png",
-  "./assets/approved_terms/rest-hour-record.png",
   // Two approved English-only examples: stock availability and stop-work pause.
   "./assets/generated_batches/OEA_batch31_25_separadas/spare-stock-availability.png",
   "./assets/generated_batches/OEA_batch36_25_separadas/operational-pause.png",
@@ -272,13 +270,9 @@ const CORE = [
    
    
 
-  "./assets/terms/crew-rank-officers.jpg",
-  "./assets/terms/watch-merchant-bridge.jpg",
   "./assets/terms/radar-range-scale-merchant-tanker.jpg",
   "./assets/terms/radar-overlay-bulk-carrier.jpg",
   "./assets/terms/helm-order-merchant-freighter.jpg",
-  "./assets/terms/rudder-angle-indicator-passenger-ship.jpg",
-  "./assets/terms/engine-telegraph-photo.jpg",
   "./assets/terms/fire-main-photo.jpg",
   "./assets/terms/underway-fast-giant.jpg",
   "./assets/terms/offshore-supply-vessel-harvey-condor.jpg",
