@@ -5,11 +5,10 @@ Branch: `image-inventory-audit-2026-12-15`
 ## Vocabulary placement
 - Course terms read: 731 (640 lesson terms and 91 module glossary terms).
 - Existing exact images retained: 508.
-- Additional mapped images placed: 220.
+- Additional mapped images placed: 221.
 - Contextual aliases added: 11.
-- Still unresolved after removing mismatched candidates and adding exact assets: 5 (conning position, outstanding item, course recorder, bridge wing, engine-room call).
+- Still unresolved after removing mismatched candidates and assigning the inspection due-list visual to outstanding item: 4 (conning position, course recorder, bridge wing, engine-room call).
 - Module 1, lesson Vocabulary-principal: conning position
-- Module 1, lesson 3: outstanding item
 - Module 4, lesson 5: manufacturer's part number
 
 ## Module 1 principal vocabulary

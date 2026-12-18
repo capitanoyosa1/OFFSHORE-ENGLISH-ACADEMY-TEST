@@ -1140,6 +1140,7 @@
     'watch handover checklist': 'assets/Términos/Modulo-01/Vocabulary-principal/watch-handover-checklist.png',
 
     'course alteration': 'assets/Términos/Modulo-01/Leccion-07/Vocabulary/course-alteration.png',
+    'outstanding item': 'assets/Términos/Modulo-01/Leccion-03/Vocabulary/outstanding-item.jpg',
   });
 
   // All 417 approved batch visuals are illustrative vocabulary aids, not operational reference data.
