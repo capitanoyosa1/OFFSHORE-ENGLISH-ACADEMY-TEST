@@ -26,6 +26,12 @@ const MODULE_IMAGES = [
 const CORE = [
   // Newly approved 13-term image batch — included in install precache for offline lessons.
   // Existing approved visual recovered for the exact legacy term route.
+  // Additional visual-only approvals from batch 32–34.
+  "./assets/generated_batches/OEA_batch32_25_separadas/repeat-instruction.png",
+  "./assets/generated_batches/OEA_batch33_25_separadas/rigging-arrangement-drawing.png",
+  "./assets/generated_batches/OEA_batch33_25_separadas/crane-wire-termination.png",
+  "./assets/generated_batches/OEA_batch34_25_separadas/route-validation.png",
+  "./assets/generated_batches/OEA_batch34_25_separadas/navigational-equipment-status.png",
   // Additional visual-only approvals from batch 31–32.
   "./assets/generated_batches/OEA_batch31_25_separadas/equipment-isolation.png",
   "./assets/generated_batches/OEA_batch31_25_separadas/maintenance-delivery-schedule.png",
