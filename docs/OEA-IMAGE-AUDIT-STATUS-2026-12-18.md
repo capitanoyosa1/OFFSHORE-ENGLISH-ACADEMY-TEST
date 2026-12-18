@@ -312,3 +312,10 @@ A six-candidate handoff package was created locally at `/mnt/data/OEA_REWORK_PAC
 ## Batch 36 individual visual verification
 
 Reopened all four batch 36 REWORK sources individually. Findings confirm identifying vessel text, concrete operational particulars, realistic-looking contact numbers, and an unqualified readiness declaration. Replacement requirements are now recorded in the 20-candidate visual review report (commit `55b18d079c7aeebde6b951ce45c06a781347f6d0`). The four sources remain REWORK_PENDING; none was changed, promoted, mapped, or cached.
+
+
+## Batch 36 — first replacement candidate
+
+Generated a standalone `CRITICAL MESSAGE FORMAT` candidate using sample-only vessel and position fields, `TRAINING EXERCISE` nature, and a prominent `SAMPLE — NOT FOR OPERATIONAL USE` warning. The candidate retains the five message-field labels and full board framing. Detailed findings and candidate disposition are in the visual review report (commit `16d3e8ddda08bcf84789acd89d6e653a83e62cea`).
+
+Candidate is not yet uploaded to TEST, approved, mapped, or cached. Original source remains `REWORK_PENDING`. The updated local review bundle is `OEA_REWORK_PACK_V3.zip` (seven candidate images plus README); this bundle is not itself repository integration.
