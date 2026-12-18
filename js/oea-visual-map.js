@@ -411,7 +411,6 @@
     "class recommendation": "assets/Términos/Modulo-05/Vocabulary-principal/technical-superintendent.png",
     "equipment certificate": "assets/Términos/Modulo-04/Leccion-03/Vocabulary/calibration-certificate.png",
     "manufacturer's maintenance instruction": "assets/Términos/Modulo-04/Vocabulary-principal/manufacturer-s-service-bulletin.png",
-    "inspection checklist revision": "assets/Términos/Modulo-05/Vocabulary-principal/document-revision.png",
     "safety equipment inventory": "assets/Términos/_ALTERNATIVAS/Modulo-05/safety-equipment-inventory--alternativa.png",
     "deficiency notice": "assets/Términos/_ALTERNATIVAS/Modulo-01/deficiency-notice--alternativa.png",
     'corrective maintenance': "assets/Términos/Modulo-02/Leccion-02/Vocabulary/hard-hat.png",
