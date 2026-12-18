@@ -108,3 +108,14 @@ The remaining batch 36 work is still:
 - Readiness Declaration — must be a classroom-only review example with a prominent `SAMPLE — NOT FOR OPERATIONAL USE` warning and no operational authorization language.
 
 All four source files remain unchanged and `REWORK_PENDING`.
+
+
+## Batch 36 — Emergency Call Sign replacement candidate
+
+A standalone `EMERGENCY CALL SIGN` candidate has now been generated. It shows a merchant-marine officer transmitting on a handheld VHF radio, a sample MAYDAY opening using `SAMPLE VESSEL`, and a checklist of the information to include: call sign, nature of emergency, position, and intention. The lower warning is clearly marked `SAMPLE — NOT FOR OPERATIONAL USE`.
+
+Candidate file: `/mnt/data/a_clean_crisp_anime_style_maritime_training_illu.png` (1536 × 1024).
+
+Visual review: the subject is now correctly Emergency Call Sign (not Critical Message Format), the vessel identity is generic, the complete panel is visible, and no real contact details or precise coordinates appear. The panel teaches the required call-sign element but does not invent a specific call-sign value. Suitable to retain as a candidate pending binary ingestion and final repository-side inspection; not yet approved or integrated.
+
+Original batch 36 `emergency-call-sign.png` remains unchanged and `REWORK_PENDING`.
