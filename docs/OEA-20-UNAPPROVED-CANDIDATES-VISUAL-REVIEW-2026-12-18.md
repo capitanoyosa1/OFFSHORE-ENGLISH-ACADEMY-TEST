@@ -73,3 +73,15 @@ A second individual opening pass was completed for the remaining candidates, con
 - **Batch 34 — `vessel-particulars.png`:** the list is clipped and the ship name `SAAVEDRA TIDE` is legible. Replace with a generic sample vessel and complete the list.
 
 The second pass does not change any status: all remain `REWORK_PENDING`. The source files remain preserved and excluded from integration.
+
+
+## Batch 36 — second visual inspection and replacement specification
+
+The four source images were reopened and checked individually at their stored dimensions. The REWORK disposition is confirmed:
+
+- `critical-message-format.png`: the sample identifies the vessel as `SAAVEDRA TIDE`, includes precise position coordinates, and describes a medical emergency. Replace with conspicuously fictional/sample data (e.g. `SAMPLE VESSEL`, `POSITION: SAMPLE ONLY`, `NATURE: TRAINING EXERCISE`); retain the message-field vocabulary without exposing real-looking operational particulars. Ensure the entire form is visible.
+- `emergency-call-sign.png`: the speech bubble repeats the identifiable vessel name and a concrete call sign. Replace with `SAMPLE VESSEL` and `SAMPLE CALL SIGN`; do not reuse the original call sign.
+- `emergency-contact-list.png`: the list shows concrete telephone numbers for emergency contacts. Replace every number with clearly non-dialable placeholders such as `NOT FOR USE` or `SAMPLE ONLY`; retain the contact-category vocabulary. Do not publish the displayed numbers as course contact details.
+- `readiness-declaration.png`: the dialogue names the vessel and makes an unqualified statement that crew, equipment, and systems are ready to proceed. Redesign as an explicitly fictional classroom example with a visible `SAMPLE — NOT FOR OPERATIONAL USE` marking and neutral wording such as `Readiness is being reviewed`, not a real operational authorization.
+
+All four remain `REWORK_PENDING`. Originals remain unchanged and excluded from the approved route map and offline CORE.
