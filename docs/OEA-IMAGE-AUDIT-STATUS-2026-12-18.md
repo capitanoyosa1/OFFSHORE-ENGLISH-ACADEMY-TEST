@@ -221,3 +221,19 @@ Master register now contains **645 rows**:
 - **1** `HOLD_OWNER_CONFIRMATION`
 
 All 20 new source paths are unique. Sixteen correspond to existing rows in the separate 194-row pending ledger; four batch 36 items are supplemental and do not change that ledger's 194-row scope. No source was copied to approved assets, mapped, or added to offline CORE. The 880-image target remains uncertified.
+
+
+
+## Master-register and broken-image resilience pass — r19
+
+The 20 visually rejected candidates have been reconciled into the master asset register as `REWORK_PENDING` (16 overlap with the separate 194-row ledger; four batch 36 entries are supplemental). The register now has 645 rows: **621 approved**, **23 REWORK_PENDING**, and **1 HOLD_OWNER_CONFIRMATION**. No candidate source was promoted.
+
+A small runtime-resilience fix was also made in `js/oea-visual-map.js`: when a term image URL fails to load, the failed image element is removed rather than leaving a broken-image icon in the lesson. This is not a substitute for resolving the missing art; it prevents a visibly broken placeholder while those items remain pending. The service-worker cache advanced to `oea-course-v4-full-image-audit-r19-20261218`.
+
+r19 static verification:
+- 823 visual-map entries; **32** paths still absent.
+- 263 CORE image references; **0** missing files.
+- **0** missing service-worker references.
+- **0** duplicate exact map keys.
+- Error fallback code present in the term-image insertion path.
+- Browser rendering, real offline reopen, and Android/iOS behavior remain untested.
