@@ -26,6 +26,9 @@ const MODULE_IMAGES = [
 const CORE = [
   // Newly approved 13-term image batch — included in install precache for offline lessons.
   // Existing approved visual recovered for the exact legacy term route.
+  // Batch 36 visual-only approvals: acknowledgement timing and message authentication.
+  "./assets/generated_batches/OEA_batch36_25_separadas/message-acknowledgement-time.png",
+  "./assets/generated_batches/OEA_batch36_25_separadas/message-authentication.png",
   "./assets/generated_batches/OEA_batch31_25_separadas/shore-based-operations-office.png",
   "./assets/approved_terms/navigation-light-configuration.png",
   "./assets/approved_terms/service-due-date.png",
