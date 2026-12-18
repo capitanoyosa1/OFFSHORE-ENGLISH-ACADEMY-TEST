@@ -8,8 +8,8 @@ COURSE CONTENTS
 
 - 16 progressive training modules.
 - 128 practical maritime and offshore lessons.
-- 315 distinct lesson vocabulary terms.
-- Five new vocabulary terms per lesson.
+- 640 distinct lesson vocabulary terms (5 terms in each of 128 lessons; verified directly from course-data1.js through course-data16.js).
+- Five vocabulary terms per lesson.
 - 128 different practical grammar focuses.
 - Six-turn operational dialogues.
 - Vocabulary, grammar, reading, speaking and writing practice.
