@@ -84,3 +84,20 @@ The ledger's header defines six columns, but some rows have unquoted commas in t
 - No status has been changed and no new image is approved or integrated by this reconciliation.
 - The separate batch 30 `professional-reference.png` HOLD remains outside the 29 REWORK items and must retain its hold until the fictional replacement is completed and verified.
 - This report does not certify the 880-image target or browser/offline runtime behavior.
+
+## Addendum — corrected live reconciliation (2026-12-18, three-pass audit)
+
+The earlier 29-row statement is a historical snapshot and is no longer the live ledger count. Re-reading the current `OEA-PENDING-194-NORMALIZED-DISPOSITION-2026-12-17.csv` gives 194 rows:
+- 160 APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION
+- 7 SUPERSEDED_BY_APPROVED_DERIVATIVE
+- 26 REWORK_PENDING
+- 1 HOLD_OWNER_CONFIRMATION
+
+Cross-checking those 26 legacy REWORK filenames against the current 670-row master register:
+- 15 now have an approved master-register disposition.
+- 6 remain REWORK in both ledgers.
+- 5 remain REWORK in the legacy ledger but have no exact filename row in the current master register.
+
+The current master register has 9 REWORK rows: 6 shared with the legacy ledger and 3 master-only additions. Therefore the current deduplicated union is **14 unique active REWORK files**, plus the separate `professional-reference.png` HOLD. Do not use the old 29-row or 33-filename union as the live count.
+
+The authoritative current queue is `docs/OEA-14-CURRENT-UNIQUE-REWORK-PLUS-HOLD-2026-12-18.csv`. The three-pass master report is `docs/OEA-THREE-PASS-MASTER-IMAGE-AUDIT-2026-12-18.md`. No original file was deleted and no HOLD was merged into REWORK.
