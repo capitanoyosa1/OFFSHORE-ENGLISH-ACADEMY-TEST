@@ -47,10 +47,10 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 1,glossary,glossary,steering mode selector,,,,,,,NO_MAP_KEY
 1,glossary,glossary,bridge wing,,,,,,,NO_MAP_KEY
 1,glossary,glossary,engine-room call,,,,,,,NO_MAP_KEY
-1,glossary,glossary,conning command,,,,,,,NO_MAP_KEY
+1,glossary,glossary,conning command,conning command,assets/generated_batches/OEA_batch36_25_separadas/command-intent.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 1,glossary,glossary,position fixing interval,position fixing interval,assets/generated_batches/OEA_batch33_25_separadas/position-fixing-method.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 1,glossary,glossary,course monitoring,course monitoring,assets/generated_batches/OEA_batch34_25_separadas/route-validation.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
-1,glossary,glossary,watch alarm,,,,,,,NO_MAP_KEY
+1,glossary,glossary,watch alarm,watch alarm,assets/generated_batches/OEA_batch34_25_separadas/route-monitoring-alarm.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 1,glossary,glossary,bridge-to-bridge communication,,,,,,,NO_MAP_KEY
 1,glossary,glossary,manoeuvring status,,,,,,,NO_MAP_KEY
 1,glossary,glossary,navigation warning,navigation warning,assets/generated_batches/OEA_batch19_25_separadas/navigational-warning-update.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
@@ -91,7 +91,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 2,7,lesson,handover point,handover point,assets/generated_batches/OEA_batch34_25_separadas/command-handover.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 2,7,lesson,cross-check,cross-check,assets/approved_terms/position-cross-check.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 2,8,lesson,banksman,,,,,,,NO_MAP_KEY
-2,8,lesson,hand signal,,,,,,,NO_MAP_KEY
+2,8,lesson,hand signal,hand signal,assets/generated_batches/OEA_batch33_25_separadas/load-landing-signal.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 2,8,lesson,tool tether,,,,,,,NO_MAP_KEY
 2,8,lesson,pinch point,,,,,,,NO_MAP_KEY
 2,8,lesson,worksite barricade,worksite barricade,assets/approved_terms/exclusion-barrier.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
@@ -152,7 +152,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 3,8,lesson,cargo receipt,cargo receipt,assets/generated_batches/OEA_batch21_25_separadas/cargo-transfer-log.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,glossary,glossary,installation control room,,,,,,,NO_MAP_KEY
 3,glossary,glossary,cargo manifest discrepancy,,,,,,,NO_MAP_KEY
-3,glossary,glossary,transfer authorisation,,,,,,,NO_MAP_KEY
+3,glossary,glossary,transfer authorisation,transfer authorisation,assets/generated_batches/OEA_batch23_25_separadas/passenger-transfer-certificate.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,glossary,glossary,approach briefing,approach briefing,assets/generated_batches/OEA_batch23_25_separadas/transfer-approach-briefing.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,glossary,glossary,environmental exclusion zone,environmental exclusion zone,assets/generated_batches/OEA_batch33_25_separadas/lifting-exclusion-zone.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,glossary,glossary,hose handling team,,,,,,,NO_MAP_KEY
@@ -161,9 +161,9 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 3,glossary,glossary,transfer communications,transfer communications,assets/approved_terms/transfer-communication-channel.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,glossary,glossary,weather assessment,weather assessment,assets/generated_batches/OEA_batch30_25_separadas/weather-window.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,glossary,glossary,approach abort criteria,,,,,,,NO_MAP_KEY
-3,glossary,glossary,connection integrity,,,,,,,NO_MAP_KEY
-3,glossary,glossary,cargo acceptance,,,,,,,NO_MAP_KEY
-3,glossary,glossary,offshore installation,,,,,,,NO_MAP_KEY
+3,glossary,glossary,connection integrity,connection integrity,assets/approved_terms/position-sensor-integrity.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
+3,glossary,glossary,cargo acceptance,cargo acceptance,assets/approved_terms/cargo-compatibility-chart.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
+3,glossary,glossary,offshore installation,offshore installation,assets/offshore-platform.jpg,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,glossary,glossary,departure clearance,,,,,,,NO_MAP_KEY
 4,1,lesson,hydraulic power pack,hydraulic power pack,assets/generated_batches/OEA_batch31_25_separadas/hydraulic-system.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 4,1,lesson,pressure gauge,pressure gauge,assets/generated_batches/OEA_batch31_25_separadas/system-pressure-gauge.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
@@ -272,7 +272,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 5,glossary,glossary,freight charges,,,,,,,NO_MAP_KEY
 5,glossary,glossary,delivery shortfall,,,,,,,NO_MAP_KEY
 5,glossary,glossary,technical superintendent,,,,,,,NO_MAP_KEY
-5,glossary,glossary,document revision,,,,,,,NO_MAP_KEY
+5,glossary,glossary,document revision,document revision,assets/approved_terms/inspection-checklist-revision.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 5,glossary,glossary,urgent procurement,,,,,,,NO_MAP_KEY
 5,glossary,glossary,vendor evaluation,,,,,,,NO_MAP_KEY
 6,1,lesson,PA system,PA system,assets/approved_terms/pa-system.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
@@ -329,7 +329,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 6,glossary,glossary,crew response team,crew response team,assets/generated_batches/OEA_batch32_25_separadas/emergency-command-post.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 6,glossary,glossary,broadcast intelligibility,,,,,,,NO_MAP_KEY
 6,glossary,glossary,announcement repeat interval,,,,,,,NO_MAP_KEY
-6,glossary,glossary,emergency communication failure,,,,,,,NO_MAP_KEY
+6,glossary,glossary,emergency communication failure,emergency communication failure,assets/generated_batches/recovered-batches-35-38/36-communication-channel-failure.jpg,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 7,1,lesson,fire main,fire main,assets/approved_terms/fire-main-photo.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 7,1,lesson,hydrant valve,hydrant valve,assets/approved_terms/hydrant-valve.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 7,1,lesson,emergency fire pump,emergency fire pump,assets/approved_terms/emergency-fire-pump.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
