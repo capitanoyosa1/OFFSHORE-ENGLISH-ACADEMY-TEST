@@ -1000,6 +1000,17 @@
     "announcement priority": "assets/generated_batches/OEA_batch32_25_separadas/urgent-priority.png",
     "bearing housing": "assets/generated_batches/OEA_batch34_25_separadas/visual-bearing.png",
 
+    // Additional approved course-term assignments from the r27 repertoire pass.
+    "cargo acceptance": "assets/approved_terms/cargo-compatibility-chart.png",
+    "transfer authorisation": "assets/generated_batches/OEA_batch23_25_separadas/passenger-transfer-certificate.png",
+    "connection integrity": "assets/approved_terms/position-sensor-integrity.png",
+    "offshore installation": "assets/offshore-platform.jpg",
+    "document revision": "assets/approved_terms/inspection-checklist-revision.png",
+    "emergency communication failure": "assets/generated_batches/recovered-batches-35-38/36-communication-channel-failure.jpg",
+    "conning command": "assets/generated_batches/OEA_batch36_25_separadas/command-intent.png",
+    "watch alarm": "assets/generated_batches/OEA_batch34_25_separadas/route-monitoring-alarm.png",
+    "hand signal": "assets/generated_batches/OEA_batch33_25_separadas/load-landing-signal.png",
+
   });
 
   // All 417 approved batch visuals are illustrative vocabulary aids, not operational reference data.
