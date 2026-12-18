@@ -263,18 +263,18 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 5,glossary,glossary,requisition approval,requisition approval,assets/generated_batches/OEA_batch31_25_separadas/shore-office-approval.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 5,glossary,glossary,supplier performance review,supplier performance review,assets/generated_batches/OEA_batch29_25_separadas/performance-review.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 5,glossary,glossary,goods received report,goods received report,assets/approved_terms/offshore-service-report.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,false,ASSIGNED_APPROVED_CONTEXTUAL_CACHED
-5,glossary,glossary,commercial terms,,,,,,,NO_MAP_KEY
-5,glossary,glossary,incoterms,,,,,,,NO_MAP_KEY
-5,glossary,glossary,customs declaration,,,,,,,NO_MAP_KEY
-5,glossary,glossary,purchase requisition number,,,,,,,NO_MAP_KEY
-5,glossary,glossary,supplier confirmation,,,,,,,NO_MAP_KEY
-5,glossary,glossary,warehouse collection,,,,,,,NO_MAP_KEY
+5,glossary,glossary,commercial terms,commercial terms,assets/generated_batches/OEA_batch39_25_separadas/commercial-terms.jpg,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,false,ASSIGNED_NEW_GENERATED_APPROVED_CACHED
+5,glossary,glossary,incoterms,incoterms,assets/generated_batches/OEA_batch39_25_separadas/incoterms.jpg,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,false,ASSIGNED_NEW_GENERATED_APPROVED_CACHED
+5,glossary,glossary,customs declaration,customs declaration,assets/generated_batches/OEA_batch39_25_separadas/customs-declaration.jpg,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,false,ASSIGNED_NEW_GENERATED_APPROVED_CACHED
+5,glossary,glossary,purchase requisition number,purchase requisition number,assets/generated_batches/OEA_batch39_25_separadas/purchase-requisition-number.jpg,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,false,ASSIGNED_NEW_GENERATED_APPROVED_CACHED
+5,glossary,glossary,supplier confirmation,supplier confirmation,assets/generated_batches/OEA_batch39_25_separadas/supplier-confirmation.jpg,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,false,ASSIGNED_NEW_GENERATED_APPROVED_CACHED
+5,glossary,glossary,warehouse collection,warehouse collection,assets/generated_batches/OEA_batch39_25_separadas/warehouse-collection.jpg,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,false,ASSIGNED_NEW_GENERATED_APPROVED_CACHED
 5,glossary,glossary,freight charges,freight charges,assets/approved_terms/tank-capacity-allowance.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,false,ASSIGNED_APPROVED_CONTEXTUAL_CACHED
-5,glossary,glossary,delivery shortfall,,,,,,,NO_MAP_KEY
+5,glossary,glossary,delivery shortfall,delivery shortfall,assets/generated_batches/OEA_batch39_25_separadas/delivery-shortfall.jpg,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,false,ASSIGNED_NEW_GENERATED_APPROVED_CACHED
 5,glossary,glossary,technical superintendent,technical superintendent,assets/approved_terms/class-recommendation.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,false,ASSIGNED_APPROVED_CONTEXTUAL_CACHED
 5,glossary,glossary,document revision,document revision,assets/approved_terms/inspection-checklist-revision.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
-5,glossary,glossary,urgent procurement,,,,,,,NO_MAP_KEY
-5,glossary,glossary,vendor evaluation,,,,,,,NO_MAP_KEY
+5,glossary,glossary,urgent procurement,urgent procurement,assets/generated_batches/OEA_batch39_25_separadas/urgent-procurement.jpg,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,false,ASSIGNED_NEW_GENERATED_APPROVED_CACHED
+5,glossary,glossary,vendor evaluation,vendor evaluation,assets/generated_batches/OEA_batch39_25_separadas/vendor-evaluation.jpg,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,false,ASSIGNED_NEW_GENERATED_APPROVED_CACHED
 6,1,lesson,PA system,PA system,assets/approved_terms/pa-system.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 6,1,lesson,deck loudspeaker,deck loudspeaker,assets/approved_terms/deck-loudspeaker.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 6,1,lesson,general emergency alarm,general emergency alarm,assets/approved_terms/general-emergency-alarm.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
@@ -320,7 +320,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 6,glossary,glossary,voice evacuation message,voice evacuation message,assets/generated_batches/OEA_batch32_25_separadas/shipboard-announcement.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 6,glossary,glossary,crew muster confirmation,crew muster confirmation,assets/generated_batches/OEA_batch32_25_separadas/muster-station.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 6,glossary,glossary,emergency lighting circuit,emergency lighting circuit,assets/generated_batches/OEA_batch24_25_separadas/emergency-lighting.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
-6,glossary,glossary,portable megaphone,,,,,,,NO_MAP_KEY
+6,glossary,glossary,portable megaphone,portable megaphone,assets/generated_batches/OEA_batch39_25_separadas/portable-megaphone.jpg,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,false,ASSIGNED_NEW_GENERATED_APPROVED_CACHED
 6,glossary,glossary,alarm test mode,alarm test mode,assets/approved_terms/failure-mode-effect-analysis.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,false,ASSIGNED_APPROVED_CONTEXTUAL_CACHED
 6,glossary,glossary,announcement priority,announcement priority,assets/generated_batches/OEA_batch32_25_separadas/urgent-priority.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 6,glossary,glossary,passenger count discrepancy,passenger count discrepancy,assets/generated_batches/OEA_batch22_25_separadas/passenger-count.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
@@ -396,7 +396,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 8,5,lesson,crane operator cab,crane operator cab,assets/approved_terms/crane-operator-cab.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 8,5,lesson,lifting accessory register,lifting accessory register,assets/approved_terms/lifting-accessory-register.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 8,6,lesson,chain lashing,chain lashing,assets/generated_batches/OEA_batch20_25_separadas/cargo-securing-plan.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
-8,6,lesson,tensioning lever,,,,,,,NO_MAP_KEY
+8,6,lesson,tensioning lever,tensioning lever,assets/generated_batches/OEA_batch39_25_separadas/tensioning-lever.jpg,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,false,ASSIGNED_NEW_GENERATED_APPROVED_CACHED
 8,6,lesson,securing point,securing point,assets/generated_batches/recovered-batches-35-38/38-securing-point.jpg,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 8,6,lesson,friction mat,friction mat,assets/generated_batches/OEA_batch38_18_separadas/friction-mat.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 8,6,lesson,lashing plan,lashing plan,assets/generated_batches/OEA_batch38_18_separadas/lashing-plan.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
