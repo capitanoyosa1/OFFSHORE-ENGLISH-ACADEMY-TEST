@@ -22,4 +22,4 @@ rest-hour-record.jpg | APPROVED
 service-due-date.jpg | APPROVED
 squat-effect.jpg | APPROVED
 wind-gust.jpg | APPROVED
-work-order-number.jpg | APPROVED
+work-order-number.png | APPROVED
