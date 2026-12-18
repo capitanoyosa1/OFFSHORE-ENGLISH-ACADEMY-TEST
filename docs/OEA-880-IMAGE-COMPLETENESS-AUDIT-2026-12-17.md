@@ -183,3 +183,27 @@ Se volvieron a leer los 16 archivos `course-data1.js` a `course-data16.js` y se 
 Se creó `docs/OEA-COURSE-TERMS-202-NO-EXACT-MAP-REVIEW-2026-12-17.csv`, con módulo, lección, término y la clave existente más parecida solo como pista de revisión. **Ninguna coincidencia aproximada se asignó automáticamente**: términos relacionados como “crew complement” y “crew”, o “vessel call sign” y “emergency call sign”, no son equivalentes exactos para el enrutamiento didáctico.
 
 Los 202 términos requieren decisión semántica y visual individual; no se deben rellenar con imágenes genéricas solo para elevar la cobertura. El registro maestro contiene ahora **613 rutas aprobadas únicas**, tras las dos aprobaciones visuales adicionales de la tanda 36.
+
+
+## Addendum — rescate visual de rutas de tandas 30–34 y recurso offshore (17 dic 2026)
+
+Se revisaron visualmente más candidatos que estaban retenidos por falta de conciliación exacta de recuperación. Bajo el criterio del usuario —asociación visual didáctica, no certificación técnica— se aprobaron **12 imágenes adicionales**:
+
+- Tanda 31: `equipment-isolation.png`, `maintenance-delivery-schedule.png`, `email-attachment.png`, `supplier-follow-up.png` y `shore-office-approval.png`.
+- Tanda 32: `vessel-public-address-system.png` y `repeat-instruction.png`.
+- Tanda 33: `rigging-arrangement-drawing.png` y `crane-wire-termination.png`.
+- Tanda 34: `route-validation.png` y `navigational-equipment-status.png`.
+- Recurso legacy: `assets/offshore-platform.jpg`, que representa claramente una plataforma offshore, un buque de apoyo y personal de cubierta.
+
+Las 12 rutas fueron agregadas al registro maestro, mapa exacto, inventario y precache `CORE`. Las 11 imágenes que pertenecen al ledger de 194 cambiaron a aprobación visual didáctica; el recurso offshore legacy no pertenece a ese ledger. Se conservaron los originales.
+
+No se aprobaron los candidatos que muestran recortes que afectan títulos o contenido, texto contradictorio, datos de buque de ejemplo o errores de rotulación. Entre los retenidos están `inspection-due-list.png`, `inspection-close-out.png`, `command-philosophy.png`, `leadership-style.png`, `crew-appraisal.png`, `equipment-service-report.png`, `daily-vessel-report.png`, `portable-gas-detector.png`, `emergency-response-party.png`, `shipboard-pollution-response-plan.png`, `crane-slew-limit.png`, `pilot-card.png` y `bridge-watch-handover-checklist.png`; las causas incluyen recortes de texto, datos identificativos de ejemplo y errores visibles. No se transformaron en aprobaciones automáticas.
+
+### Estado consolidado después del rescate
+- Registro maestro: **625 rutas aprobadas únicas**.
+- Rutas heredadas: **15 resueltas** y **53 abiertas**.
+- De las 53 abiertas, **20** tienen un archivo homónimo aún retenido y **33** no tienen candidato exacto.
+- De los 20 candidatos abiertos, **16** siguen `REWORK_PENDING` en el ledger de 194 y **4** siguen HOLD fuera de ese ledger.
+- En el ledger normalizado de 194, 11 filas adicionales pasaron de REWORK a aprobación visual; en el estado postintegración quedan 160 aprobadas, 13 integradas con runtime pendiente y 21 REWORK pendientes.
+
+Las aprobaciones son únicamente didácticas. No se ha validado la exactitud operacional de los documentos, datos de ejemplo o configuraciones representadas. La prueba de renderizado real y de reapertura offline continúa pendiente.
