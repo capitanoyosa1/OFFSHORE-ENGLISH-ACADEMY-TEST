@@ -1826,7 +1826,7 @@
   function activeContext(button, spoken) {
     if (button.closest('.module-term-audio')) {
       const moduleIndex = Number(button.closest('#moduleVocab')?.dataset.moduleIndex || 0);
-      return { kind:'term', term:spoken, src:moduleGlossaryImage(moduleIndex, spoken) };
+      return { kind:'term', term:spoken, src:moduleIndex >= 1 && moduleIndex <= 6 ? moduleGlossaryImage(moduleIndex, spoken) : termImage(spoken) };
     }
     if (button.closest('.term-audio')) return { kind:'term', term:spoken, src:termImage(spoken) };
     const lessonArea = [
