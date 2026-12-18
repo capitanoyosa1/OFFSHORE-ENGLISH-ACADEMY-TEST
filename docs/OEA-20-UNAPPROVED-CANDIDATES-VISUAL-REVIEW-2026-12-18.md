@@ -166,3 +166,15 @@ Candidate file: `/mnt/data/wide_crisp_anime_style_illustration_of_a_ship_bri.png
 This version passes the key visual safety gate: no completed checkboxes, no signature, no READY stamp, no operational clearance claim. The board's explanatory sentence describes the purpose of a readiness declaration; the actual state remains explicitly UNDER REVIEW and SAMPLE ONLY. Candidate is suitable to proceed to binary ingestion review, but is not approved or integrated until the exact binary is uploaded to TEST and reopened for verification.
 
 Original batch 36 `readiness-declaration.png` remains unchanged and `REWORK_PENDING`.
+
+
+## Batch 36 — three-candidate review package assembled
+
+The following exact generated files were assembled into a standalone review package:
+- `emergency-call-sign-candidate.png` — `SAMPLE VESSEL` radio-call teaching panel.
+- `emergency-contact-list-candidate.png` — contact categories with `NOT FOR USE` / `SAMPLE ONLY` placeholders.
+- `readiness-declaration-candidate.png` — empty checklist, `UNDER REVIEW`, and `SAMPLE — NOT FOR OPERATIONAL USE`.
+
+Package: `OEA_BATCH36_REWORK_CANDIDATES_2026-12-18.zip` (5,804,346 bytes). ZIP integrity check passed. The archive was saved to the user's Library at `/OFFSHORE ENGLISH ACADEMY/REWORK/OEA_BATCH36_REWORK_CANDIDATES_2026-12-18.zip`.
+
+The package is a handoff/review deliverable, not a repository integration. All three candidates remain pending exact binary upload to the TEST branch, repository-side reopen/visual verification, and master-register reconciliation. The original source files remain unchanged and REWORK_PENDING. No visual-map or service-worker changes were made.
