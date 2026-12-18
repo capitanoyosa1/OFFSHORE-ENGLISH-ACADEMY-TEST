@@ -26,15 +26,15 @@ The 640-term matrix was reconciled against the live `TERM_IMAGES` map, actual Gi
 |---|---:|
 | Vocabulary terms with an approved mapped image | 148 |
 | Vocabulary terms without a valid approved map | 492 |
-| Lesson images still without a mapped lesson visual | 126 |
-| **Total visual slots still unresolved** | **618** |
+| Lesson images still without a mapped lesson visual | 125 |
+| **Total visual slots still unresolved** | **617** |
 | **Total course visual slots** | **768** |
 
-The 148 approved vocabulary mappings use 148 distinct image paths. Separately, 2 lesson-specific images have been assigned from previously approved, unused assets; these use 2 additional distinct paths, with no overlap against the vocabulary paths.
+The 148 approved vocabulary mappings use 148 distinct image paths. Separately, 3 lesson-specific images have been assigned from previously approved, unused assets; these use 2 additional distinct paths, with no overlap against the vocabulary paths.
 The 496 missing term routes are not all automatically requests for new artwork: some may be resolved by finding and assigning an existing approved asset. Each must be matched individually before approval.
-On 2026-12-18, 2 lesson-photo slots were resolved using distinct approved visuals: Daily reports and Cargo transfer. The remaining 126 lesson slots and 492 term slots are pending. The visual router includes lesson-context matching and the Service Worker precaches both lesson images (cache r42).
+On 2026-12-18, 3 lesson-photo slots were resolved using distinct approved visuals: Daily reports, Cargo transfer, and Leadership questions. The remaining 125 lesson slots and 492 term slots are pending. The visual router includes lesson-context matching and the Service Worker precaches all three lesson images (cache r43).
 
-The canonical corrected file is `docs/OEA-IMAGE-COVERAGE-RECONCILED-2026-12-18.csv`; the current 618-row pending backlog is `docs/OEA-COURSE-IMAGE-GAPS-618-2026-12-18.csv`. It records the mapped path, file-existence check, master-register status and reconciled disposition for all 768 rows.
+The canonical corrected file is `docs/OEA-IMAGE-COVERAGE-RECONCILED-2026-12-18.csv`; the current 617-row pending backlog is `docs/OEA-COURSE-IMAGE-GAPS-617-2026-12-18.csv`. It records the mapped path, file-existence check, master-register status and reconciled disposition for all 768 rows.
 
 ## Audit 1 — repository storage, duplicates and approval register
 
