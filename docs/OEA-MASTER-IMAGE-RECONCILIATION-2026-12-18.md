@@ -39,23 +39,25 @@ The canonical corrected file is `docs/OEA-IMAGE-COVERAGE-RECONCILED-2026-12-18.c
 ## Audit 1 — repository storage, duplicates and approval register
 
 Current TEST branch tree:
-- 1,021 raster image paths under `assets/`.
-- 800 unique Git blob contents by exact Git blob SHA.
+- 1,025 raster image paths under `assets/` (four verified replacement binaries added after the three-audit snapshot).
+- 804 unique Git blob contents by exact Git blob SHA.
 - 221 extra duplicate paths across 220 duplicate-blob groups.
 - 735 raster paths under `assets/generated_batches/`.
-- 235 raster paths under `assets/approved_terms/`.
+- 239 raster paths under `assets/approved_terms/`.
 - 51 raster paths elsewhere under `assets/`.
 
 These are storage counts, not course coverage counts. Exact Git blob matching detects byte-identical duplicates only; visually similar or recompressed copies may not share a blob SHA.
 
 Master approval register:
-- 672 records total.
-- 662 `APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION`.
+- 676 records total (four verified REWORK replacements appended on 2026-12-18).
+- 666 `APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION`.
 - 9 `REWORK_PENDING`.
 - 1 `HOLD_OWNER_CONFIRMATION`.
 
-The 662 approvals are visual/didactic statuses across the asset library. 148 currently map to the 640-term course matrix as unique approved routes. The other approved-register entries must not be treated as already covering a course term without a verified mapping.
+The 666 approvals are visual/didactic statuses across the asset library. 148 currently map to the 640-term course matrix as unique approved routes. The other approved-register entries must not be treated as already covering a course term without a verified mapping.
 Two previously unregistered files already used by the map were added to the register after individual inspection: `crew-complement.jpg` and `purchase-order.jpg`.
+Four visually approved REWORK replacements were subsequently uploaded and registered: `crane-slew-limit-corrected.jpg`, `inspection-close-out-corrected.jpg`, `inspection-due-list-corrected.jpg`, and `emergency-contact-list-candidate.png`. Each has a unique Git blob within `assets/approved_terms/`. These four concepts are outside the active 640-term course matrix, so they do not change the course coverage totals, do not create `TERM_IMAGES` routes, and are not added to the Service Worker precache until an exact course use is established.
+
 
 ### Nine duplicate or mismatched routes corrected
 The following mappings had reused an image path already assigned to another term. The extra route was removed rather than falsely counting the same image twice:
