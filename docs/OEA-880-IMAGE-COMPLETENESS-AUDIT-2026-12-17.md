@@ -154,4 +154,4 @@ Se reconcilió una de las 68 rutas heredadas ausentes: el término **shore offic
 - `sw.js`: se añadió la misma ruta a `CORE` para precache de instalación y uso offline.
 - `docs/OEA-EFFECTIVE-MAP-68-UNRESOLVED-ROUTES-2026-12-17.csv`: la fila quedó como `RESOLVED_APPROVED_REGISTERED_SOURCE`.
 
-Resultado del ledger de rutas: **1 resuelta y 67 todavía abiertas**. De las abiertas, **33** tienen un archivo homónimo en una carpeta de tanda pero siguen HOLD/no aprobadas; **33** no tienen candidato exacto. Los originales se conservaron. El precache fue corregido en código, pero requiere prueba real de instalación y reapertura offline antes de declarar runtime verificado.
+Resultado del ledger de rutas: **1 resuelta y 67 todavía abiertas**. De las abiertas, **34** tienen un archivo homónimo en una carpeta de tanda pero siguen HOLD/no aprobadas; **33** no tienen candidato exacto. Los originales se conservaron. El precache fue corregido en código, pero requiere prueba real de instalación y reapertura offline antes de declarar runtime verificado.
