@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-full-image-audit-r20-20261218";
+const CACHE = "oea-course-v4-full-image-audit-r21-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -311,6 +311,59 @@ const CORE = [
   "./assets/generated_batches/OEA_batch38_18_separadas/gnss-input.png", // approved visual-map route
   "./assets/generated_batches/OEA_batch38_18_separadas/dp-console.png", // approved visual-map route
 
+  // Approved repository assets mapped to course terms in audit pass 1.
+  "./assets/generated_batches/OEA_batch30_25_separadas/call-sign.png",
+  "./assets/generated_batches/OEA_batch23_25_separadas/personnel-handover.png",
+  "./assets/generated_batches/OEA_batch21_25_separadas/service-completion-notice.png",
+  "./assets/generated_batches/OEA_batch19_25_separadas/wheel-order.png",
+  "./assets/approved_terms/joystick-input-fault.png",
+  "./assets/generated_batches/recovered-batches-35-38/35-acknowledgement-protocol.jpg",
+  "./assets/generated_batches/OEA_batch36_25_separadas/communication-channel-failure.png",
+  "./assets/generated_batches/OEA_batch36_25_separadas/read-back-error.png",
+  "./assets/generated_batches/OEA_batch36_25_separadas/closed-loop-communication.png",
+  "./assets/generated_batches/OEA_batch34_25_separadas/emergency-command-structure.png",
+  "./assets/generated_batches/OEA_batch23_25_separadas/transfer-approach-briefing.png",
+  "./assets/generated_batches/OEA_batch33_25_separadas/lifting-exclusion-zone.png",
+  "./assets/generated_batches/OEA_batch33_25_separadas/dropped-object-prevention.png",
+  "./assets/generated_batches/OEA_batch23_25_separadas/boarding-sequence.png",
+  "./assets/approved_terms/lift-supervisor.png",
+  "./assets/generated_batches/OEA_batch29_25_separadas/corrective-measure.png",
+  "./assets/generated_batches/recovered-batches-35-38/38-simultaneous-operations-matrix.jpg",
+  "./assets/approved_terms/oil-containment-barrier.png",
+  "./assets/generated_batches/OEA_batch19_25_separadas/bridge-resource-allocation.png",
+  "./assets/generated_batches/OEA_batch25_25_separadas/overdue-task.png",
+  "./assets/generated_batches/OEA_batch22_25_separadas/safe-transfer-zone.png",
+  "./assets/generated_batches/OEA_batch30_25_separadas/general-transfer-hose.png",
+  "./assets/generated_batches/OEA_batch30_25_separadas/cargo-manifold-assembly.png",
+  "./assets/generated_batches/OEA_batch22_25_separadas/transfer-weather-window.png",
+  "./assets/generated_batches/OEA_batch19_25_separadas/apparent-wind.png",
+  "./assets/generated_batches/OEA_batch19_25_separadas/visibility-range.png",
+  "./assets/approved_terms/weather-criterion.png",
+  "./assets/generated_batches/OEA_batch21_25_separadas/hose-pressure-certificate.png",
+  "./assets/generated_batches/OEA_batch21_25_separadas/bulk-transfer-checklist.png",
+  "./assets/generated_batches/OEA_batch21_25_separadas/cargo-transfer-log.png",
+  "./assets/generated_batches/OEA_batch23_25_separadas/bow-approach-angle.png",
+  "./assets/generated_batches/OEA_batch31_25_separadas/hydraulic-system.png",
+  "./assets/generated_batches/OEA_batch31_25_separadas/system-pressure-gauge.png",
+  "./assets/generated_batches/OEA_batch20_25_separadas/bulk-hose-coupling.png",
+  "./assets/generated_batches/OEA_batch31_25_separadas/marine-service-pump.png",
+  "./assets/generated_batches/OEA_batch24_25_separadas/hydrostatic-test.png",
+  "./assets/generated_batches/recovered-batches-35-38/38-isolation-certificate.jpg",
+  "./assets/generated_batches/OEA_batch31_25_separadas/spare-part-component.png",
+  "./assets/generated_batches/OEA_batch31_25_separadas/equipment-repair.png",
+  "./assets/generated_batches/OEA_batch26_25_separadas/preventive-inspection.png",
+  "./assets/generated_batches/OEA_batch31_25_separadas/supplier-quotation.png",
+  "./assets/approved_terms/securing-arrangement.png",
+  "./assets/generated_batches/OEA_batch25_25_separadas/corrective-action-owner.png",
+  "./assets/generated_batches/OEA_batch25_25_separadas/safety-committee-minutes.png",
+  "./assets/generated_batches/OEA_batch36_25_separadas/decision-log-entry.png",
+  "./assets/generated_batches/OEA_batch22_25_separadas/passenger-count.png",
+  "./assets/generated_batches/OEA_batch25_25_separadas/close-out-evidence.png",
+  "./assets/generated_batches/OEA_batch36_25_separadas/command-intent.png",
+  "./assets/generated_batches/OEA_batch28_25_separadas/safety-leadership.png",
+  "./assets/generated_batches/OEA_batch36_25_separadas/message-priority.png",
+  "./assets/generated_batches/recovered-batches-35-38/35-message-correction.jpg",
+  "./assets/generated_batches/OEA_batch26_25_separadas/manufacturers-maintenance-instruction.png",
 ];
   // Approved visual assets from batches 15–38 are routed by js/oea-visual-map.js.
   // They are intentionally cached on first successful online request by the fetch handler below,
