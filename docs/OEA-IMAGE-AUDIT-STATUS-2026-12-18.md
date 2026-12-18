@@ -252,3 +252,11 @@ Static path reconciliation after the fix:
 - The `MODULES` and `MODULE_IMAGES` spreads are present in CORE, which is included in install-time `cache.addAll([...CORE, ...OPTIONAL_SCENES])`.
 
 This is a source-level/static check. A real browser install, service-worker activation, offline reopen, and Android/iOS validation have not yet been run.
+
+
+
+## First corrected REWORK derivative prepared — crane slew limit
+
+The batch 33 source `crane-slew-limit.png` contains the typo “CRANG SLEW LIMIT”. A corrected English-only derivative was generated with the proper heading and warning text, clear crane swing/exclusion sector, and OEA semi-realistic merchant-marine anime style. Review record: `docs/OEA-CRANE-SLEW-LIMIT-REWORK-REVIEW-2026-12-18.md`.
+
+The source remains unchanged and `REWORK_PENDING`. The corrected derivative is created in the working session but still awaits binary upload to the TEST branch and final re-open verification. It is not yet counted as approved, mapped, or cached. Do not change the master register disposition until repository ingestion is verified.
