@@ -1,0 +1,140 @@
+# OEA — Master Image Reconciliation (three audits)
+Date: 2026-12-18
+Repository: `capitanoyosa1/OFFSHORE-ENGLISH-ACADEMY-TEST`
+Branch: `image-inventory-audit-2026-12-15`
+Status: consolidated reconciliation; `main` untouched.
+
+This report supersedes conflicting preliminary counts in earlier audit notes. Counts below distinguish course demand, mapped approved visuals, candidate archives, source panels, stored paths and exact duplicate file contents. They must not be added together as if they were independent images.
+
+## Executive result — confirmed course demand
+
+The active course source files `course-data1.js` through `course-data16.js` were parsed directly:
+- 16 modules.
+- 8 lessons per module = 128 lessons.
+- 5 vocabulary terms per lesson = 640 vocabulary entries.
+- All 640 English vocabulary terms are unique (no repeated English term strings in the 128 lesson vocabulary arrays).
+- The course README was corrected from the stale 315 count to 640.
+
+The current coverage matrix has exactly 768 visual slots:
+- 640 term illustrations.
+- 128 lesson/scene illustrations.
+
+### Corrected coverage status
+The 640-term matrix was reconciled against the live `TERM_IMAGES` map, actual Git tree paths and the master visual-approval register. Nine duplicate or semantically mismatched shared routes were removed before final counting.
+
+| Course visual requirement | Count |
+|---|---:|
+| Vocabulary terms with an approved mapped image | 144 |
+| Vocabulary terms without a valid approved map | 496 |
+| Lesson images without a mapped lesson visual | 128 |
+| **Total visual slots still unresolved** | **624** |
+| **Total course visual slots** | **768** |
+
+The 144 approved mappings use 144 distinct image paths. No image path is shared between the 144 currently approved mapped terms after the nine route corrections.
+The 496 missing term routes are not all automatically requests for new artwork: some may be resolved by finding and assigning an existing approved asset. Each must be matched individually before approval.
+All 128 lesson-photo slots remain unassigned in the coverage matrix. The visual map currently defines term routes, not a separate lesson-image map.
+
+The canonical corrected file is `docs/OEA-IMAGE-COVERAGE-RECONCILED-2026-12-18.csv`. It records the mapped path, file-existence check, master-register status and reconciled disposition for all 768 rows.
+
+## Audit 1 — repository storage, duplicates and approval register
+
+Current TEST branch tree:
+- 1,021 raster image paths under `assets/`.
+- 800 unique Git blob contents by exact Git blob SHA.
+- 221 extra duplicate paths across 220 duplicate-blob groups.
+- 735 raster paths under `assets/generated_batches/`.
+- 235 raster paths under `assets/approved_terms/`.
+- 51 raster paths elsewhere under `assets/`.
+
+These are storage counts, not course coverage counts. Exact Git blob matching detects byte-identical duplicates only; visually similar or recompressed copies may not share a blob SHA.
+
+Master approval register:
+- 672 records total.
+- 662 `APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION`.
+- 9 `REWORK_PENDING`.
+- 1 `HOLD_OWNER_CONFIRMATION`.
+
+The 662 approvals are visual/didactic statuses across the asset library. Only 144 currently map to the 640-term course matrix as unique approved routes. The other approved-register entries must not be treated as already covering a course term without a verified mapping.
+Two previously unregistered files already used by the map were added to the register after individual inspection: `crew-complement.jpg` and `purchase-order.jpg`.
+
+### Nine duplicate or mismatched routes corrected
+The following mappings had reused an image path already assigned to another term. The extra route was removed rather than falsely counting the same image twice:
+- relieving officer (kept command handover).
+- night order book (kept standing orders).
+- outstanding item (kept position reference weighting).
+- course alteration (kept wheel-over calculation).
+- conning position (kept DP capability plot).
+- job safety analysis (kept risk assessment).
+- protective gloves (kept the “As far as I know” scene; its image was plainly not protective gloves).
+- hose string (kept transfer hose).
+- minimum stock quantity (kept stock level).
+
+The removed routes now appear as missing in the corrected coverage CSV until distinct suitable approved images are assigned. No image file was deleted.
+
+## Audit 2 — candidate archives and overlapping packages
+
+### The 643-image source archive
+The four nested batch ZIPs contain 643 individual raster files:
+- batches 13–19: 175.
+- batches 20–25: 150.
+- batches 26–31: 150.
+- batches 32–38: 168.
+
+All 643 files have unique SHA-256 content across those four nested ZIPs. The individual QA register classifies:
+- 488 as `REWORK`.
+- 155 as `NEEDS SUBJECT-MATTER CHECK`.
+- 643 as having `No production integration`.
+
+These 643 are source candidates, not approved course coverage. Do not add 643 to the 1,021 repository paths or to the 768 course slots.
+
+### The 13/32/45 reconciliation packages
+- `OEA-13-CANDIDATES-READY-FOR-INTEGRATION`: 13 unique image candidates.
+- `OEA-13-VISUAL-QA`: the exact same 13 image bytes (not another 13); its QA classifies 11 as approved for learning and 2 as held, while its README says not yet committed/mapped at the time of that package.
+- `OEA-32-CANDIDATES-STAGING`: 17 unique image files. Thirteen are exact byte duplicates of the 13-candidate package; only 4 are additional unique image candidates.
+- `OEA-32-CANDIDATE-DISPOSITION.csv`: 45 target rows split into 17 visual candidates requiring review, 15 OCR-only/not staged and 13 with no confirmed image. These are 45 reconciliation targets, not 45 images.
+
+### Early source panels
+Recovered source-panel archives:
+- Six-collage archive: 27 separated panels (T01–T06).
+- Batch 01 archive: 20 panels.
+- Batch 05 archive: 20 panels.
+- These 67 files are pairwise SHA-unique across the three archives. They remain source candidates; no automatic term approval or map assignment is inferred.
+
+### Other packages
+- The 33-term package contains 33 PNG illustrations plus a contact sheet; the contact sheet is not a 34th term image. Twelve of its terms overlap the 640-term coverage matrix; 21 are outside that matrix. Two visually rejected candidates (designated work leader and sign-on record) are preserved but not used as approved routes; the map uses existing approved alternatives.
+- The 17-image approved package contains 17 files; 13 are exact byte matches to images in the 27-panel/17-preferred-crops archive. It is not an additional 17 independent assets on top of that archive.
+- The 240-file corrected/no-overwrite package is a candidate/recovery archive, not an approved register and not an independent count to add to the other packages.
+
+## Audit 3 — source target, term coverage and remaining work
+
+### What “880 images” means
+No authoritative 880-row term/image manifest was recovered in the current repository and Library searches. A generated poster that says “880 images certified” is not an inventory and is not evidence of 880 approved assets.
+
+The verifiable active course requirement is currently 768 visual slots (640 vocabulary terms + 128 lesson images). The 880 target may be a broader historical asset-production goal, but it cannot be reconciled or reported as complete until its authoritative item list is found.
+
+### Separate unresolved queues
+1. **Current course coverage:** 624 unresolved slots (496 term routes + 128 lesson visuals).
+2. **Master-register rework:** 9 assets; none of these nine terms appears in the 640-term coverage matrix.
+3. **Master-register HOLD:** 1 asset (`professional reference`); it is not one of the 640 course terms.
+4. **643 archived batch candidates:** 488 rework + 155 subject-matter checks; none has production integration in that QA ledger.
+5. **Early source panels:** 67 unreviewed source images; no term assignment inferred.
+6. **33-term separation queue:** 33 targets, of which 12 are also in the 640-term coverage matrix and 21 are outside it. Do not count this queue as 33 extra course gaps.
+
+These queues overlap in purpose and sometimes in term names; they are deliberately reported separately and must not be summed into one “missing image” number.
+
+## Technical integrity checks
+- All visual-map referenced asset paths exist in the TEST branch tree at the last static check.
+- All Service Worker image paths exist in the TEST branch tree at the last static check.
+- Service Worker cache version: `oea-course-v4-full-image-audit-r37-20261218`.
+- `index.html` loads `js/oea-visual-map.js`.
+- Static checks do not prove browser rendering, successful Service Worker activation, first-install cache completion or offline reopening. Those require an actual Chrome/Android device test.
+
+## Correct next execution order
+1. Resolve the 496 unmatched course terms by searching the existing 662 approved library assets first; only create new images when no suitable approved visual exists.
+2. Build and assign 128 distinct lesson images, then update the same coverage CSV.
+3. Resolve the 9 REWORK assets and 1 HOLD separately; keep HOLD separate from REWORK.
+4. Review the 643 archived batch candidates against the 640 terms, reusing only assets that pass the visual and subject-matter checks; do not bulk-import them.
+5. Review the 67 early source panels and recover the authoritative 880 target list if that broader target is still required.
+6. Run Chrome/Android online/offline rendering tests before claiming end-to-end completion.
+
+No existing image sources were deleted or overwritten. All changes remain on the TEST audit branch; `main` is untouched.
