@@ -42,7 +42,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 1,glossary,glossary,master's standing instruction,,,,,,,NO_MAP_KEY
 1,glossary,glossary,watchkeeping arrangement,,,,,,,NO_MAP_KEY
 1,glossary,glossary,conning position,,,,,,,NO_MAP_KEY
-1,glossary,glossary,standing order acknowledgement,,,,,,,NO_MAP_KEY
+1,glossary,glossary,standing order acknowledgement,standing order acknowledgement,assets/generated_batches/OEA_batch36_25_separadas/message-acknowledgement-time.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 1,glossary,glossary,course recorder,,,,,,,NO_MAP_KEY
 1,glossary,glossary,steering mode selector,steering mode selector,assets/generated_batches/OEA_batch18_25_separadas/dp-operating-mode.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 1,glossary,glossary,bridge wing,,,,,,,NO_MAP_KEY
@@ -96,13 +96,13 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 2,8,lesson,pinch point,,,,,,,NO_MAP_KEY
 2,8,lesson,worksite barricade,worksite barricade,assets/approved_terms/exclusion-barrier.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 2,glossary,glossary,permit-to-work issuer,,,,,,,NO_MAP_KEY
-2,glossary,glossary,competent person,,,,,,,NO_MAP_KEY
+2,glossary,glossary,competent person,competent person,assets/generated_batches/OEA_batch30_25_separadas/marine-maintenance-technician.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 2,glossary,glossary,tool inspection register,tool inspection register,assets/generated_batches/OEA_batch33_25_separadas/lifting-gear-inspection-colour-code.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 2,glossary,glossary,tag-out label,,,,,,,NO_MAP_KEY
 2,glossary,glossary,temporary guarding,,,,,,,NO_MAP_KEY
 2,glossary,glossary,duty supervisor,,,,,,,NO_MAP_KEY
 2,glossary,glossary,worksite boundary,worksite boundary,assets/generated_batches/OEA_batch33_25_separadas/no-go-area.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
-2,glossary,glossary,hazardous energy,,,,,,,NO_MAP_KEY
+2,glossary,glossary,hazardous energy,hazardous energy,assets/generated_batches/OEA_batch33_25_separadas/emergency-shutdown.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 2,glossary,glossary,personal protective equipment matrix,,,,,,,NO_MAP_KEY
 2,glossary,glossary,lifting accessory,lifting accessory,assets/approved_terms/lifting-accessory-register.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 2,glossary,glossary,temporary access boundary,temporary access boundary,assets/generated_batches/OEA_batch32_25_separadas/keep-clear-zone.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
@@ -111,12 +111,12 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 2,glossary,glossary,worksite reinstatement,,,,,,,NO_MAP_KEY
 2,glossary,glossary,crew competency record,crew competency record,assets/generated_batches/OEA_batch34_25_separadas/training-matrix.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,1,lesson,platform control,,,,,,,NO_MAP_KEY
-3,1,lesson,installation manager,,,,,,,NO_MAP_KEY
+3,1,lesson,installation manager,installation manager,assets/generated_batches/OEA_batch34_25_separadas/management-responsibility.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,1,lesson,500-metre zone,500-metre zone,assets/generated_batches/OEA_batch22_25_separadas/safe-transfer-zone.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,1,lesson,approach corridor,approach corridor,assets/generated_batches/OEA_batch23_25_separadas/transfer-approach-briefing.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,1,lesson,standby area,standby area,assets/approved_terms/weather-standby-threshold.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,2,lesson,VHF working channel,VHF working channel,assets/generated_batches/OEA_batch30_25_separadas/vhf-radio.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
-3,2,lesson,platform radio identifier,,,,,,,NO_MAP_KEY
+3,2,lesson,platform radio identifier,platform radio identifier,assets/generated_batches/OEA_batch36_25_separadas/urgency-traffic.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,2,lesson,cargo clearance,,,,,,,NO_MAP_KEY
 3,2,lesson,hose string,hose string,assets/generated_batches/OEA_batch30_25_separadas/general-transfer-hose.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,2,lesson,manifold connection,manifold connection,assets/generated_batches/OEA_batch30_25_separadas/cargo-manifold-assembly.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
@@ -318,7 +318,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 6,glossary,glossary,emergency signal panel,,,,,,,NO_MAP_KEY
 6,glossary,glossary,alarm zone indicator,,,,,,,NO_MAP_KEY
 6,glossary,glossary,voice evacuation message,voice evacuation message,assets/generated_batches/OEA_batch32_25_separadas/shipboard-announcement.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
-6,glossary,glossary,crew muster confirmation,,,,,,,NO_MAP_KEY
+6,glossary,glossary,crew muster confirmation,crew muster confirmation,assets/generated_batches/OEA_batch32_25_separadas/muster-station.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 6,glossary,glossary,emergency lighting circuit,emergency lighting circuit,assets/generated_batches/OEA_batch24_25_separadas/emergency-lighting.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 6,glossary,glossary,portable megaphone,,,,,,,NO_MAP_KEY
 6,glossary,glossary,alarm test mode,,,,,,,NO_MAP_KEY
