@@ -138,7 +138,7 @@ These queues overlap in purpose and sometimes in term names; they are deliberate
 ## Technical integrity checks
 - All visual-map referenced asset paths exist in the TEST branch tree at the last static check.
 - All Service Worker image paths exist in the TEST branch tree at the last static check.
-- Service Worker cache version: `oea-course-v4-full-image-audit-r37-20261218`.
+- Service Worker cache version: `oea-course-v4-full-image-audit-r38-20261218`.
 - `index.html` loads `js/oea-visual-map.js`.
 - Static checks do not prove browser rendering, successful Service Worker activation, first-install cache completion or offline reopening. Those require an actual Chrome/Android device test.
 
