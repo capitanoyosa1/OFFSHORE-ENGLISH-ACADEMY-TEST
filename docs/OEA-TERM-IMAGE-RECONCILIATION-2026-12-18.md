@@ -108,3 +108,6 @@ Thirteen distinct unused approved images were assigned to 13 terms and were alre
 ## Assignment pass r30 — 2026-12-18
 
 Six further terms received distinct approved images already in CORE. Current totals: **625/731 assigned**, **106 pending**, **0 broken paths**, **0 active unapproved routes**, **531 unique paths**, **94 repeated uses**. Terms without suitable approved visuals remain pending rather than being given misleading substitutes.
+
+
+Service-worker cache version updated to `oea-course-v4-full-image-audit-r30-20261218` to deliver the latest map changes to existing installations. `js/oea-visual-map.js` is included in CORE.
