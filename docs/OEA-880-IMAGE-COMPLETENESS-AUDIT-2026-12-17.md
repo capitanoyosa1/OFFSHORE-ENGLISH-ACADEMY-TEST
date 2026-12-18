@@ -75,3 +75,49 @@ The service worker currently caches images on successful online fetch as well as
 - All work remains on `image-inventory-audit-2026-12-15`.
 - `main` was not modified.
 - This report is a baseline audit, not an approval of the remaining items and not a declaration that 880 images are integrated.
+
+
+## Addendum — inventario físico y corrección de rutas (17 dic 2026)
+
+Se repitió la inspección del árbol Git recursivo después de los cambios de rutas.
+
+### Archivos físicos presentes
+- **959 archivos de imagen**: 876 PNG y 83 JPG.
+- **739 contenidos binarios únicos** por SHA de Git.
+- **220 copias exactas adicionales** entre rutas. Se conservan; muchas corresponden a copias en `assets/approved_terms/` mientras el original permanece en su carpeta de tanda.
+- Distribución: 673 archivos bajo `assets/generated_batches/` (643 originales de tandas 13–38 y 30 derivados recuperados de 35–38), 235 bajo `assets/approved_terms/`, 14 bajo `assets/terms/` y 37 recursos de apoyo/escena.
+- Inventario físico nominal creado: `docs/OEA-PHYSICAL-ASSET-INVENTORY-959-2026-12-17.csv`. Incluye ruta, SHA, tamaño, grupo, cantidad de referencias del mapa y marca de duplicado binario exacto.
+
+Este recuento de 959 rutas no significa 959 ilustraciones únicas de vocabulario ni demuestra que el objetivo de 880 esté completo.
+
+### Reparación de referencias
+Se corrigieron **113 declaraciones literales** del mapa que apuntaban a SVG inexistentes en `assets/terms/` cuando había un PNG de igual nombre en `assets/approved_terms/`. No se crearon imágenes falsas ni se reasignaron archivos fuente sin aprobación. Se avanzó el nombre de caché del service worker a `oea-course-v4-full-image-audit-r10-20261217`.
+
+### Cobertura efectiva de los 640 términos
+Se relevaron los 16 archivos de datos del curso y el mapa con la normalización que usa la aplicación:
+
+| Estado | Términos |
+|---|---:|
+| Ruta existente en `assets/approved_terms/` | **203** |
+| Ruta existente fuera de `approved_terms/` (fuente u otro recurso; no equivale a aprobación) | **237** |
+| Sin clave exacta en el mapa | **200** |
+| Clave con ruta rota | **0** |
+| **Total** | **640** |
+
+Los 200 términos sin clave exacta todavía necesitan una asociación didáctica exacta o una ilustración nueva. Los 237 recursos existentes fuera de `approved_terms/` no se consideran aprobados automáticamente.
+
+### Rutas efectivas heredadas fuera del bloque actual de 640 términos
+Al aplicar la normalización y resolver claves duplicadas, quedan **68 destinos efectivos ausentes**:
+- **35** tienen un archivo con el mismo nombre en otra ubicación, pero siguen en HOLD hasta comprobar su disposición.
+- **33** no tienen un archivo con el mismo nombre en el árbol.
+- Registro nominal: `docs/OEA-EFFECTIVE-MAP-68-UNRESOLVED-ROUTES-2026-12-17.csv`.
+
+Estas 68 rutas heredadas no se suman a las 880 imágenes ni se confunden con los 200 términos actuales sin clave exacta.
+
+### Estado de la meta de 880
+La rama no contiene los originales de las tandas 1–12: de 1–6 solo existe el registro textual de 27 paneles de collage; 7–12 no tienen fuentes recuperadas. El manifiesto histórico disponible contiene 876 IDs, no 880. Los 643 PNG fuente de las tandas 13–38, 30 derivados recuperados y copias de integración no permiten completar por inferencia los IDs faltantes. **La meta 880/880 sigue abierta y no certificada.**
+
+### Protección y pruebas
+- Todo permanece en `image-inventory-audit-2026-12-15`; `main` no se modificó.
+- No se borraron originales ni se promovieron HOLD/REWORK por inferencia.
+- La verificación es estática sobre el árbol Git y el código. No se ejecutó una prueba real de renderizado, instalación inicial, Android/iOS ni reapertura offline; por ello no se declara runtime verificado.
