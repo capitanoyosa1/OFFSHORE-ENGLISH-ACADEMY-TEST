@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-full-image-audit-r31-20261218";
+const CACHE = "oea-course-v4-full-image-audit-r32-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -706,6 +706,17 @@ const CORE = [
   "./assets/generated_batches/recovered-batches-35-38/38-position-reference-system.jpg",
   "./assets/generated_batches/recovered-batches-35-38/38-securing-point.jpg",
   "./assets/generated_batches/recovered-batches-35-38/38-work-at-height-permit.jpg",
+  "./assets/generated_batches/OEA_batch39_25_separadas/commercial-terms.jpg",
+  "./assets/generated_batches/OEA_batch39_25_separadas/incoterms.jpg",
+  "./assets/generated_batches/OEA_batch39_25_separadas/customs-declaration.jpg",
+  "./assets/generated_batches/OEA_batch39_25_separadas/purchase-requisition-number.jpg",
+  "./assets/generated_batches/OEA_batch39_25_separadas/supplier-confirmation.jpg",
+  "./assets/generated_batches/OEA_batch39_25_separadas/warehouse-collection.jpg",
+  "./assets/generated_batches/OEA_batch39_25_separadas/delivery-shortfall.jpg",
+  "./assets/generated_batches/OEA_batch39_25_separadas/urgent-procurement.jpg",
+  "./assets/generated_batches/OEA_batch39_25_separadas/vendor-evaluation.jpg",
+  "./assets/generated_batches/OEA_batch39_25_separadas/portable-megaphone.jpg",
+  "./assets/generated_batches/OEA_batch39_25_separadas/tensioning-lever.jpg",
 ];
   // Approved visual assets from batches 15–38 are routed by js/oea-visual-map.js.
   // They are intentionally cached on first successful online request by the fetch handler below,
