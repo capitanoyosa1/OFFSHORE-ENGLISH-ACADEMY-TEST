@@ -281,3 +281,8 @@ The original remains unchanged and `REWORK_PENDING`. The new derivative remains 
 The batch 26 `inspection-due-list.png` source has a Spanish subtitle, a clipped lower table, and contradictory status cues (DUE labels paired with green completion ticks). A new English-only derivative was generated and visually checked: four complete equipment rows consistently show DUE / PENDING, without completion ticks or identifying vessel marks. Review: `docs/OEA-INSPECTION-DUE-LIST-REWORK-REVIEW-2026-12-18.md`.
 
 The original remains unchanged and `REWORK_PENDING`. The derivative is not yet uploaded into TEST, approved, mapped, or cached. Master-register counts remain unchanged.
+
+
+## Batch 30 REWORK image preparation log
+
+Reviewed the three batch 30 sources and recorded their precise issues. Generated command-philosophy draft imagery was not promoted: subsequent generations repeated the same heading instead of producing a distinct leadership-style visual, and therefore are explicitly excluded. Crew Appraisal artwork remains to be generated. Detailed preparation log: `docs/OEA-BATCH30-REWORK-IMAGE-REVIEW-2026-12-18.md`. All original assets remain `REWORK_PENDING`; register, visual map and service-worker CORE are unchanged.
