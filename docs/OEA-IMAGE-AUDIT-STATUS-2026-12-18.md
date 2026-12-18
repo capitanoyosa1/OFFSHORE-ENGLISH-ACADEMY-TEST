@@ -345,3 +345,8 @@ Three further generated attempts were visually checked and rejected: two standal
 A standalone `READINESS DECLARATION` candidate has been generated: an officer reviews a five-item checklist (Safety Equipment, Crew Readiness, Systems Status, Weather Conditions, Operational Plan) with every checkbox empty, a clear `UNDER REVIEW` status, and a prominent `SAMPLE — NOT FOR OPERATIONAL USE` warning. It contains no signature, READY stamp, or operational clearance claim. Candidate path in working session: `/mnt/data/wide_crisp_anime_style_illustration_of_a_ship_bri.png` (1536 × 1024).
 
 This candidate has not yet been uploaded to the repository or integrated. All batch 36 source files remain unchanged and REWORK_PENDING. Detailed visual review recorded in the candidate report (commit `3368bd635b83d3a90f1f59ca93b5115071bcfcdc`).
+
+
+## Batch 36 candidate handoff package
+
+A ZIP package containing three standalone visual candidates (Emergency Call Sign, Emergency Contact List, Readiness Declaration) was assembled and integrity-checked: `OEA_BATCH36_REWORK_CANDIDATES_2026-12-18.zip` (5,804,346 bytes). It was saved to the user's Library under `/OFFSHORE ENGLISH ACADEMY/REWORK/`. This is a review handoff only: no candidate is counted as approved or integrated. Binary upload to the TEST Git branch and repository-side verification remain outstanding; source dispositions, visual map, and offline CORE remain unchanged.
