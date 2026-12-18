@@ -19,8 +19,8 @@ The item-level CSV has been rebuilt from the current course-data rows, effective
 
 | Status | Count |
 |---|---:|
-| Existing approved image, working path, included in offline CORE | **577** |
-| No current approved map key | **154** |
+| Existing approved image, working path, included in offline CORE | **593** |
+| No current approved map key | **138** |
 | Broken mapped path | **0** |
 | Mapped route not approved / on HOLD / REWORK | **0** |
 | **Total unique records** | **731** |
@@ -60,8 +60,8 @@ There are **137 approved register paths** not currently used by the 731 course-t
 
 ## Offline and integrity checks
 
-- All 577 currently assigned approved image paths exist in the Git tree.
-- All 577 are included in service-worker CORE.
+- All 593 currently assigned approved image paths exist in the Git tree.
+- All 593 are included in service-worker CORE.
 - No broken paths remain among the 731 current course terms.
 - Service-worker cache version: `oea-course-v4-full-image-audit-r27-20261218`.
 - The phrase terms `I didn't catch the last part.` and `That's a good point.` remain mapped to their approved existing illustrations.
@@ -72,3 +72,14 @@ There are **137 approved register paths** not currently used by the 731 course-t
 ## Next work
 
 Continue with the 154 terms lacking an approved map key. Match only unused approved assets with a clear, recognizable visual relationship. Do not force an association when the image is too narrow, misleading or already assigned elsewhere. Keep REWORK and HOLD separate, and create new artwork only for terms with no suitable approved image.
+
+
+## Approved-image assignment pass — 2026-12-18 (r27)
+
+Sixteen previously unmapped course terms received one unused approved image each, and one existing duplicate assignment was improved with a more specific unused image. All 17 paths were verified as present, approved in the master register and already included in service-worker CORE. No new artwork was generated and no image path was reused by this pass.
+
+New assignments: `current direction`, `crew competency record`, `worksite boundary`, `function test`, `weather assessment`, `voice evacuation message`, `emergency contact point`, `crew response team`, `contamination control`, `damaged insulation`, `deck loading plan`, `material requisition`, `consignment tracking`, `temporary access boundary`, `announcement priority`, and `bearing housing`.
+
+Improved match: `appraisal record` now uses the approved `performance-evidence.png` illustration rather than sharing the competency-matrix illustration.
+
+Updated result: **593 assigned approved images; 138 terms still without an approved map key; 0 broken course-term paths; 0 mapped unapproved routes.**
