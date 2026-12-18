@@ -278,3 +278,9 @@ Both were added to service-worker CORE. The remaining non-REWORK terms were chec
 - Cache: `oea-course-v4-full-image-audit-r18-20261218`.
 
 Browser rendering and offline reopen tests remain outstanding.
+
+
+
+## Register reconciliation of 20 REWORK candidates — 2026-12-18
+
+All 20 same-basename candidates have now been added to the master asset register as `REWORK_PENDING`, so they are no longer unregistered. They remain intentionally unmapped and uncached. The 16 batch 26/30–34 entries overlap the separate pending-194 ledger; four batch 36 entries are supplemental to that ledger. No changes were made to the ledger's original 194-row scope.
