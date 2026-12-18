@@ -190,3 +190,21 @@ Post-change static verification:
 - Cache: `oea-course-v4-full-image-audit-r17-20261218`.
 
 Browser rendering and offline reopen tests remain outstanding.
+
+
+
+## Route recovery and remaining new-art queue — r18
+
+Two more approved English-only illustrations were visually checked and mapped: spare stock availability → available; operational pause → stop work. Both are in CORE precache.
+
+The 12 remaining non-REWORK terms were compared with approved images. Available candidates were either semantically too narrow/different or contained permanent Spanish overlays, so they were not substituted. Itemized rationale and new-art queue: `docs/OEA-12-REMAINING-TERMS-NEW-ART-QUEUE-2026-12-18.md`.
+
+Post-change static verification:
+- 823 visual-map entries; **32** missing paths remain.
+- **12** terms need new approved artwork; **20** candidates remain REWORK_PENDING.
+- 263 CORE image references; **0** missing CORE paths.
+- **0** missing service-worker image references.
+- **0** duplicate exact map keys.
+- Cache: `oea-course-v4-full-image-audit-r18-20261218`.
+
+Browser rendering and offline reopen tests remain outstanding.
