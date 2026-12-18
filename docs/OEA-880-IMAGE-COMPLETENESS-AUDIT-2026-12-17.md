@@ -121,3 +121,14 @@ La rama no contiene los originales de las tandas 1–12: de 1–6 solo existe el
 - Todo permanece en `image-inventory-audit-2026-12-15`; `main` no se modificó.
 - No se borraron originales ni se promovieron HOLD/REWORK por inferencia.
 - La verificación es estática sobre el árbol Git y el código. No se ejecutó una prueba real de renderizado, instalación inicial, Android/iOS ni reapertura offline; por ello no se declara runtime verificado.
+
+
+## Addendum — conciliación del registro de aprobación y las rutas (17 dic 2026)
+
+El registro `assets/generated_batches/APPROVED-ASSET-REGISTER-ALL-2026-12-16.csv` contiene **598 rutas aprobadas únicas**; las 598 rutas existen físicamente en el árbol Git. Su distribución actual es:
+- **222** rutas dentro de `assets/approved_terms/`.
+- **376** rutas que siguen en sus carpetas `assets/generated_batches/`.
+
+De esas 598 rutas aprobadas, **584** aparecen referenciadas en el mapa visual y **163** aparecen como rutas literales en el service worker. La aplicación también almacena recursos dinámicamente después de una descarga en línea; por ello, no aparecer en el texto del service worker no significa que el archivo no pueda descargarse, pero sí significa que no se puede garantizar su disponibilidad offline antes de haberlo solicitado. Las 598 rutas aprobadas existen; esto no equivale a 598 pruebas de renderizado/offline.
+
+El inventario físico CSV fue ampliado con cuatro controles adicionales por archivo: pertenencia al registro aprobado, número de referencias del mapa, referencias literales del service worker y grupo de duplicado binario. Así se puede distinguir una copia aprobada de un original de tanda y de un recurso que solo se descarga dinámicamente.
