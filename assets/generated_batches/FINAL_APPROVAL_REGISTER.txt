@@ -1,0 +1,25 @@
+OFFSHORE ENGLISH ACADEMY – FINAL VISUAL REVIEW
+Total: 17 individual images for 17 maritime vocabulary terms.
+Status: 17 APPROVED as quick visual references after individual crop/image review.
+The four recreated terms (Squat Effect, Crane Slew Limit, Career Progression, Emergency Response Party) replace the weak original collage crops.
+All files retain individual title banners and recognizable subject matter.
+This package is not yet integrated into GitHub, js/oea-visual-map.js, or sw.js offline cache.
+
+APPROVED FILES:
+apparent-wind.jpg | APPROVED
+career-progression.jpg | APPROVED
+competency-matrix.jpg | APPROVED
+crane-slew-limit.jpg | APPROVED
+crew-accountability.jpg | APPROVED
+crew-complement.jpg | APPROVED
+emergency-response-party.jpg | APPROVED
+hydraulic-accumulator.jpg | APPROVED
+hydraulic-power-pack.jpg | APPROVED
+isolation-certificate.jpg | APPROVED
+isolation-tag.jpg | APPROVED
+purchase-order.jpg | APPROVED
+rest-hour-record.jpg | APPROVED
+service-due-date.jpg | APPROVED
+squat-effect.jpg | APPROVED
+wind-gust.jpg | APPROVED
+work-order-number.jpg | APPROVED

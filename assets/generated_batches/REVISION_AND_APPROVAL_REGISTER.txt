@@ -1,0 +1,24 @@
+OFFSHORE ENGLISH ACADEMY – VISUAL REVIEW PACKAGE
+17 unique maritime terms; one image per term.
+13 images approved as quick visual references based on the supplied crop review.
+4 newly recreated images included as improved candidates: squat-effect, crane-slew-limit, career-progression, emergency-response-party.
+These files are not yet uploaded to GitHub or integrated into the course map/offline cache.
+
+File | Status
+apparent-wind.jpg | APPROVED_VISUAL_REFERENCE
+career-progression.jpg | RECREATED_CANDIDATE_PENDING_FINAL_REVIEW
+competency-matrix.jpg | APPROVED_VISUAL_REFERENCE
+crane-slew-limit.jpg | RECREATED_CANDIDATE_PENDING_FINAL_REVIEW
+crew-accountability.jpg | APPROVED_VISUAL_REFERENCE
+crew-complement.jpg | APPROVED_VISUAL_REFERENCE
+emergency-response-party.jpg | RECREATED_CANDIDATE_PENDING_FINAL_REVIEW
+hydraulic-accumulator.jpg | APPROVED_VISUAL_REFERENCE
+hydraulic-power-pack.jpg | APPROVED_VISUAL_REFERENCE
+isolation-certificate.jpg | APPROVED_VISUAL_REFERENCE
+isolation-tag.jpg | APPROVED_VISUAL_REFERENCE
+purchase-order.jpg | APPROVED_VISUAL_REFERENCE
+rest-hour-record.jpg | APPROVED_VISUAL_REFERENCE
+service-due-date.jpg | APPROVED_VISUAL_REFERENCE
+squat-effect.jpg | RECREATED_CANDIDATE_PENDING_FINAL_REVIEW
+wind-gust.jpg | APPROVED_VISUAL_REFERENCE
+work-order-number.jpg | APPROVED_VISUAL_REFERENCE
