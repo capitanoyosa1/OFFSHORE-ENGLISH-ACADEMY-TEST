@@ -1,0 +1,104 @@
+# OEA visual-map audit — missing SVG references
+
+Date: 2026-12-18  
+Repository: `capitanoyosa1/OFFSHORE-ENGLISH-ACADEMY-TEST`  
+Branch: `image-inventory-audit-2026-12-15`
+
+## Result
+
+A full Git tree comparison found **75 visual-map entries pointing to absent SVG files** under `assets/terms/`. The current visual-map runtime does not provide a file-existence fallback for exact term images: the image is hidden or the inline illustration is removed when its source fails to load. These entries can therefore produce missing vocabulary artwork.
+
+- **42** missing SVG references have a same-basename raster candidate elsewhere in the repository.
+- **33** have no same-basename image candidate.
+- A matching filename is only a candidate, not visual approval. In particular, source files already marked REWORK must not be routed as replacements.
+- No image mapping was changed as part of this audit.
+
+## Same-basename candidates — review disposition before remapping
+
+- `EPIRB battery`: `assets/terms/epirb-battery.svg`; same-basename candidate: `assets/generated_batches/OEA_batch24_25_separadas/epirb-battery.png`
+- `SART battery`: `assets/terms/sart-battery.svg`; same-basename candidate: `assets/generated_batches/OEA_batch24_25_separadas/sart-battery.png`
+- `inspection due list`: `assets/terms/inspection-due-list.svg`; same-basename candidate: `assets/generated_batches/OEA_batch26_25_separadas/inspection-due-list.png`
+- `inspection close-out`: `assets/terms/inspection-close-out.svg`; same-basename candidate: `assets/generated_batches/OEA_batch26_25_separadas/inspection-close-out.png`
+- `Could you speak more slowly?`: `assets/terms/could-you-speak-more-slowly.svg`; same-basename candidate: `assets/generated_batches/OEA_batch27_25_separadas/could-you-speak-more-slowly.png`
+- `What do you mean by...?`: `assets/terms/what-do-you-mean-by.svg`; same-basename candidate: `assets/generated_batches/OEA_batch27_25_separadas/what-do-you-mean-by.png`
+- `How was your watch?`: `assets/terms/how-was-your-watch.svg`; same-basename candidate: `assets/generated_batches/OEA_batch28_25_separadas/how-was-your-watch.png`
+- `No rush.`: `assets/terms/no-rush.svg`; same-basename candidate: `assets/generated_batches/OEA_batch28_25_separadas/no-rush.png`
+- `I appreciate your help.`: `assets/terms/i-appreciate-your-help.svg`; same-basename candidate: `assets/generated_batches/OEA_batch28_25_separadas/i-appreciate-your-help.png`
+- `Could you do me a favour?`: `assets/terms/could-you-do-me-a-favour.svg`; same-basename candidate: `assets/generated_batches/OEA_batch28_25_separadas/could-you-do-me-a-favour.png`
+- `That works for me.`: `assets/terms/that-works-for-me.svg`; same-basename candidate: `assets/generated_batches/OEA_batch28_25_separadas/that-works-for-me.png`
+- `Would you mind...?`: `assets/terms/would-you-mind.svg`; same-basename candidate: `assets/generated_batches/OEA_batch28_25_separadas/would-you-mind.png`
+- `Let me get back to you.`: `assets/terms/let-me-get-back-to-you.svg`; same-basename candidate: `assets/generated_batches/OEA_batch28_25_separadas/let-me-get-back-to-you.png`
+- `As far as I know...`: `assets/terms/as-far-as-i-know.svg`; same-basename candidate: `assets/generated_batches/OEA_batch28_25_separadas/as-far-as-i-know.png`
+- `I see what you mean.`: `assets/terms/i-see-what-you-mean.svg`; same-basename candidate: `assets/generated_batches/OEA_batch28_25_separadas/i-see-what-you-mean.png`
+- `Have a safe watch.`: `assets/terms/have-a-safe-watch.svg`; same-basename candidate: `assets/generated_batches/OEA_batch28_25_separadas/have-a-safe-watch.png`
+- `command philosophy`: `assets/terms/command-philosophy.svg`; same-basename candidate: `assets/generated_batches/OEA_batch30_25_separadas/command-philosophy.png`
+- `leadership style`: `assets/terms/leadership-style.svg`; same-basename candidate: `assets/generated_batches/OEA_batch30_25_separadas/leadership-style.png`
+- `crew appraisal`: `assets/terms/crew-appraisal.svg`; same-basename candidate: `assets/generated_batches/OEA_batch30_25_separadas/crew-appraisal.png`
+- `VHF`: `assets/terms/vhf-radio.svg`; same-basename candidate: `assets/generated_batches/OEA_batch30_25_separadas/vhf-radio.png`
+- `service report`: `assets/terms/equipment-service-report.svg`; same-basename candidate: `assets/generated_batches/OEA_batch31_25_separadas/equipment-service-report.png`
+- `daily report`: `assets/terms/daily-vessel-report.svg`; same-basename candidate: `assets/generated_batches/OEA_batch31_25_separadas/daily-vessel-report.png`
+- `ETA`: `assets/terms/estimated-time-of-arrival.svg`; same-basename candidate: `assets/generated_batches/OEA_batch31_25_separadas/estimated-time-of-arrival.png`
+- `ETD`: `assets/terms/estimated-time-of-departure.svg`; same-basename candidate: `assets/generated_batches/OEA_batch31_25_separadas/estimated-time-of-departure.png`
+- `acknowledge`: `assets/terms/message-acknowledgement.svg`; same-basename candidate: `assets/generated_batches/OEA_batch32_25_separadas/message-acknowledgement.png`
+- `passenger`: `assets/terms/offshore-passenger.svg`; same-basename candidate: `assets/generated_batches/OEA_batch32_25_separadas/offshore-passenger.png`
+- `portable gas detector`: `assets/terms/portable-gas-detector.svg`; same-basename candidate: `assets/generated_batches/OEA_batch32_25_separadas/portable-gas-detector.png`
+- `emergency party`: `assets/terms/emergency-response-party.svg`; same-basename candidate: `assets/generated_batches/OEA_batch33_25_separadas/emergency-response-party.png`
+- `pollution response plan`: `assets/terms/shipboard-pollution-response-plan.svg`; same-basename candidate: `assets/generated_batches/OEA_batch33_25_separadas/shipboard-pollution-response-plan.png`
+- `crane slew limit`: `assets/terms/crane-slew-limit.svg`; same-basename candidate: `assets/generated_batches/OEA_batch33_25_separadas/crane-slew-limit.png`
+- `pilot card`: `assets/terms/pilot-card.svg`; same-basename candidate: `assets/generated_batches/OEA_batch34_25_separadas/pilot-card.png`
+- `bridge watch handover checklist`: `assets/terms/bridge-watch-handover-checklist.svg`; same-basename candidate: `assets/generated_batches/OEA_batch34_25_separadas/bridge-watch-handover-checklist.png`
+- `vessel particulars`: `assets/terms/vessel-particulars.svg`; same-basename candidate: `assets/generated_batches/OEA_batch34_25_separadas/vessel-particulars.png`
+- `MAYDAY signal`: `assets/terms/mayday-signal.svg`; same-basename candidate: `assets/generated_batches/OEA_batch35_25_separadas/mayday-signal.png`
+- `PAN-PAN signal`: `assets/terms/pan-pan-signal.svg`; same-basename candidate: `assets/generated_batches/OEA_batch35_25_separadas/pan-pan-signal.png`
+- `SECURITE message`: `assets/terms/securite-message.svg`; same-basename candidate: `assets/generated_batches/OEA_batch35_25_separadas/securite-message.png`
+- `critical message format`: `assets/terms/critical-message-format.svg`; same-basename candidate: `assets/generated_batches/OEA_batch36_25_separadas/critical-message-format.png`
+- `emergency call sign`: `assets/terms/emergency-call-sign.svg`; same-basename candidate: `assets/generated_batches/OEA_batch36_25_separadas/emergency-call-sign.png`
+- `emergency contact list`: `assets/terms/emergency-contact-list.svg`; same-basename candidate: `assets/generated_batches/OEA_batch36_25_separadas/emergency-contact-list.png`
+- `readiness declaration`: `assets/terms/readiness-declaration.svg`; same-basename candidate: `assets/generated_batches/OEA_batch36_25_separadas/readiness-declaration.png`
+- `GNSS input`: `assets/terms/gnss-input.svg`; same-basename candidate: `assets/generated_batches/OEA_batch38_18_separadas/gnss-input.png`
+- `DP console`: `assets/terms/dp-console.svg`; same-basename candidate: `assets/generated_batches/OEA_batch38_18_separadas/dp-console.png`
+
+## No same-basename candidate
+
+- `watch`: `assets/terms/watch.svg`; no same-basename image found.
+- `handover`: `assets/terms/handover.svg`; no same-basename image found.
+- `logbook`: `assets/terms/logbook.svg`; no same-basename image found.
+- `briefing`: `assets/terms/briefing.svg`; no same-basename image found.
+- `update`: `assets/terms/update.svg`; no same-basename image found.
+- `permission`: `assets/terms/permission.svg`; no same-basename image found.
+- `instruction`: `assets/terms/instruction.svg`; no same-basename image found.
+- `report`: `assets/terms/report.svg`; no same-basename image found.
+- `status`: `assets/terms/status.svg`; no same-basename image found.
+- `delay`: `assets/terms/delay.svg`; no same-basename image found.
+- `condition`: `assets/terms/condition.svg`; no same-basename image found.
+- `confirm`: `assets/terms/confirm.svg`; no same-basename image found.
+- `available`: `assets/terms/available.svg`; no same-basename image found.
+- `proceed`: `assets/terms/proceed.svg`; no same-basename image found.
+- `crew`: `assets/terms/crew.svg`; no same-basename image found.
+- `task`: `assets/terms/task.svg`; no same-basename image found.
+- `assign`: `assets/terms/assign.svg`; no same-basename image found.
+- `supervise`: `assets/terms/supervise.svg`; no same-basename image found.
+- `toolbox talk`: `assets/terms/toolbox-talk.svg`; no same-basename image found.
+- `hazard`: `assets/terms/hazard-on-deck.svg`; no same-basename image found.
+- `ppe`: `assets/terms/personal-protective-equipment.svg`; no same-basename image found.
+- `tool`: `assets/terms/hand-tool.svg`; no same-basename image found.
+- `worksite`: `assets/terms/worksite.svg`; no same-basename image found.
+- `barrier`: `assets/terms/safety-barrier.svg`; no same-basename image found.
+- `check`: `assets/terms/worksite-check.svg`; no same-basename image found.
+- `understand`: `assets/terms/understand-instruction.svg`; no same-basename image found.
+- `team`: `assets/terms/deck-work-team.svg`; no same-basename image found.
+- `safe`: `assets/terms/safe-working-condition.svg`; no same-basename image found.
+- `stop work`: `assets/terms/stop-work-authority.svg`; no same-basename image found.
+- `approach`: `assets/terms/vessel-approach.svg`; no same-basename image found.
+- `standby`: `assets/terms/standby-vessel.svg`; no same-basename image found.
+- `clearance`: `assets/terms/operational-clearance.svg`; no same-basename image found.
+- `cargo transfer`: `assets/terms/offshore-cargo-transfer.svg`; no same-basename image found.
+
+## Required next actions
+
+1. Reconcile every same-basename candidate against the master approved-asset register and the batch visual review.
+2. Remap only to assets already marked `APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION` and visually confirmed; do not map to REWORK, HOLD, or unreviewed source images.
+3. Create or recover missing artwork for the remaining terms, then inspect each image individually against the approved OEA style.
+4. Re-run the complete path audit, browser rendering checks, and offline reopen tests before claiming image coverage.
+
+This is a broken-reference audit, not an approval of any candidate artwork and not a certification of the 880-image target.
