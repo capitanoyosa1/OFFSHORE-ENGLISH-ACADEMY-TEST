@@ -112,3 +112,18 @@ The 20 remaining same-basename PNG candidates were individually inspected. None 
 Detailed review: `docs/OEA-20-UNAPPROVED-CANDIDATES-VISUAL-REVIEW-2026-12-18.md`.
 
 The 33 terms with no same-basename candidate were compared against the approved register for semantic alternatives. Related assets exist for a few concepts, but they are not exact enough to safely replace those vocabulary terms; no speculative substitutions were made. They remain unmapped until new artwork or a verified exact equivalent is available.
+
+
+## Follow-up route integrity verification — 2026-12-18 (r13)
+
+A complete follow-up scan found six additional approved phrase PNGs whose old SVG routes were broken but whose exact illustrations already had approved master-register rows. They were visually opened, routed to their exact approved PNGs, and added to CORE precache (batches 27–28). Service-worker cache is now `oea-course-v4-full-image-audit-r13-20261218`.
+
+Post-change verification on the TEST branch:
+- 823 visual-map entries checked; 53 still point to missing paths.
+- The 53 are 33 terms without same-basename candidates and 20 candidates that remain unapproved/REWORK.
+- 246 service-worker CORE image references; zero missing CORE paths.
+- Zero missing service-worker image references.
+- Zero duplicate exact map keys.
+- Six recovered phrase illustrations exist, are mapped, and are cached.
+
+These are static repository-path checks only; they do not prove browser rendering, installation, or offline reopen behavior.
