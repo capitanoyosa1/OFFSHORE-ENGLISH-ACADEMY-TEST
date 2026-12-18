@@ -9,6 +9,12 @@
   // Exact vocabulary visuals: original offline diagrams, not generic scene substitutes.
   // Add mappings only when the visual directly teaches the named term.
   const TERM_IMAGES = Object.freeze({
+    'standing order acknowledgement': 'assets/generated_batches/OEA_batch36_25_separadas/message-acknowledgement-time.png',
+    'competent person': 'assets/generated_batches/OEA_batch30_25_separadas/marine-maintenance-technician.png',
+    'hazardous energy': 'assets/generated_batches/OEA_batch33_25_separadas/emergency-shutdown.png',
+    'platform radio identifier': 'assets/generated_batches/OEA_batch36_25_separadas/urgency-traffic.png',
+    'installation manager': 'assets/generated_batches/OEA_batch34_25_separadas/management-responsibility.png',
+    'crew muster confirmation': 'assets/generated_batches/OEA_batch32_25_separadas/muster-station.png',
     'standby position': 'assets/generated_batches/OEA_batch24_25_separadas/transfer-station-keeping.png',
     'defective repeater': 'assets/generated_batches/OEA_batch30_25_separadas/equipment-fault.png',
     'course alteration': 'assets/generated_batches/OEA_batch34_25_separadas/wheel-over-calculation.png',
