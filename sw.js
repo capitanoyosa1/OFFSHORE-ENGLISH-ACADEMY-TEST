@@ -35,8 +35,6 @@ const CORE = [
 
 
   // Four additional unused approved visuals assigned in reconciliation pass r28.
-  "./assets/approved_terms/emergency-lighting.png",
-  "./assets/approved_terms/hose-pressure-certificate.png",
   // Two approved English-only examples: stock availability and stop-work pause.
   "./assets/generated_batches/OEA_batch31_25_separadas/spare-stock-availability.png",
   "./assets/generated_batches/OEA_batch36_25_separadas/operational-pause.png",
