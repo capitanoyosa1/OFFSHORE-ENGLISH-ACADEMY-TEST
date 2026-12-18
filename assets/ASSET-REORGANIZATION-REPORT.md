@@ -7,7 +7,7 @@ Branch: `image-inventory-audit-2026-12-15`
 - Existing exact images retained: 508.
 - Additional mapped images placed: 220.
 - Contextual aliases added: 11.
-- Still unresolved: 3.
+- Still unresolved after removing mismatched candidates and adding exact assets: 5 (conning position, outstanding item, course recorder, bridge wing, engine-room call).
 - Module 1, lesson Vocabulary-principal: conning position
 - Module 1, lesson 3: outstanding item
 - Module 4, lesson 5: manufacturer's part number
@@ -24,4 +24,10 @@ Corrected direct routes for watchkeeping arrangement, standing order acknowledge
 
 Modules 7–16 currently have no module-level `glossary` arrays in their course-data files; no module glossary terms were invented.
 
-This is a file-placement and route-consistency pass, not a claim that every image has been individually re-approved visually.
+This is a file-placement and route-consistency pass, not a claim that every image has been individually re-approved visually. 
+
+## Final correspondence correction
+- Removed three clearly mismatched Module 1 principal images (chart datum → course recorder, crew-boat fendering → bridge wing, relative heading → engine-room call) from active term folders; preserved them under `_ALTERNATIVAS/Modulo-01`.
+- Added the exact manufacturer’s part number image to Module 4, Lesson 5.
+- Replaced two conversational phrase visuals with their exact phrase images in Module 14, Lesson 7.
+- Replaced the Module 1 course alteration candidate with the wheel-over calculation visual.
