@@ -233,3 +233,27 @@ The latter three assets were already in CORE; the position report and PPE image 
 - Cache: `oea-course-v4-full-image-audit-r16-20261218`.
 
 The 39 unresolved paths comprise 19 terms without a suitable approved equivalent and 20 unapproved/REWORK candidates. Browser render and offline reopen testing are still outstanding.
+
+
+
+## Five additional approved semantic routes recovered — r17
+
+Five missing generic vocabulary routes were matched to already approved, individually reviewed, English-only contextual illustrations:
+
+- `update` → `assets/generated_batches/OEA_batch35_25_separadas/final-status-update.png`.
+- `permission` → `assets/generated_batches/recovered-batches-35-38/38-lifting-permit.jpg` (a permit/authorization example).
+- `instruction` → `assets/generated_batches/OEA_batch35_25_separadas/standby-instruction.png`.
+- `crew` → `assets/generated_batches/OEA_batch34_25_separadas/crew-retention.png`.
+- `hazard` → `assets/generated_batches/OEA_batch29_25_separadas/unsafe-condition.png`.
+
+The four new unique image paths were added to CORE; the hazard image was already cached from the condition route. These are contextual teaching examples, not universal definitions.
+
+### r17 static verification
+- 823 visual-map entries; **34** missing paths remain.
+- Remaining 34: **14** terms without a suitable approved equivalent and **20** unapproved/REWORK candidates.
+- 261 CORE image references; **0** missing CORE paths.
+- **0** missing service-worker image references.
+- **0** duplicate exact map keys.
+- Cache: `oea-course-v4-full-image-audit-r17-20261218`.
+
+Browser rendering and offline reopen tests remain outstanding.
