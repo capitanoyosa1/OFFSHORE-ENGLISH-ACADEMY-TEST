@@ -155,3 +155,14 @@ The latest attempts produced:
 All three are rejected for this learning asset. The first two visually imply that a real vessel/crew/equipment readiness review has been completed; the third violates the requirement for one standalone image per vocabulary term and still implies clearance to operate.
 
 No Readiness Declaration replacement is accepted. A valid candidate must be standalone, clearly labeled `SAMPLE — NOT FOR OPERATIONAL USE`, show review fields as blank/unchecked or `UNDER REVIEW`, and avoid signatures, completion stamps, or language declaring the vessel ready to proceed. The source remains unchanged and `REWORK_PENDING`.
+
+
+## Batch 36 — Readiness Declaration standalone candidate prepared
+
+A new standalone `READINESS DECLARATION` candidate was generated and visually reviewed. It shows a merchant-marine officer reviewing a checklist on the bridge. The checklist has five empty boxes (Safety Equipment, Crew Readiness, Systems Status, Weather Conditions, Operational Plan), and a clear `UNDER REVIEW` status panel. A prominent red footer reads `SAMPLE — NOT FOR OPERATIONAL USE`.
+
+Candidate file: `/mnt/data/wide_crisp_anime_style_illustration_of_a_ship_bri.png` (1536 × 1024).
+
+This version passes the key visual safety gate: no completed checkboxes, no signature, no READY stamp, no operational clearance claim. The board's explanatory sentence describes the purpose of a readiness declaration; the actual state remains explicitly UNDER REVIEW and SAMPLE ONLY. Candidate is suitable to proceed to binary ingestion review, but is not approved or integrated until the exact binary is uploaded to TEST and reopened for verification.
+
+Original batch 36 `readiness-declaration.png` remains unchanged and `REWORK_PENDING`.
