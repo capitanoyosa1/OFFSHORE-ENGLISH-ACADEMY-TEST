@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-full-image-audit-r40-20261218";
+const CACHE = "oea-course-v4-full-image-audit-r41-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -24,6 +24,21 @@ const MODULE_IMAGES = [
   "./assets/module-photos/16_master-interview.jpg"
 ];
 const CORE = [
+  // r41: approved distinct lesson-level illustrations.
+  "./assets/generated_batches/OEA_batch26_25_separadas/watch-rotation.png",
+  "./assets/generated_batches/weather-observation.png",
+  "./assets/generated_batches/standby-area.png",
+  "./assets/generated_batches/spare-parts-request.png",
+  "./assets/generated_batches/OEA_batch31_25_separadas/daily-vessel-report.png",
+  "./assets/generated_batches/oil-contaminated-deck.png",
+  "./assets/generated_batches/OEA_batch33_25_separadas/crane-load-chart.png",
+  "./assets/generated_batches/OEA_batch20_25_separadas/cargo-securing-plan.png",
+  "./assets/generated_batches/approach-corridor.png",
+  "./assets/generated_batches/OEA_batch23_25_separadas/crew-transfer-log.png",
+  "./assets/generated_batches/task-briefing.png",
+  "./assets/generated_batches/stop-work-authority.png",
+  "./assets/generated_batches/OEA_batch36_25_separadas/transfer-postponement.png",
+
   // r40: three existing approved assets assigned to previously unmapped terms.
   "./assets/generated_batches/wind-gust.png",
   "./assets/generated_batches/OEA_batch34_25_separadas/pilot-card.png",
