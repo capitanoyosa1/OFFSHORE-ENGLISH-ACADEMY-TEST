@@ -1790,6 +1790,12 @@
     Object.entries(COURSE_TERM_IMAGES).map(([term, path]) => [normalize(term), path])
   ));
 
+  const MODULE_VOCABULARY_OVERRIDES = Object.freeze({
+    "watch": "assets/Términos/Modulo-01/Vocabulary-principal/watch.png",
+    "handover": "assets/Términos/Modulo-01/Vocabulary-principal/handover.png",
+    "logbook": "assets/Términos/Modulo-01/Vocabulary-principal/logbook.png"
+  });
+
   const MODULE_GLOSSARY_OVERRIDES = Object.freeze({
     "master s standing instruction": "assets/Términos/Modulo-01/Vocabulary-principal/master-s-standing-instruction.png",
     "manufacturer s service bulletin": "assets/Términos/Modulo-04/Vocabulary-principal/manufacturer-s-service-bulletin.png"
@@ -1798,7 +1804,7 @@
   function moduleGlossaryImage(moduleIndex, value) {
     const key = normalize(value);
     const folder = 'assets/Términos/Modulo-' + String(moduleIndex).padStart(2, '0') + '/Vocabulary-principal/';
-    const path = NORMALIZED_TERM_IMAGES[key] || MODULE_GLOSSARY_OVERRIDES[key] || '';
+    const path = MODULE_VOCABULARY_OVERRIDES[key] || NORMALIZED_TERM_IMAGES[key] || MODULE_GLOSSARY_OVERRIDES[key] || '';
     if (!path.startsWith(folder)) return '';
     const filename = path.split('/').pop().replace(/\.(png|jpe?g|webp)$/i, '');
     return filename === key.replace(/ /g, '-') ? path : '';
@@ -1816,12 +1822,12 @@
     if (/engine|machinery|generator|pump|compressor|valve|maintenance|lubricat|cooling|fuel|electrical|hydraulic|workshop|pressure transducer/.test(text)) return 'assets/assistant/instructores/06_departamento_de_maquinas.jpg';
     if (/galley|kitchen|cook|catering|food hygiene|food preparation|cold room|provision|meal service/.test(text)) return 'assets/assistant/instructores/07_cocina.jpg';
     if (/deck operation|deck inspection|cargo|loading|discharg|crane|lifting|hose handling|lashing|rigging|worksite|permit to work|safety|fire|emergency|muster|lifeboat|risk|hazard|medical|injury|spill|evacuation|man overboard|platform|offshore|rig|installation|personnel transfer|wellhead|subsea|weather|wind|wave|current|sea state|swell|visibility/.test(text)) return 'assets/assistant/instructores/05_cubierta.jpg';
-    if (/chart table|chartroom|nautical chart|passage plan|chart correction|bearing|route planning|navigation|bridge watch|watchkeeping|helm|radar|ecdis|compass|gyro|course alteration|vessel position/.test(text)) return 'assets/assistant/instructores/01_mesa_de_cartas.jpg';
+    if (/chart table|chartroom|nautical chart|passage plan|chart correction|bearing|route planning|navigation|bridge watch|watchkeeping|\\bwatch\\b|handover|takeover|watch relief|logbook|standing order|standing instruction|conning|wheelhouse|bridge wing|helm|radar|ecdis|compass|gyro|course alteration|vessel position/.test(text)) return 'assets/assistant/instructores/01_mesa_de_cartas.jpg';
     return 'assets/assistant/instructores/08_instruccion_general_monitor.jpg';
   }
   function termImage(value) {
     const key = normalize(value);
-    return NORMALIZED_COURSE_TERM_IMAGES[key] || (APPROVED_VISUAL_TERMS.has(key) ? (NORMALIZED_TERM_IMAGES[key] || '') : '');
+    return NORMALIZED_COURSE_TERM_IMAGES[key] || MODULE_VOCABULARY_OVERRIDES[key] || (APPROVED_VISUAL_TERMS.has(key) ? (NORMALIZED_TERM_IMAGES[key] || '') : '');
   }
   function activeContext(button, spoken) {
     if (button.closest('.module-term-audio')) {
