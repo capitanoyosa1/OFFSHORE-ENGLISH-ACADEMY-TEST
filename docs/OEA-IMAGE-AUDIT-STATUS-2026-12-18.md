@@ -387,3 +387,8 @@ The r28 GitHub Pages preview workflow (run `50300711026`, run number 879) comple
 ## Assignment pass r29 — 2026-12-18
 
 Thirteen pending terms received distinct, previously unused approved images: standby position, defective repeater, course alteration, steering mode selector, wave period, hose handling team, test bench, lockout device, shore-base inventory, tool inspection register, broadcast intelligibility, announcement repeat interval and sound signal interval. All 13 files were already in service-worker CORE, so the offline cache list did not need expansion. Totals: **619/731 assigned**, **112 without an approved map key**, **0 broken paths**, **0 active unapproved routes**, **525 unique image paths**, and **94 repeated uses**. Static validation and browser/offline verification are separate; no browser visual check is claimed.
+
+
+## Assignment pass r30 — 2026-12-18
+
+Six more terms were assigned distinct unused approved images: standing order acknowledgement, competent person, hazardous energy, platform radio identifier, installation manager and crew muster confirmation. All six paths were already in service-worker CORE. Totals: **625/731 assigned**, **106 without an approved map key**, **0 broken paths**, **0 active unapproved routes**, **531 unique image paths**, **94 repeated uses**. No new artwork was generated in this pass.
