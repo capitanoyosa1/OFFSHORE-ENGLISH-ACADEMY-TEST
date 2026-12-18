@@ -1,0 +1,46 @@
+# OEA — visual review of 20 unapproved same-basename candidates
+
+Date: 2026-12-18  
+Repository: `capitanoyosa1/OFFSHORE-ENGLISH-ACADEMY-TEST`  
+Branch: `image-inventory-audit-2026-12-15`
+
+## Decision
+
+All **20** same-basename PNG candidates were opened and visually inspected individually. **0 are approved for integration; 20 remain REWORK_PENDING.** Matching filenames did not override the visual review. Original source files remain unchanged and none of these candidates was added to the visual map or service-worker CORE.
+
+| Batch | File | Disposition | Visual finding / required correction |
+|---:|---|---|---|
+| 26 | `inspection-due-list.png` | REWORK_PENDING | La tabla queda cortada en la parte inferior; además, estados Due y checks verdes aparecen juntos y pueden contradecirse. Rediseñar con filas completas y estados visualmente inequívocos. |
+| 26 | `inspection-close-out.png` | REWORK_PENDING | Borde residual de tarjeta vecina y cierre inferior cortado; el estado CLOSED y la firma no quedan completos. |
+| 30 | `command-philosophy.png` | REWORK_PENDING | La última línea de la lista queda cortada; recuperar el panel completo. |
+| 30 | `leadership-style.png` | REWORK_PENDING | Los atributos marcados/no marcados no aclaran si son ejemplo o evaluación; añadir contexto didáctico y completar el encuadre. |
+| 30 | `crew-appraisal.png` | REWORK_PENDING | Criterios inferiores del formulario cortados; recuperar todos los criterios. |
+| 31 | `equipment-service-report.png` | REWORK_PENDING | Campos inferiores cortados y franja residual de otra tarjeta en el borde superior. |
+| 31 | `daily-vessel-report.png` | REWORK_PENDING | Filas inferiores cortadas y nombre de buque visible; usar identificación ficticia y claramente ilustrativa. |
+| 32 | `message-acknowledgement.png` | REWORK_PENDING | Título cortado a la derecha; la escena muestra radio genérica y no comunica con claridad el acuse de recibo. |
+| 32 | `offshore-passenger.png` | REWORK_PENDING | Título cortado a la derecha; corregir encuadre y mantener el contexto de pasajero offshore. |
+| 32 | `portable-gas-detector.png` | REWORK_PENDING | Título cortado a la derecha; rehacer con título y equipo completos. |
+| 33 | `emergency-response-party.png` | REWORK_PENDING | Título incompleto a la derecha; rehacer con encuadre completo. |
+| 33 | `shipboard-pollution-response-plan.png` | REWORK_PENDING | Texto inferior cortado y nombre de buque con apariencia de dato real; usar datos ficticios o eliminar identificadores. |
+| 33 | `crane-slew-limit.png` | REWORK_PENDING | Error ortográfico visible en el rótulo del límite de giro; corregir texto y mantener la asociación visual. |
+| 34 | `pilot-card.png` | REWORK_PENDING | Campos inferiores de la Pilot Card cortados; recuperar la tarjeta completa. |
+| 34 | `bridge-watch-handover-checklist.png` | REWORK_PENDING | La lista de comprobación queda cortada en la parte inferior; no se ve el contenido completo. |
+| 34 | `vessel-particulars.png` | REWORK_PENDING | Lista de características del buque cortada y nombre de buque visible; usar buque ficticio claramente ilustrativo. |
+| 36 | `critical-message-format.png` | REWORK_PENDING | La ficha muestra nombre de buque, coordenadas y datos de emergencia que parecen operativos/reales; sustituir por datos claramente ficticios, esquemáticos y marcados SAMPLE. |
+| 36 | `emergency-call-sign.png` | REWORK_PENDING | Incluye nombre de buque y call sign identificable; rehacer con identificadores ficticios claramente marcados SAMPLE. |
+| 36 | `emergency-contact-list.png` | REWORK_PENDING | Muestra números telefónicos concretos y contactos que parecen reales; sustituir por datos ficticios no marcables (p. ej. XXX) y marcar SAMPLE. |
+| 36 | `readiness-declaration.png` | REWORK_PENDING | La declaración usa nombre de buque y lenguaje que parece una declaración operativa; rehacer como ejemplo didáctico ficticio, marcado SAMPLE / NOT FOR OPERATIONAL USE. |
+
+## Batch 36 privacy and operational-simulation safeguards
+
+The four batch 36 candidates were also visually reviewed. They contain vessel identifiers, a call sign, specific position information, concrete telephone numbers, or operational-sounding readiness language. These must not be published as real operational records. Any replacement must use clearly fictional placeholders, avoid real contact details or coordinates, and carry a visible `SAMPLE` / `NOT FOR OPERATIONAL USE` label where appropriate.
+
+## Integration decision
+
+- Keep all 20 PNG sources out of `assets/approved_terms/`.
+- Keep their broken SVG routes unresolved; do not route to unapproved candidates.
+- Do not add any of these files to service-worker CORE.
+- Create clean replacement derivatives in the approved OEA semi-realistic merchant-marine visual style, English-only, with complete framing and no unrelated borders or overlays.
+- Inspect each replacement individually before updating the master register, visual map, and offline precache.
+
+This review does not alter the original 194-row disposition ledger. Four batch 36 items were additional unregistered same-basename candidates and are documented here as REWORK_PENDING pending ledger reconciliation. No claim is made that the 880-image target or runtime/offline behavior is certified.
