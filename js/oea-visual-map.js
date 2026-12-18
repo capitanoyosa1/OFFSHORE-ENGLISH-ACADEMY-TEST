@@ -1033,6 +1033,21 @@
     "crew development plan": "assets/approved_terms/crew-development-plan.png",
     "management of change": "assets/approved_terms/management-of-change.png",
     "near-miss report": "assets/approved_terms/near-miss-report.png",
+    // Final approved overrides: prevent legacy duplicate keys below from masking approved PNG masters.
+    'competency matrix': 'assets/approved_terms/competency-matrix.png',
+    'distress call': 'assets/approved_terms/distress-call.png',
+    'echo sounder alarm setting': 'assets/approved_terms/echo-sounder-alarm-setting.png',
+    'emergency generator': 'assets/approved_terms/emergency-generator.png',
+    'lifting point identification': 'assets/approved_terms/lifting-point-identification.png',
+    'navigation light configuration': 'assets/approved_terms/navigation-light-configuration.png',
+    'position sensor integrity': 'assets/approved_terms/position-sensor-integrity.png',
+    'professional reference': 'assets/approved_terms/professional-reference.png',
+    'rest hour record': 'assets/approved_terms/rest-hour-record.png',
+    'safety message': 'assets/approved_terms/safety-message.png',
+    'service due date': 'assets/approved_terms/service-due-date.png',
+    'squat effect': 'assets/approved_terms/squat-effect.png',
+    'thruster response time': 'assets/approved_terms/thruster-response-time.png',
+
   });
 
 
