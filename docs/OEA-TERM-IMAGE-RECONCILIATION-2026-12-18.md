@@ -103,3 +103,8 @@ The r28 preview deployment succeeded (GitHub Actions run `50300711026`, run 879)
 ## Assignment pass r29 — 2026-12-18
 
 Thirteen distinct unused approved images were assigned to 13 terms and were already present in CORE. The reconciliation now reports **619/731 assigned**, **112 pending**, **0 broken paths**, **0 active unapproved routes**, **525 unique image paths**, and **94 repeated uses**. No artwork was generated in this pass; unresolved terms still require suitable artwork or approved candidates.
+
+
+## Assignment pass r30 — 2026-12-18
+
+Six further terms received distinct approved images already in CORE. Current totals: **625/731 assigned**, **106 pending**, **0 broken paths**, **0 active unapproved routes**, **531 unique paths**, **94 repeated uses**. Terms without suitable approved visuals remain pending rather than being given misleading substitutes.
