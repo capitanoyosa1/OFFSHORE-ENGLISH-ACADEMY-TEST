@@ -26,15 +26,15 @@ The 640-term matrix was reconciled against the live `TERM_IMAGES` map, actual Gi
 |---|---:|
 | Vocabulary terms with an approved mapped image | 148 |
 | Vocabulary terms without a valid approved map | 492 |
-| Lesson images without a mapped lesson visual | 128 |
-| **Total visual slots still unresolved** | **620** |
+| Lesson images still without a mapped lesson visual | 115 |
+| **Total visual slots still unresolved** | **607** |
 | **Total course visual slots** | **768** |
 
-The 148 approved mappings use 148 distinct image paths. No image path is shared between the 146 currently approved mapped terms after the nine route corrections and the two new assignments.
+The 148 approved vocabulary mappings use 148 distinct image paths. Separately, 13 lesson-specific images have now been assigned from previously approved, unused assets; these use 13 additional distinct paths, with no overlap against the vocabulary paths.
 The 496 missing term routes are not all automatically requests for new artwork: some may be resolved by finding and assigning an existing approved asset. Each must be matched individually before approval.
-All 128 lesson-photo slots remain unassigned in the coverage matrix. On 2026-12-18, six additional approved course terms were resolved in this continuation: `watch handover checklist`, `crew appraisal`, `gust threshold`, `pilot card amendment`; `deck loading sequence` remains pending because its candidate image is already assigned to `offloading sequence`. both paths exist in the Git tree and were added to the Service Worker precache (cache r39). The visual map currently defines term routes, not a separate lesson-image map.
+On 2026-12-18, 13 lesson-photo slots were resolved using distinct approved visuals: Watch handover, Weather conditions, Standby, Requesting spare parts, Daily reports, Oil spill, Crane operations, Cargo securing, Platform approach, Crew transfer, Passenger briefing, Supervising work, and Cargo transfer. The remaining 115 lesson slots and 492 term slots are pending. The visual router now includes lesson-context matching and the Service Worker precaches all 13 lesson images (cache r41).
 
-The canonical corrected file is `docs/OEA-IMAGE-COVERAGE-RECONCILED-2026-12-18.csv`. It records the mapped path, file-existence check, master-register status and reconciled disposition for all 768 rows.
+The canonical corrected file is `docs/OEA-IMAGE-COVERAGE-RECONCILED-2026-12-18.csv`; the current 607-row pending backlog is `docs/OEA-COURSE-IMAGE-GAPS-607-2026-12-18.csv`. It records the mapped path, file-existence check, master-register status and reconciled disposition for all 768 rows.
 
 ## Audit 1 — repository storage, duplicates and approval register
 
@@ -54,7 +54,7 @@ Master approval register:
 - 9 `REWORK_PENDING`.
 - 1 `HOLD_OWNER_CONFIRMATION`.
 
-The 662 approvals are visual/didactic statuses across the asset library. Only 144 currently map to the 640-term course matrix as unique approved routes. The other approved-register entries must not be treated as already covering a course term without a verified mapping.
+The 662 approvals are visual/didactic statuses across the asset library. 148 currently map to the 640-term course matrix as unique approved routes. The other approved-register entries must not be treated as already covering a course term without a verified mapping.
 Two previously unregistered files already used by the map were added to the register after individual inspection: `crew-complement.jpg` and `purchase-order.jpg`.
 
 ### Nine duplicate or mismatched routes corrected
