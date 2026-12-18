@@ -159,3 +159,30 @@ The six map entries now point to their exact approved PNGs, and all six PNGs are
 - Missing service-worker image references: **0**.
 
 The six additional routes reduce the actual missing-map total from 59 to 53. This explains the earlier discrepancy between the first report summary and the complete map scan. Browser render and offline reopen tests are still outstanding.
+
+
+## Six additional approved maritime concept equivalents mapped — 2026-12-18 (r14)
+
+A second semantic review identified six missing SVG routes for which an existing approved image is a clear maritime concept equivalent. Each candidate was opened and visually checked before routing:
+
+| Missing term | Approved image used | Reason |
+|---|---|---|
+| watch | `assets/generated_batches/OEA_batch36_25_separadas/radio-watch.png` | A radio watch is a recognizable shipboard watch duty. |
+| handover | `assets/generated_batches/OEA_batch34_25_separadas/command-handover.png` | Direct depiction of command handover between officers. |
+| logbook | `assets/generated_batches/OEA_batch36_25_separadas/communication-log.png` | A shipboard log record; narrower than a general logbook but a clear logbook example. |
+| toolbox talk | `assets/generated_batches/OEA_batch33_25_separadas/lifting-operation-toolbox-talk.png` | Direct depiction of a toolbox talk before a lifting operation. |
+| barrier | `assets/approved_terms/exclusion-barrier.png` | Direct visual example of a safety exclusion barrier. |
+| team | `assets/approved_terms/damage-control-team.png` | Direct shipboard team example in an emergency response context. |
+
+These are semantic equivalents/examples, not claims that the images depict every possible use of the broader words. They were mapped only after confirming the asset was already approved and its image did not conflict with the English-first display standard. All six were added to CORE precache.
+
+### r14 post-change verification
+
+- Visual-map entries checked: **823**.
+- Missing map paths: **47** (27 remaining terms without a suitable approved same-basename or semantic equivalent, plus 20 unapproved/REWORK candidates).
+- Service-worker CORE image references: **252**; missing CORE paths: **0**.
+- Missing service-worker image references: **0**.
+- Duplicate exact map keys: **0**.
+- Cache: `oea-course-v4-full-image-audit-r14-20261218`.
+
+Browser rendering and offline reopen tests remain outstanding.
