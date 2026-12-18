@@ -447,3 +447,19 @@ Integration completed:
 Static syntax validation passed for both `js/oea-visual-map.js` and `sw.js`. All three exact paths, mappings, cache entries, and reconciliation rows were re-fetched and confirmed in the TEST branch.
 
 Course vocabulary reconciliation is now **731/731 terms assigned** (no remaining `NO_MAP_KEY` rows). This closes the three outstanding vocabulary-image assignments. It does not certify the entire 880-image repository audit or browser/offline runtime: actual lesson rendering, service-worker installation, offline reload, and Pages deployment status remain to be checked. Production `main` remains untouched.
+
+
+## Integral repository audit — 2026-12-18
+
+Published the full audit in `docs/OEA-INTEGRAL-IMAGE-AUDIT-2026-12-18.md`.
+
+- Current raster tree: 970 paths (876 PNG, 94 JPG), 750 unique binary contents, 220 exact duplicate groups.
+- Of the 220 duplicate groups, 218 are byte-identical approved-term/source-batch pairs and two are module-photo/term-photo cross-copies. No duplicate was deleted.
+- Master approval register: 645 rows = 624 approved, 20 REWORK_PENDING, 1 HOLD_OWNER_CONFIRMATION; every registered path exists.
+- QA register: 643 paths = 570 low-resolution references and 73 visual candidates pending technical validation; every QA path exists.
+- Course vocabulary: 731/731 assigned.
+- Visual map: 650 unique referenced image paths; all exist and are cached in CORE after repairing two aliases and precaching the bridge fallback. Service-worker cache is r35. Static syntax checks passed.
+- Historical draft manifest: 885 rows (not 880), 884 distinct target filenames, 14 basename matches and 871 with no matching basename. The 880-item source list is not authoritative/reconciled; batches 1–12 are absent as individual source folders.
+- Added `docs/OEA-IMAGE-DUPLICATE-BLOB-REGISTER-2026-12-18.csv` and `docs/OEA-MARITIME-IMAGE-MANIFEST-RECONCILIATION-2026-12-18.csv`.
+
+The inventory and static route/cache reconciliation are complete for the data currently available in this branch. The full 880-image certification remains OPEN pending recovery of the authoritative source inventory, individual disposition of the 20 REWORK and one HOLD, technical review of the 73 candidates, and real browser/offline verification. Production `main` remains untouched.
