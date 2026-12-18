@@ -186,3 +186,26 @@ These are semantic equivalents/examples, not claims that the images depict every
 - Cache: `oea-course-v4-full-image-audit-r14-20261218`.
 
 Browser rendering and offline reopen tests remain outstanding.
+
+
+
+## Three more approved English-only maritime examples mapped — r15
+
+A further visual pass identified three approved images that directly illustrate missing maritime vocabulary concepts without Spanish text overlays:
+
+- `condition` → `assets/generated_batches/OEA_batch29_25_separadas/unsafe-condition.png` (a clearly depicted unsafe condition).
+- `proceed` → `assets/generated_batches/OEA_batch32_25_separadas/proceed-to-location.png` (direct instruction to proceed).
+- `clearance` → `assets/generated_batches/OEA_batch19_25_separadas/under-keel-clearance.png` (a maritime clearance concept).
+
+Each was opened and visually checked. The images were already approved in the master register; all three are now mapped and cached.
+
+### r15 path verification
+
+- 823 visual-map entries.
+- **44** missing map paths remain.
+- 255 CORE image references; **0** missing CORE paths.
+- **0** missing service-worker image references.
+- **0** duplicate exact map keys.
+- Cache: `oea-course-v4-full-image-audit-r15-20261218`.
+
+The 44 unresolved paths are 24 terms without a suitable approved equivalent and 20 unapproved/REWORK candidates. Static path verification only; browser and offline reopen tests remain outstanding.
