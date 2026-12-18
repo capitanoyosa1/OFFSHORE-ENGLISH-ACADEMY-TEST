@@ -55,3 +55,21 @@ All 20 reviewed candidates have now been added to `APPROVED-ASSET-REGISTER-ALL-2
 - 4 batch 36 entries are supplemental to that 194-row ledger; they are now captured in the master register without changing the 194-row ledger's scope or row count.
 - The 20 source paths are unique in the master register.
 - All originals remain unchanged and none was added to `assets/approved_terms/`, the visual map, or service-worker CORE.
+
+
+## Second visual pass — full-size crop and content verification
+
+A second individual opening pass was completed for the remaining candidates, confirming the original REWORK decisions and refining the replacement requirements:
+
+- **Batch 31 — `daily-vessel-report.png`:** the vessel name `SAAVEDRA TIDE` is legible on the ship illustration, and the report content is clipped at the lower edge. Replace the vessel identity with a neutral fictional label (e.g. `SAMPLE VESSEL`) and show the full report panel.
+- **Batch 31 — `equipment-service-report.png`:** the lower report rows are clipped; a fragment of an unrelated red/white graphic is visible along the top edge. Remove the stray fragment and show the complete form.
+- **Batch 32 — `message-acknowledgement.png`:** the heading is clipped at the right edge and `SAAVEDRA TIDE` appears in the background. The replacement should show a clear acknowledgement exchange (e.g. received / understood) without a vessel identity.
+- **Batch 32 — `offshore-passenger.png`:** the heading is clipped and the same vessel identity appears in the background. Reframe and use a generic offshore support vessel without legible identifying marks.
+- **Batch 32 — `portable-gas-detector.png`:** the title is clipped at the right edge. Keep the detector screen generic and ensure the full heading is visible.
+- **Batch 33 — `emergency-response-party.png`:** the heading is clipped at the right edge. Keep the team scene, but restore safe margins around the full title.
+- **Batch 33 — `shipboard-pollution-response-plan.png`:** the lower plan content is clipped and `SAAVEDRA TIDE` appears on the vessel. Use a generic vessel and show the full plan sheet.
+- **Batch 34 — `bridge-watch-handover-checklist.png`:** the checklist extends below the crop. Redesign with fewer legible rows rather than shrinking text or clipping the checklist.
+- **Batch 34 — `pilot-card.png`:** the lower pilot-card fields are clipped. Show a complete but simplified educational card, with no operationally sensitive particulars.
+- **Batch 34 — `vessel-particulars.png`:** the list is clipped and the ship name `SAAVEDRA TIDE` is legible. Replace with a generic sample vessel and complete the list.
+
+The second pass does not change any status: all remain `REWORK_PENDING`. The source files remain preserved and excluded from integration.
