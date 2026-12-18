@@ -25,7 +25,7 @@ The item-level CSV has been rebuilt from the current course-data rows, effective
 | Mapped route not approved / on HOLD / REWORK | **0** |
 | **Total unique records** | **731** |
 
-The prior CSV reported 496 approved assignments and 231 terms without a key. Review of the JavaScript source found **184 mapping lines (143 unique normalized keys) misplaced inside the `meaningObserver` callback instead of the `TERM_IMAGES` object**, making the file syntactically invalid and those mappings inactive. They were restored to `TERM_IMAGES`; 83 of the restored keys correspond to current course terms and 60 are legacy aliases. After excluding six ineligible routes, the current verified approved assignment count is 577.
+The prior CSV reported 496 approved assignments and 231 terms without a key. Review of the JavaScript source found **184 mapping lines (143 unique normalized keys) misplaced inside the `meaningObserver` callback instead of the `TERM_IMAGES` object**, making the file syntactically invalid and those mappings inactive. They were restored to `TERM_IMAGES`; 83 of the restored keys correspond to current course terms and 60 are legacy aliases. After excluding six ineligible routes and completing 16 new approved assignments plus one improved match, the current verified approved assignment count is 593.
 
 ## Six routes removed from course mapping
 
@@ -71,7 +71,7 @@ There are **137 approved register paths** not currently used by the 731 course-t
 
 ## Next work
 
-Continue with the 154 terms lacking an approved map key. Match only unused approved assets with a clear, recognizable visual relationship. Do not force an association when the image is too narrow, misleading or already assigned elsewhere. Keep REWORK and HOLD separate, and create new artwork only for terms with no suitable approved image.
+Continue with the 138 terms lacking an approved map key. Match only unused approved assets with a clear, recognizable visual relationship. Do not force an association when the image is too narrow, misleading or already assigned elsewhere. Keep REWORK and HOLD separate, and create new artwork only for terms with no suitable approved image.
 
 
 ## Approved-image assignment pass — 2026-12-18 (r27)
