@@ -374,3 +374,8 @@ The JavaScript map now passes the workflow's JavaScript validation step. The sub
 ## Second assignment pass r27 — 2026-12-18
 
 Nine additional course terms were mapped to distinct unused approved illustrations: cargo acceptance, transfer authorisation, connection integrity, offshore installation, document revision, emergency communication failure, conning command, watch alarm and hand signal. All nine paths exist, are approved and are included in CORE. The updated course ledger now records **602 approved mapped terms, 129 without an approved key, 0 broken paths and 0 active unapproved routes**. These assignments did not increase image reuse.
+
+
+## Assignment pass r28 — 2026-12-18
+
+Four additional pending terms were assigned unused, approved images: deficient lighting → emergency lighting; hose assembly certificate → hose pressure certificate; cargo manifest discrepancy → cargo delivery discrepancy; requisition approval → shore-office approval. The two newly cached files (emergency lighting and hose pressure certificate) were added to service-worker CORE. All four assignments use distinct paths that were not previously assigned to the current 731 course terms. The reconciliation now records **606 approved assignments, 125 terms without an approved map key, 0 broken paths and 0 active unapproved routes**. Unique paths increase from 510 to **514**; repeated uses remain **92**. Cache version: `oea-course-v4-full-image-audit-r28-20261218`. Static validation only; browser rendering and real offline reopen remain outstanding.
