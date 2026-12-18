@@ -406,3 +406,10 @@ New assignments: 92. Pending before: 106. Pending after: 14 (11 eligible unmatch
 Unmatched eligible terms: commercial terms; incoterms; customs declaration; purchase requisition number; supplier confirmation; warehouse collection; delivery shortfall; urgent procurement; vendor evaluation; portable megaphone; tensioning lever. REWORK exclusions: squat effect; service due date; rest-hour record.
 
 Browser rendering and offline reopen validation remain outstanding.
+
+
+## r32 — 11 new term illustrations generated — 2026-12-18
+
+Generated 11 individual 640×640 candidate images for the final 11 non-REWORK pending terms: commercial terms; incoterms; customs declaration; purchase requisition number; supplier confirmation; warehouse collection; delivery shortfall; urgent procurement; vendor evaluation; portable megaphone; tensioning lever. Each has a dedicated filename and a matching visual concept. The contact sheet was split into 11 files and packaged as `OEA-r32-11-new-term-images.zip`. The new manifest is `docs/OEA-R32-11-NEW-IMAGES-MANIFEST-2026-12-18.md`.
+
+These are awaiting individual visual approval and binary integration. They have not yet been counted as assigned/integrated, and no routes were added to avoid broken references. The three REWORK terms remain separate.
