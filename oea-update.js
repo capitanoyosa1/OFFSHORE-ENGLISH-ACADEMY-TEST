@@ -628,8 +628,7 @@ window.addEventListener('online',()=>updateAssistant('Connection restored. Ready
     if(!node)return;
     const text=cleanText(node);
     if(!text||text.length>1800)return;
-    event.preventDefault();
-    event.stopPropagation();
+    // Keep native controls (especially quiz radio labels) fully interactive.
     let output=node.nextElementSibling;
     if(output?.classList.contains('oea-inline-translation')){output.remove();node.classList.remove('oea-inline-translation-trigger');return;}
     output=document.createElement('div');
