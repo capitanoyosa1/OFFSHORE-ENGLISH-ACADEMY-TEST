@@ -284,3 +284,13 @@ Browser rendering and offline reopen tests remain outstanding.
 ## Register reconciliation of 20 REWORK candidates — 2026-12-18
 
 All 20 same-basename candidates have now been added to the master asset register as `REWORK_PENDING`, so they are no longer unregistered. They remain intentionally unmapped and uncached. The 16 batch 26/30–34 entries overlap the separate pending-194 ledger; four batch 36 entries are supplemental to that ledger. No changes were made to the ledger's original 194-row scope.
+
+
+
+## r19 runtime resilience and register status
+
+The term-image insertion function now removes an image element if its source fails to load. This prevents a broken-image icon from appearing while missing/REWORK routes are being resolved; it does not replace the missing artwork or count as route repair. The service-worker cache is `oea-course-v4-full-image-audit-r19-20261218`.
+
+The 20 rejected candidate paths are now explicitly registered as `REWORK_PENDING`. Master register: 645 rows (621 approved, 23 REWORK_PENDING, 1 HOLD). The 194-row pending ledger remains unchanged; four batch 36 candidates are supplemental to it.
+
+Post-change static checks: 823 map entries; 32 absent map targets; 263 CORE image references with zero missing files; zero missing service-worker references; zero duplicate exact keys. Runtime browser/offline tests remain outstanding.
