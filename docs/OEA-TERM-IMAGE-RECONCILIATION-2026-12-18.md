@@ -71,7 +71,7 @@ There are **111 approved register paths** not currently used by the 731 course-t
 
 ## Next work
 
-Continue with the 138 terms lacking an approved map key. Match only unused approved assets with a clear, recognizable visual relationship. Do not force an association when the image is too narrow, misleading or already assigned elsewhere. Keep REWORK and HOLD separate, and create new artwork only for terms with no suitable approved image.
+Continue with the 129 terms lacking an approved map key. Match only unused approved assets with a clear, recognizable visual relationship. Do not force an association when the image is too narrow, misleading or already assigned elsewhere. Keep REWORK and HOLD separate, and create new artwork only for terms with no suitable approved image.
 
 
 ## Approved-image assignment pass — 2026-12-18 (r27)
