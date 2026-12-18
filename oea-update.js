@@ -573,3 +573,81 @@ window.addEventListener('online',()=>updateAssistant('Connection restored. Ready
 
   console.info("[OEA V29] Control de aprobación del examen instalado: 85%.");
 })();
+
+
+/* OEA inline Spanish translations: tap the exact phrase/title/question/instruction
+   and show its Spanish translation immediately below that same text. */
+(() => {
+  'use strict';
+  if (window.__OEA_INLINE_TRANSLATIONS_V1__) return;
+  window.__OEA_INLINE_TRANSLATIONS_V1__ = true;
+  const CACHE_KEY = 'oea_inline_translation_cache_v1';
+  const style = document.createElement('style');
+  style.id = 'oeaInlineTranslationStyles';
+  style.textContent = `
+    .oea-inline-translation{display:block;clear:both;margin:6px 0 10px;padding:8px 11px;background:#e4f0f5;border-left:3px solid #d29a27;border-radius:7px;color:#15384b;font-size:13px;line-height:1.5;white-space:pre-wrap}
+    .oea-inline-translation.pending{color:#526879;font-style:italic}
+    .oea-inline-translation-trigger{cursor:pointer;text-decoration:underline;text-decoration-style:dotted;text-decoration-color:#8b6b25;text-underline-offset:3px;touch-action:manipulation}
+    .oea-inline-translation-trigger:active{background:#ffedb5}
+  `;
+  document.head.appendChild(style);
+
+  function cacheRead(){try{const v=JSON.parse(localStorage.getItem(CACHE_KEY)||'{}');return v&&typeof v==='object'&&!Array.isArray(v)?v:{}}catch(_){return {}}}
+  function cacheWrite(v){try{localStorage.setItem(CACHE_KEY,JSON.stringify(v));return true}catch(_){return false}}
+  function cleanText(node){return String(node?.innerText||node?.textContent||'').replace(/\s+/g,' ').trim()}
+  function cacheKey(text){return text.toLowerCase().replace(/\s+/g,' ').trim()}
+  async function translate(text){
+    const parts=[];let rest=text;
+    while(rest.length>430){let cut=Math.max(rest.lastIndexOf('. ',430),rest.lastIndexOf('? ',430),rest.lastIndexOf('! ',430),rest.lastIndexOf(' ',430));if(cut<100)cut=430;else if(rest[cut]===' ')cut++;parts.push(rest.slice(0,cut).trim());rest=rest.slice(cut).trim()}
+    if(rest)parts.push(rest);
+    const out=[];
+    for(const part of parts){
+      const url='https://api.mymemory.translated.net/get?q='+encodeURIComponent(part)+'&langpair=en|es';
+      const response=await fetch(url);if(!response.ok)throw new Error('Servicio no disponible');
+      const data=await response.json(),value=data?.responseData?.translatedText;
+      if(!value||data.responseStatus>=400)throw new Error('Traducción no disponible');
+      out.push(value.replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>'));
+    }
+    return out.join(' ');
+  }
+  function eligible(target){
+    if(!target||!target.closest)return null;
+    const root=target.closest('#lesson,#lessons');
+    if(!root)return null;
+    if(target.closest('button,a,input,textarea,select,.audio-unit,.tap-word,.word-meaning,.section-translation,.oea-inline-translation,.oea-inline-translation-trigger,[data-speak],[data-practice]'))return null;
+    const node=target.closest('h1,h2,h3,h4,p,li,label,summary,b,strong,.exam-question,.quizq,.exam-turn,.exam-mode-note,.notice,.mastery-note,#lessonTitle,#lessonObjective,#lessonModule,#moduleTitle');
+    if(!node||!cleanText(node))return null;
+    if(node.matches('.exam-question,.quizq,.exam-turn') && node.querySelector('input,button')) {
+      const textNode=target.closest('b,strong,p,label,li');
+      return textNode && !textNode.querySelector('input,button') ? textNode : null;
+    }
+    return node;
+  }
+  document.addEventListener('click',async event=>{
+    const node=eligible(event.target);
+    if(!node)return;
+    const text=cleanText(node);
+    if(!text||text.length>1800)return;
+    event.preventDefault();
+    event.stopPropagation();
+    let output=node.nextElementSibling;
+    if(output?.classList.contains('oea-inline-translation')){output.remove();node.classList.remove('oea-inline-translation-trigger');return;}
+    output=document.createElement('div');
+    output.className='oea-inline-translation pending';
+    output.setAttribute('role','status');
+    output.setAttribute('aria-live','polite');
+    output.textContent='Traduciendo…';
+    node.insertAdjacentElement('afterend',output);
+    node.classList.add('oea-inline-translation-trigger');
+    const key=cacheKey(text),cache=cacheRead();
+    if(cache[key]){output.classList.remove('pending');output.textContent=cache[key];return;}
+    if(!navigator.onLine){output.textContent='Esta traducción aún no está guardada. Conéctate una vez para consultarla sin conexión.';return;}
+    try{
+      const result=await translate(text);
+      cache[key]=result;
+      cacheWrite(cache);
+      output.classList.remove('pending');
+      output.textContent=result;
+    }catch(_){output.textContent='No se pudo traducir ahora. Inténtalo de nuevo cuando haya conexión.';}
+  },true);
+})();
