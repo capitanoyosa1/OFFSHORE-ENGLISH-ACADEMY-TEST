@@ -9,18 +9,7 @@
 
   // Approved, distinct lesson-level illustrations (audit r41).
   const LESSON_IMAGES = Object.freeze([
-    { match: /watch handover|bridge watch/, path: 'assets/generated_batches/OEA_batch26_25_separadas/watch-rotation.png' },
-    { match: /weather conditions/, path: 'assets/generated_batches/weather-observation.png' },
-    { match: /\bstandby\b/, path: 'assets/generated_batches/standby-area.png' },
-    { match: /requesting spare parts/, path: 'assets/generated_batches/spare-parts-request.png' },
     { match: /daily reports/, path: 'assets/generated_batches/OEA_batch31_25_separadas/daily-vessel-report.png' },
-    { match: /oil spill/, path: 'assets/generated_batches/oil-contaminated-deck.png' },
-    { match: /crane operations/, path: 'assets/generated_batches/OEA_batch33_25_separadas/crane-load-chart.png' },
-    { match: /cargo securing/, path: 'assets/generated_batches/OEA_batch20_25_separadas/cargo-securing-plan.png' },
-    { match: /platform approach/, path: 'assets/generated_batches/approach-corridor.png' },
-    { match: /crew transfer/, path: 'assets/generated_batches/OEA_batch23_25_separadas/crew-transfer-log.png' },
-    { match: /passenger briefing/, path: 'assets/generated_batches/task-briefing.png' },
-    { match: /supervising work/, path: 'assets/generated_batches/stop-work-authority.png' },
     { match: /cargo transfer/, path: 'assets/generated_batches/OEA_batch36_25_separadas/transfer-postponement.png' },
   ]);
 
