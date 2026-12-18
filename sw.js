@@ -26,6 +26,8 @@ const MODULE_IMAGES = [
 const CORE = [
   // Newly approved 13-term image batch — included in install precache for offline lessons.
   // Existing approved visual recovered for the exact legacy term route.
+  // Legacy offshore platform visual approved for vocabulary association.
+  "./assets/offshore-platform.jpg",
   // Additional visual-only approvals from batch 32–34.
   "./assets/generated_batches/OEA_batch32_25_separadas/repeat-instruction.png",
   "./assets/generated_batches/OEA_batch33_25_separadas/rigging-arrangement-drawing.png",
