@@ -395,3 +395,14 @@ Six more terms were assigned distinct unused approved images: standing order ack
 
 
 The service-worker cache was bumped to `oea-course-v4-full-image-audit-r30-20261218` so installed PWAs fetch the updated visual map; `js/oea-visual-map.js` is already in CORE. The latest r30 preview workflow is queued/pending at time of this note.
+
+
+## r31 — 92 approved visuals assigned to pending terms — 2026-12-18
+
+At the user's direction, all 92 unused assets with an APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION disposition were assigned one-to-one to 92 distinct pending course terms using the closest available contextual/lexical association. All 92 paths were already registered as approved; all are now explicit visual-map routes and have been added to service-worker CORE where absent. The reconciliation marks these as ASSIGNED_APPROVED_CONTEXTUAL_CACHED and exact_approved_asset_match=false to distinguish contextual associations from exact matches. This is a visual vocabulary aid only, not technical equivalence or operational instruction. The source register dispositions were not changed. The three known REWORK items (squat effect, service due date, rest-hour record) remain excluded.
+
+New assignments: 92. Pending before: 106. Pending after: 14 (11 eligible unmatched terms plus 3 REWORK items). New unique paths: 92. Cache: oea-course-v4-full-image-audit-r31-20261218.
+
+Unmatched eligible terms: commercial terms; incoterms; customs declaration; purchase requisition number; supplier confirmation; warehouse collection; delivery shortfall; urgent procurement; vendor evaluation; portable megaphone; tensioning lever. REWORK exclusions: squat effect; service due date; rest-hour record.
+
+Browser rendering and offline reopen validation remain outstanding.
