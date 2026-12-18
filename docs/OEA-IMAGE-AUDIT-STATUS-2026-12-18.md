@@ -307,3 +307,8 @@ The separate `LEADERSHIP STYLE` standalone candidate remains pending repository 
 A standalone Command Philosophy candidate was selected after full-size visual comparison. It clearly presents Safety First, Teamwork Always, Operational Excellence, and Respect & Integrity without the foreground obstruction seen in the alternate draft. The standalone Leadership Style and Crew Appraisal candidates remain pending repository ingestion. The combined triptych remains rejected as a single-term image.
 
 A six-candidate handoff package was created locally at `/mnt/data/OEA_REWORK_PACK_V2.zip`, including Crane Slew Limit, Inspection Close-Out, Inspection Due List, Leadership Style, Crew Appraisal, and Command Philosophy. The package is not evidence of repository integration. No binary was committed, reopened, or verified from GitHub; no candidate is promoted, mapped, or cached. Original sources and all existing register dispositions remain unchanged. Detailed review updated in commit `89f085e6498848c74d8f758defab069e67ce038e`.
+
+
+## Batch 36 individual visual verification
+
+Reopened all four batch 36 REWORK sources individually. Findings confirm identifying vessel text, concrete operational particulars, realistic-looking contact numbers, and an unqualified readiness declaration. Replacement requirements are now recorded in the 20-candidate visual review report (commit `55b18d079c7aeebde6b951ce45c06a781347f6d0`). The four sources remain REWORK_PENDING; none was changed, promoted, mapped, or cached.
