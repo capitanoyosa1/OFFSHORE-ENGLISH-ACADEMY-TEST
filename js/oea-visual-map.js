@@ -1166,7 +1166,9 @@
     inlineObserver.observe(document.getElementById('lesson') || document.body, { childList:true, subtree:true });
     document.addEventListener('click', event => {
       if (event.target.closest('[data-l],[data-m],[data-tab]')) setTimeout(refreshInlineIllustrations, 80);
-    });
+      "I didn't catch the last part.": "assets/generated_batches/OEA_batch27_25_separadas/i-didnt-catch-the-last-part.png",
+    "That's a good point.": "assets/generated_batches/OEA_batch27_25_separadas/thats-a-good-point.png",
+  });
     window.addEventListener('pageshow', refreshInlineIllustrations);
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', refreshInlineIllustrations, {once:true});
     else refreshInlineIllustrations();
