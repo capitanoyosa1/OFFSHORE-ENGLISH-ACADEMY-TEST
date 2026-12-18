@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-full-image-audit-r36-20261218";
+const CACHE = "oea-course-v4-full-image-audit-r37-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -736,9 +736,7 @@ const CORE = [
   "./assets/generated_batches/crew-complement.jpg", // 33-term image audit: offline lesson vocabulary
   "./assets/generated_batches/steering-gear-alarm.png", // 33-term image audit: offline lesson vocabulary
   "./assets/generated_batches/read-back.png", // 33-term image audit: offline lesson vocabulary
-  "./assets/generated_batches/sign-on-record.png", // 33-term image audit: offline lesson vocabulary
   "./assets/generated_batches/manual-handling.png", // 33-term image audit: offline lesson vocabulary
-  "./assets/generated_batches/designated-work-leader.png", // 33-term image audit: offline lesson vocabulary
   "./assets/generated_batches/pre-job-briefing.png", // 33-term image audit: offline lesson vocabulary
   "./assets/generated_batches/oil-contaminated-deck.png", // 33-term image audit: offline lesson vocabulary
   "./assets/generated_batches/standby-area.png", // 33-term image audit: offline lesson vocabulary
@@ -755,6 +753,7 @@ const CORE = [
   "./assets/generated_batches/OEA_batch30_25_separadas/command-endorsement.png", // 33-term image audit: offline lesson vocabulary
   "./assets/generated_batches/career-progression.jpg", // 33-term image audit: offline lesson vocabulary
   "./assets/generated_batches/OEA_batch36_25_separadas/status-update-interval.png", // 33-term image audit: offline lesson vocabulary
+
 ];
   // Approved visual assets from batches 15–38 are routed by js/oea-visual-map.js.
   // They are intentionally cached on first successful online request by the fetch handler below,
