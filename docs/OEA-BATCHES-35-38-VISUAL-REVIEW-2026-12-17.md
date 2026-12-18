@@ -13,8 +13,8 @@ Visual association with the vocabulary term, rapid recognition, merchant/offshor
 - SECURITÉ is correctly labelled Safety Information in urgency-priority.png.
 
 ## Batch 36 — 8 files
-- ACCEPT visually: bridge-emergency-checklist.png, command-intent.png, communication-channel-failure.png, communication-fallback.png, communication-log.png, communications-hierarchy.png, contingency-command.png.
-- REWORK: closed-loop-communication.png. Current image shows an instruction followed by “Roger” but does not clearly show the required instruction → read-back/repetition → confirmation loop.
+- ACCEPT visually: bridge-emergency-checklist.png, closed-loop-communication.png, command-intent.png, communication-channel-failure.png, communication-fallback.png, communication-log.png, communications-hierarchy.png, contingency-command.png.
+- Reconciliation: the earlier line that classified `closed-loop-communication.png` as REWORK is superseded. The individual Batch 36 review lists it among the 17 visual candidates approved by the project owner. The source image clearly depicts ORDER → REPEAT-BACK → CONFIRMATION, and both the PNG and recovered JPG are in the master approved register. The effective visual map points to the recovered JPG. The eight-image Batch 36 integration package and master register therefore confirm its didactic approval.
 
 ## Batch 37 — 6 files
 - ACCEPT visually: compass-deviation-card.png, thrust-loss.png, drive-off-alert.png, consequence-analysis.png, blackout-recovery.png, bus-tie-breaker.png.
@@ -24,8 +24,9 @@ Visual association with the vocabulary term, rapid recognition, merchant/offshor
 - ACCEPT visually: position-reference-system.png, lifting-beam.png, simultaneous-operations-matrix.png, isolation-certificate.png, permit-validity-period.png, lifting-permit.png, work-at-height-permit.png, securing-point.png.
 - Permit validity time is illustrative only; it must not be treated as an actual permit or time limit.
 
-## Tally
-- 29 visual candidates accepted in this review (including four requiring the stated crop correction).
-- 1 item returned for redesign: closed-loop-communication.png.
-- No new image files, visual-map paths, or approved-register rows are claimed as integrated by this review record. Integration remains a separate repository operation and must be verified after binary assets are committed.
+## Tally — reconciled against repository integration (2026-12-18)
+- **30 images are approved for didactic visual use and integrated** as JPG derivatives in `assets/generated_batches/recovered-batches-35-38/`: batch 35 (8), batch 36 (8), batch 37 (6), batch 38 (8).
+- All 30 have corresponding master approved-register rows and effective visual-map routes; this is independently documented in `docs/OEA-INTEGRATION-BATCHES-35-38-2026-12-17.md`.
+- The earlier tally of 29 accepted / 1 REWORK is superseded. In particular, `closed-loop-communication.png` is not an open rework item; its PNG and JPG derivative are registered as approved, and the JPG is the mapped course asset.
+- This reconciliation applies only to the 30 integrated derivatives. It does not automatically approve every other PNG remaining in the original batch folders.
 - Existing four user-approved batch-37 recovery images remain integrated as of base commit 9a0a9fd24a6a0d6e2ee5e0c52861301a51520ad1.
