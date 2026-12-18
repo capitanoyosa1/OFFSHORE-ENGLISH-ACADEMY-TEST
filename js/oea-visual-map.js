@@ -1,4 +1,5 @@
 /* OEA V4 — semantic visual routing for vocabulary and lesson audio.
+   Audit r30: 19 additional approved course-term mappings reconciled on 2026-12-18.
    Exact term images only; never substitute a generic area image for a named vocabulary term.
    The original main branch is untouched. */
 (() => {
