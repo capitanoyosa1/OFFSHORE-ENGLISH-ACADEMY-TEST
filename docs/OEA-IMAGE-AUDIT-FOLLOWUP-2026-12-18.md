@@ -89,3 +89,20 @@ This addendum supersedes any ambiguous totals in the earlier follow-up.
 - Runtime browser rendering and actual offline reopening have not yet been certified.
 
 See `docs/OEA-THREE-PASS-MASTER-IMAGE-AUDIT-2026-12-18.md` for the full three-pass findings, and `docs/OEA-731-TERM-THREE-PASS-ROUTE-AUDIT-2026-12-18.csv` / `docs/OEA-14-CURRENT-UNIQUE-REWORK-PLUS-HOLD-2026-12-18.csv` for row-level results.
+
+## Superseding reconciliation — 18 Dec 2026
+This earlier follow-up is superseded by `docs/OEA-MASTER-IMAGE-RECONCILIATION-2026-12-18.md`. The previous 23/8/2 batch disposition and 660/9/1 register counts are no longer the final values.
+
+Verified current counts:
+- Course scope: 640 unique vocabulary terms + 128 lesson images = 768 visual slots.
+- Approved mapped terms: 144, using 144 distinct approved image paths.
+- Term slots without approved map: 496.
+- Lesson image slots without mapping: 128.
+- Total unresolved course visual slots: 624.
+- Current master register: 672 rows = 662 approved visual assets, 9 REWORK, 1 HOLD.
+- The 33-term separation queue has 31 file routes verified and 2 approved-existing fallback routes verified; 12 queue terms overlap the 640-term course matrix and 21 are outside it.
+- Nine duplicated or mismatched term-image routes were removed and are now counted as missing until a distinct visual is assigned.
+- Corrected 768-row coverage: `docs/OEA-IMAGE-COVERAGE-RECONCILED-2026-12-18.csv`.
+- Consolidated actionable backlog: `docs/OEA-COURSE-IMAGE-GAPS-624-2026-12-18.csv`.
+
+Use the master reconciliation report as the single source for counts. Do not sum course gaps, candidate archives, REWORK, HOLD, or historical panel packages; these are different and overlapping work queues.
