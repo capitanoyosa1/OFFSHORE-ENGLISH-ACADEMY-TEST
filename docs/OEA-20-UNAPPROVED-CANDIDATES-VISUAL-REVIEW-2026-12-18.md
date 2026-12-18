@@ -130,3 +130,16 @@ Candidate file: `/mnt/data/a_bright_clean_colorful_anime_style_instructiona.png`
 The subject is correctly Emergency Contact List, the six categories are readable, and the warning is prominent. This candidate is suitable to proceed to repository-ingestion review only after exact binary upload and re-open verification. It is not approved or integrated yet.
 
 Original batch 36 `emergency-contact-list.png` remains unchanged and `REWORK_PENDING`.
+
+
+## Batch 36 — Readiness Declaration generation rejection
+
+The generation attempt for `readiness-declaration.png` returned unrelated Emergency Call Sign artwork (and earlier a combined triptych with a READY stamp). Both are rejected for this term. A readiness declaration must be a standalone educational review form, clearly marked `SAMPLE — NOT FOR OPERATIONAL USE`, with neutral status language such as `Readiness items under review`; it must not state or imply that a vessel, crew, or equipment is cleared to proceed. No generated artwork is accepted for this term yet.
+
+## Batch 36 candidate summary after this continuation
+
+- Emergency Call Sign: standalone sample-vessel radio call candidate generated; pending binary upload and repository re-open verification.
+- Emergency Contact List: standalone list of six contact categories with `NOT FOR USE` / `SAMPLE ONLY` placeholders and prominent training warning; pending binary upload and repository re-open verification.
+- Readiness Declaration: no acceptable standalone replacement generated; topic-mismatched drafts rejected.
+
+All original sources remain unchanged and `REWORK_PENDING`. No candidate has been approved, added to approved_terms, visual map, or service-worker CORE.
