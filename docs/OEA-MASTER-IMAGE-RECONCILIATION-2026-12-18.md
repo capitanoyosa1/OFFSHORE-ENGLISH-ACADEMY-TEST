@@ -93,17 +93,30 @@ These 643 are source candidates, not approved course coverage. Do not add 643 to
 - `OEA-32-CANDIDATES-STAGING`: 17 unique image files. Thirteen are exact byte duplicates of the 13-candidate package; only 4 are additional unique image candidates.
 - `OEA-32-CANDIDATE-DISPOSITION.csv`: 45 target rows split into 17 visual candidates requiring review, 15 OCR-only/not staged and 13 with no confirmed image. These are 45 reconciliation targets, not 45 images.
 
-### Early source panels
-Recovered source-panel archives:
-- Six-collage archive: 27 separated panels (T01–T06).
+### Early source panels and crop archives
+The recovered early-source archive family contains:
+- Six-collage T01–T06 archive: 27 separated panels.
 - Batch 01 archive: 20 panels.
 - Batch 05 archive: 20 panels.
-- These 67 files are pairwise SHA-unique across the three archives. They remain source candidates; no automatic term approval or map assignment is inferred.
+- `OEA_separacion_laminas_disponibles.zip`: 240 PNG panels/crops.
+- `OEA_revision_corregida_sin_sobrescrituras.zip`: the exact same 240 image bytes as the 240-panel separation archive (not another 240).
+- `OEA_paneles_separados_asignados.zip`: 220 image files, all exact byte matches within the 240-panel archive (not another 220).
+- The 240-panel archive includes the 40 exact images from batch01 and batch05; therefore batch01/batch05 are not additional to the 240.
+- The 27 T01–T06 panels have no exact-byte overlap with the 240-panel archive.
 
-### Other packages
-- The 33-term package contains 33 PNG illustrations plus a contact sheet; the contact sheet is not a 34th term image. Twelve of its terms overlap the 640-term coverage matrix; 21 are outside that matrix. Two visually rejected candidates (designated work leader and sign-on record) are preserved but not used as approved routes; the map uses existing approved alternatives.
-- The 17-image approved package contains 17 files; 13 are exact byte matches to images in the 27-panel/17-preferred-crops archive. It is not an additional 17 independent assets on top of that archive.
-- The 240-file corrected/no-overwrite package is a candidate/recovery archive, not an approved register and not an independent count to add to the other packages.
+Deduplicated early-source pool: **267 unique image contents** (240 + 27). All remain crops/source candidates; the package README explicitly says they require visual QA and duplicate resolution and have not been uploaded to GitHub. The filenames/term folders are provisional and do not constitute approval.
+
+### Other candidate and replacement packages
+- The 33-term package contains 33 PNG illustrations plus a contact sheet; the contact sheet is not a 34th term image. Twelve terms overlap the 640-term coverage matrix; 21 are outside it. All 33 queue routes are now verified: 31 direct file routes and 2 approved-existing fallback routes. The two rejected source candidates (designated work leader and sign-on record) remain preserved but are not used as approved routes.
+- The 17-image final-approved archive contains 17 files; 13 are exact byte matches to images in the 44-image preferred-crop archive. It is not 17 additional unique assets on top of that archive.
+- The 44-image crop/preferred archive contributes 31 image contents not duplicated in the 17-image archive (27 panel crops + 4 additional preferred crops); do not count its 13 repeated files twice.
+- The 13-candidate package and the 13-image visual-QA package contain the exact same 13 image bytes. The latest repository register supersedes the package README's older “not yet committed” note: 12 of these named targets are currently approved in the master register and professional reference remains HOLD.
+- The 32-candidate staging package contains 17 unique images; 13 are exact byte duplicates of the 13-candidate package and 4 are additional candidates. Its 45-row disposition CSV is 17 visual candidates, 15 OCR-only/not staged and 13 with no confirmed image.
+- Batch 35–38 illustration packages contain 30 unique candidate images (8 + 8 + 6 + 8). They remain candidates, not approved course coverage.
+- Replacement Batch 001 contains 25 unique crop candidates and its README marks them DRAFT_REVIEW_REQUIRED; none is automatically approved.
+- Rework archives contain 16 unique candidate images across the inspected ZIPs: V2 has 6, V3 has 7 with 6 exact duplicates of V2 (7 unique across V2/V3), derivatives have 3, batch36 rework has 3 and the separate three-final-candidate ZIP has 3. These are versions/candidates, not 16 new course requirements.
+- The 240-file corrected/no-overwrite package is a duplicate of the 240-panel separation archive, not an additional 240.
+- Across the representative archive image sets examined in this audit, there are **1,087 unique byte contents** after exact-SHA deduplication, with 32 duplicate instances between package sets. This is an archive inventory subset, not an approved-asset count or course-coverage count. Duplicate container ZIPs (including the 643 outer/nested copies) are not added again.
 
 ## Audit 3 — source target, term coverage and remaining work
 
