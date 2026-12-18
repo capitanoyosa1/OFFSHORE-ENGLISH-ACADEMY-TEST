@@ -413,3 +413,17 @@ Browser rendering and offline reopen validation remain outstanding.
 Generated 11 individual 640×640 candidate images for the final 11 non-REWORK pending terms: commercial terms; incoterms; customs declaration; purchase requisition number; supplier confirmation; warehouse collection; delivery shortfall; urgent procurement; vendor evaluation; portable megaphone; tensioning lever. Each has a dedicated filename and a matching visual concept. The contact sheet was split into 11 files and packaged as `OEA-r32-11-new-term-images.zip`. The new manifest is `docs/OEA-R32-11-NEW-IMAGES-MANIFEST-2026-12-18.md`.
 
 These are awaiting individual visual approval and binary integration. They have not yet been counted as assigned/integrated, and no routes were added to avoid broken references. The three REWORK terms remain separate.
+
+
+## r32 — 11 new generated term images integrated — 2026-12-18
+
+The 11 r32 JPG files were uploaded by the repository owner to `assets/generated_batches/OEA_batch39_25_separadas/` and verified individually in the TEST branch. The contact sheet was visually reviewed: all 11 are distinct, recognizable merchant-marine vocabulary associations and suitable as learning aids.
+
+- Added 11 term routes to `js/oea-visual-map.js`.
+- Added all 11 paths to service-worker CORE and advanced the cache to `oea-course-v4-full-image-audit-r32-20261218`.
+- Updated all 11 corresponding glossary/lesson rows in `docs/OEA-TERM-IMAGE-RECONCILIATION-2026-12-18.csv`.
+- Reconciled course scope: **728 assigned / 731 total**, **3 without a map key**. The remaining three are the separately excluded REWORK terms: `squat effect`, `service due date`, and `rest-hour record`.
+- Static syntax validation passed for both `js/oea-visual-map.js` and `sw.js`; ledger count verified at 731 rows with 11 r32 assignments.
+- Master approved-asset register was not located among the accessible paths in this pass; its separate register-row reconciliation remains outstanding. No changes were made to `main`.
+
+This is static repository validation. Browser rendering, offline reopening, and a successful GitHub Pages workflow must still be checked before claiming full deployment verification.
