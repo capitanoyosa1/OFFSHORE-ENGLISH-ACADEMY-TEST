@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-term-listen-640-module-vocabulary-routing-r52-m1-vocabulary-images-20261218-image-display-3s-m1-glossary-fix-inline-translation-2s-preload-20261218";
+const CACHE = "oea-course-v4-term-listen-640-module-vocabulary-routing-r52-m1-vocabulary-images-20261218-image-display-3s-m1-glossary-fix-inline-translation-2s-preload-20261218-corrected-vocabulary-translations-v2-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -24,6 +24,12 @@ const MODULE_IMAGES = [
   "./assets/modulos/Modulo-16/16_master-interview.jpg"
 ];
 const CORE = [
+  // Exact-name maritime vocabulary illustrations restored in the December 18 correction.
+  "./assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-lotes/OEA_batch34_25_separadas/navigation-light-configuration.png",
+  "./assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-lotes/OEA_batch34_25_separadas/echo-sounder-alarm-setting.png",
+  "./assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-lotes/OEA_batch34_25_separadas/position-sensor-integrity.png",
+  "./assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-lotes/OEA_batch18_25_separadas/thruster-response-time.png",
+  "./assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-lotes/OEA_batch32_25_separadas/emergency-generator.png",
   // Module 1 principal vocabulary: all 15 assigned images available offline.
   "./assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-lotes/OEA_batch31_25_separadas/daily-vessel-report.png",
   "./assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-escenas/underway-fast-giant.jpg",
