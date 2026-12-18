@@ -1053,6 +1053,7 @@
     "appraisal record": "assets/approved_terms/competency-matrix.png",
     "reporting line": "assets/generated_batches/OEA_batch36_25_separadas/communications-hierarchy.png",
     "backload manifest": "assets/generated_batches/OEA_batch19_25_separadas/deck-cargo-manifest.png",
+    "conning officer": "assets/generated_batches/OEA_batch36_25_separadas/contingency-command.png",
   });
   meaningObserver.observe(document.documentElement, { childList:true, subtree:true, characterData:true });
   // A tapped vocabulary meaning is a temporary preview, not a sticky panel.
