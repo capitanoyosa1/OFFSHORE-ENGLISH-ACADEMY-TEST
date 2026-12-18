@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-full-image-audit-r19-20261218";
+const CACHE = "oea-course-v4-full-image-audit-r20-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -284,7 +284,7 @@ const CORE = [
   "./assets/terms/maneuvering-c-rambler.jpg",
   "./assets/terms/entering-port-avery-island.jpg",
   "./assets/terms/alongside-fast-hauler-fast-tiger.jpg",
-  ...MODULE_IMAGES, ...MODULES
+  ...MODULE_IMAGES, ...MODULES,
   // Approved replacements for 22 formerly missing SVG term routes.
   "./assets/generated_batches/OEA_batch24_25_separadas/epirb-battery.png", // approved visual-map route
   "./assets/generated_batches/OEA_batch24_25_separadas/sart-battery.png", // approved visual-map route
