@@ -71,3 +71,21 @@ This follow-up does not certify the 880-image goal. The authoritative 880-item s
 - No existing image source was deleted or overwritten.
 - HOLD remains separate from REWORK.
 - Next: recover the authoritative 880-item manifest and missing batch 1–12 sources; then reconcile unique image IDs, approved assets and remaining course terms. Finally, test representative lessons online and offline in Chrome/Android.
+
+## Addendum — consolidated three-pass audit corrections (2026-12-18)
+
+This addendum supersedes any ambiguous totals in the earlier follow-up.
+
+- The 33-term queue has 33/33 assigned rows: 23 NEW_UPLOAD and 10 APPROVED_EXISTING. All 33 package image files are present. The two source candidates `designated-work-leader.png` and `sign-on-record.png` remain REWORK, while their terms use approved fallback routes.
+- The earlier text saying “8 existing terms” is corrected to **10 existing assignments**.
+- The current 731-term map audit has 731/731 routes, 666 distinct active image paths, 65 repeated assignments, zero missing files and zero missing CORE paths. The older 637-distinct-path reconciliation is stale.
+- Twenty active map paths are absent from the exact-path master register. They all exist and are cached; this is a register reconciliation gap, not a broken-file count. Eleven are R32 batch-39 assets, eight are existing/33-queue paths, and one is `transport-arrangement.png`.
+- The current master register has 660 approved, 9 REWORK and 1 HOLD. Reconciliation with the legacy 194-row ledger yields **14 unique active REWORK files plus 1 separate HOLD**, not just the 9 master rows and not the old 29 count.
+- The 643 batch 13–38 images are all present in GitHub. Current QA classifies 570 as low-resolution references and 73 as visual candidates requiring technical validation; 379 exact paths appear in the master register (372 approved, 7 REWORK), while 264 do not.
+- The historical inventory contains 876 rows (IDs 1–876), not an authoritative 880-row list. It overlaps the current 731-term scope only partially. The 880 target remains unverified.
+- The earlier statement that the audit ZIP contains 158 PNGs is corrected: the ZIP contains four collage JPGs plus a contact sheet; the separate inventory CSV has 158 metadata rows (indices 000–157).
+- The 13-image ready and visual-QA packages are exact duplicates; the 32-staging ZIP contains 17 image files, not 32. The 13-image packages are included in those 17, not additive.
+- The 240 early-batch archive and corrected archive contain the same 240 image binaries; batch01 and batch05 ZIPs are subsets. Batches09–12 remain without a complete authoritative source set.
+- Runtime browser rendering and actual offline reopening have not yet been certified.
+
+See `docs/OEA-THREE-PASS-MASTER-IMAGE-AUDIT-2026-12-18.md` for the full three-pass findings, and `docs/OEA-731-TERM-THREE-PASS-ROUTE-AUDIT-2026-12-18.csv` / `docs/OEA-14-CURRENT-UNIQUE-REWORK-PLUS-HOLD-2026-12-18.csv` for row-level results.
