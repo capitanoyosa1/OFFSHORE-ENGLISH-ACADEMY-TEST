@@ -1128,6 +1128,17 @@
     "carbon copy recipient": "assets/approved_terms/echo-sounder-alarm-setting.png",
     "freight forwarder": "assets/approved_terms/navigation-light-configuration.png",
     "vendor lead time": "assets/generated_batches/OEA_batch31_25_separadas/email-attachment.png",
+    'commercial terms': 'assets/generated_batches/OEA_batch39_25_separadas/commercial-terms.jpg',
+    'incoterms': 'assets/generated_batches/OEA_batch39_25_separadas/incoterms.jpg',
+    'customs declaration': 'assets/generated_batches/OEA_batch39_25_separadas/customs-declaration.jpg',
+    'purchase requisition number': 'assets/generated_batches/OEA_batch39_25_separadas/purchase-requisition-number.jpg',
+    'supplier confirmation': 'assets/generated_batches/OEA_batch39_25_separadas/supplier-confirmation.jpg',
+    'warehouse collection': 'assets/generated_batches/OEA_batch39_25_separadas/warehouse-collection.jpg',
+    'delivery shortfall': 'assets/generated_batches/OEA_batch39_25_separadas/delivery-shortfall.jpg',
+    'urgent procurement': 'assets/generated_batches/OEA_batch39_25_separadas/urgent-procurement.jpg',
+    'vendor evaluation': 'assets/generated_batches/OEA_batch39_25_separadas/vendor-evaluation.jpg',
+    'portable megaphone': 'assets/generated_batches/OEA_batch39_25_separadas/portable-megaphone.jpg',
+    'tensioning lever': 'assets/generated_batches/OEA_batch39_25_separadas/tensioning-lever.jpg',
   });
 
   // All 417 approved batch visuals are illustrative vocabulary aids, not operational reference data.
