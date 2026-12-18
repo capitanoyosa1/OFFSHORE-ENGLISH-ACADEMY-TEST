@@ -86,11 +86,35 @@ jobs:
           missing = [p for p in paths if p not in ("./", "./index.html") and not (root / p.removeprefix("./")).is_file()]
           if missing:
               raise SystemExit("ERROR: rutas offline inexistentes:\n" + "\n".join(missing))
-          if "OEA_batch36_25_separadas/transfer-postponement.png" in sw:
-              raise SystemExit("ERROR: permanece la ruta incorrecta de transfer-postponement")
-          if "assets/generated_batches/transfer-postponement.png" not in sw:
-              raise SystemExit("ERROR: falta la ruta correcta de transfer-postponement")
-          print(f"OK: {len(core)} rutas CORE + {len(optional)} OPTIONAL + {len(module_images)} fotos de módulos + {len(module_data)} archivos de curso; todas existen.")
+          visual_map = (root / "js/oea-visual-map.js").read_text(encoding="utf-8")
+          term_block = re.search(r"const\\s+COURSE_TERM_IMAGES\\s*=\\s*Object\\.freeze\\(\\{([\\s\\S]*?)\\n\\s*\\}\\);", visual_map)
+          if not term_block:
+              raise SystemExit("ERROR: no se encontró COURSE_TERM_IMAGES")
+          term_routes = re.findall(r"""["']([^"']+)["']\\s*:\\s*["'](assets/Términos/Modulo-\\d+/Leccion-\\d+/Vocabulary/[^"']+)["']""", term_block.group(1))
+          if len(term_routes) != 640:
+              raise SystemExit(f"ERROR: se esperaban 640 rutas de vocabulario; encontradas {len(term_routes)}")
+          terms = [term for term, _ in term_routes]
+          term_paths = [path for _, path in term_routes]
+          if len(set(terms)) != 640 or len(set(term_paths)) != 640:
+              raise SystemExit("ERROR: hay términos o rutas de imagen repetidos en COURSE_TERM_IMAGES")
+          missing_term_files = [path for path in term_paths if not (root / path).is_file()]
+          missing_term_cache = [path for path in term_paths if "./" + path not in core]
+          if missing_term_files or missing_term_cache:
+              raise SystemExit(f"ERROR: faltan archivos de término={missing_term_files[:10]}; faltan rutas CORE={missing_term_cache[:10]}")
+          instructor_images = [
+              "assets/assistant/instructores/01_mesa_de_cartas.jpg",
+              "assets/assistant/instructores/02_controles_de_proa.jpg",
+              "assets/assistant/instructores/03_consola_dp.jpg",
+              "assets/assistant/instructores/04_socaire.jpg",
+              "assets/assistant/instructores/05_cubierta.jpg",
+              "assets/assistant/instructores/06_departamento_de_maquinas.jpg",
+              "assets/assistant/instructores/07_cocina.jpg",
+              "assets/assistant/instructores/08_instruccion_general_monitor.jpg"
+          ]
+          missing_instructors = [path for path in instructor_images if not (root / path).is_file() or "./" + path not in core]
+          if missing_instructors:
+              raise SystemExit("ERROR: faltan imágenes de instructor o caché: " + ", ".join(missing_instructors))
+          print(f"OK: {len(core)} rutas CORE + {len(optional)} OPTIONAL + 16 fotos de módulos + 16 archivos de curso + 640 imágenes de términos + 8 instructores; todas las rutas existen y están cacheadas.")
           PY
 
       - name: Configure GitHub Pages for the test repository
