@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-full-image-audit-r21-20261218";
+const CACHE = "oea-course-v4-full-image-audit-r22-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -364,6 +364,15 @@ const CORE = [
   "./assets/generated_batches/OEA_batch36_25_separadas/message-priority.png",
   "./assets/generated_batches/recovered-batches-35-38/35-message-correction.jpg",
   "./assets/generated_batches/OEA_batch26_25_separadas/manufacturers-maintenance-instruction.png",
+  // Additional approved visuals assigned to terms in audit pass 2.
+  "./assets/generated_batches/OEA_batch19_25_separadas/fairway-speed.png",
+  "./assets/generated_batches/OEA_batch22_25_separadas/crew-transfer-manifest.png",
+  "./assets/approved_terms/tag-line-handling.png",
+  "./assets/approved_terms/hydroacoustic-reference.png",
+  "./assets/generated_batches/OEA_batch37_25_separadas/drift-off-warning.png",
+  "./assets/generated_batches/OEA_batch31_25_separadas/ship-supply-delivery.png",
+  "./assets/generated_batches/OEA_batch38_18_separadas/lashing-plan.png",
+  "./assets/generated_batches/OEA_batch19_25_separadas/master-pilot-exchange.png",
 ];
   // Approved visual assets from batches 15–38 are routed by js/oea-visual-map.js.
   // They are intentionally cached on first successful online request by the fetch handler below,
