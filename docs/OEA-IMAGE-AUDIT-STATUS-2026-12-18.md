@@ -19,9 +19,9 @@ The current master register contains 625 rows:
 | Disposition | Rows |
 |---|---:|
 | APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION | **621** |
-| REWORK_PENDING | **3** |
+| REWORK_PENDING | **23** |
 | HOLD_OWNER_CONFIRMATION | **1** |
-| **Total** | **625** |
+| **Total** | **645** |
 
 The three reopened approved-register assets are:
 - `squat-effect.png` — permanently embedded Spanish title/explanation; replace with English-only artwork.
@@ -73,7 +73,7 @@ The 9 active batch 34 items are: bridge-watch-handover-checklist, distress-call,
 2. Batch 32–33 review distinguished source files from approved high-resolution derivatives. Two source rows were marked SUPERSEDED_BY_APPROVED_DERIVATIVE; six other concepts remain active REWORK.
 3. Batch 30–31 review found six active batch 30 REWORK items and two batch 31 REWORK items. Competency matrix is covered by a separate approved derivative. Professional reference is held because of personal information in the derivative.
 4. Batch 18–19 and 25–26 review found one superseded source and six active REWORK items. The squat-effect, service-due-date and rest-hour-record derivatives were reopened because they violate the English-only/default-language and clean-course-art requirements.
-5. The four held image routes (`squat effect`, `service due date`, `rest hour record`, `professional reference`) were removed from `js/oea-visual-map.js` and from service-worker CORE. The cache name was advanced to `oea-course-v4-full-image-audit-r11-20261218`.
+5. The six course routes `service due date`, `rest hour record`, `crew rank`, `rudder angle indicator`, `engine telegraph` and `wheelhouse` were removed from `js/oea-visual-map.js`; the corresponding files were removed from service-worker CORE. The cache name is now `oea-course-v4-full-image-audit-r27-20261218`.
 6. The broad 35–38 visual-review tally was corrected: the 30 recovered JPG derivatives (8 + 8 + 6 + 8) are in the master approved register and exact visual map. `closed-loop-communication` is approved and integrated; it is not an active REWORK item.
 
 ## Course coverage and 880 target
@@ -355,3 +355,10 @@ A ZIP package containing three standalone visual candidates (Emergency Call Sign
 ## Batch 36 package second-pass QA
 
 The three PNGs inside the handoff ZIP were reopened individually. Emergency Contact List and Readiness Declaration meet their candidate-level visual safeguards and can proceed to repository-ingestion review. Emergency Call Sign is a correct-topic draft but still lacks a displayed sample call-sign value and an explicit `SAMPLE — NOT FOR OPERATIONAL USE` footer; it is not ready for approval. None of the three has been integrated into the TEST repository tree; the archive is a Library handoff only. Detailed item review: `docs/OEA-20-UNAPPROVED-CANDIDATES-VISUAL-REVIEW-2026-12-18.md` (commit `9364dbc5e204bae4ff85ae8af8891753029ff23a`).
+
+
+## Current course-term reconciliation — 2026-12-18 (r27)
+
+The latest item-level reconciliation covers all 731 unique terms in the 16 current course-data files (640 lesson terms plus 91 glossary terms): **577 approved working routes**, **154 terms without a current approved map key**, **0 broken paths**, and **0 mapped routes using an unapproved/HOLD/REWORK image**. All 577 assigned paths exist and are included in service-worker CORE. The itemized record is `docs/OEA-TERM-IMAGE-RECONCILIATION-2026-12-18.csv` and its summary is `docs/OEA-TERM-IMAGE-RECONCILIATION-2026-12-18.md`.
+
+The prior item-level CSV omitted 83 map declarations already present in the source map. Six ineligible routes were then removed: four assets not listed in the approval register and the two reopened REWORK images (`service-due-date.png`, `rest-hour-record.png`). No image binary was deleted or overwritten. The 154 unresolved terms are the remaining queue for careful assignment from unused approved assets or new artwork. Static verification only; browser rendering and real offline reopening remain pending.
