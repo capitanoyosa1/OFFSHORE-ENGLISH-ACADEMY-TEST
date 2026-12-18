@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-full-image-audit-r11-20261218";
+const CACHE = "oea-course-v4-full-image-audit-r12-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -250,6 +250,30 @@ const CORE = [
   "./assets/terms/entering-port-avery-island.jpg",
   "./assets/terms/alongside-fast-hauler-fast-tiger.jpg",
   ...MODULE_IMAGES, ...MODULES
+  // Approved replacements for 22 formerly missing SVG term routes.
+  "./assets/generated_batches/OEA_batch24_25_separadas/epirb-battery.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch24_25_separadas/sart-battery.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch27_25_separadas/could-you-speak-more-slowly.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch27_25_separadas/what-do-you-mean-by.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch28_25_separadas/how-was-your-watch.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch28_25_separadas/no-rush.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch28_25_separadas/i-appreciate-your-help.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch28_25_separadas/could-you-do-me-a-favour.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch28_25_separadas/that-works-for-me.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch28_25_separadas/would-you-mind.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch28_25_separadas/let-me-get-back-to-you.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch28_25_separadas/as-far-as-i-know.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch28_25_separadas/i-see-what-you-mean.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch28_25_separadas/have-a-safe-watch.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch30_25_separadas/vhf-radio.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch31_25_separadas/estimated-time-of-arrival.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch31_25_separadas/estimated-time-of-departure.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch35_25_separadas/mayday-signal.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch35_25_separadas/pan-pan-signal.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch35_25_separadas/securite-message.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch38_18_separadas/gnss-input.png", // approved visual-map route
+  "./assets/generated_batches/OEA_batch38_18_separadas/dp-console.png", // approved visual-map route
+
 ];
   // Approved visual assets from batches 15–38 are routed by js/oea-visual-map.js.
   // They are intentionally cached on first successful online request by the fetch handler below,
