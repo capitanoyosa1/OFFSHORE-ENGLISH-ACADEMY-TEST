@@ -463,3 +463,19 @@ Published the full audit in `docs/OEA-INTEGRAL-IMAGE-AUDIT-2026-12-18.md`.
 - Added `docs/OEA-IMAGE-DUPLICATE-BLOB-REGISTER-2026-12-18.csv` and `docs/OEA-MARITIME-IMAGE-MANIFEST-RECONCILIATION-2026-12-18.csv`.
 
 The inventory and static route/cache reconciliation are complete for the data currently available in this branch. The full 880-image certification remains OPEN pending recovery of the authoritative source inventory, individual disposition of the 20 REWORK and one HOLD, technical review of the 73 candidates, and real browser/offline verification. Production `main` remains untouched.
+
+
+## Individual review of the 20 REWORK items — 2026-12-18
+
+All 20 PNGs were opened individually. Each is a low-resolution contact-sheet crop (~300×200 px), so none is promoted to an approved master. The 20 rows in the master register now contain an individual replacement brief and explicit reason for retaining REWORK. A separate review file documents the visual finding and replacement requirement for each term: `docs/OEA-20-REWORK-INDIVIDUAL-VISUAL-REVIEW-2026-12-18.md`.
+
+Specific content corrections captured in the briefs include: clipped Message Acknowledgement heading; misspelled “CRANG” on Crane Slew Limit; generic/non-emergency scene for Emergency Response Party; clipped Pollution Response Plan text; Pilot Card composition needing pilot-specific manoeuvring data; Critical Message Format needing fictional/masked data; Emergency Call Sign needing a non-operational example; Emergency Contact List needing blank/masked phone numbers.
+
+- Individual visual reviews: 20/20.
+- Promoted to approved: 0.
+- REWORK retained with individual replacement briefs: 20.
+- HOLD Professional Reference: unchanged and separate.
+- Original files deleted: 0.
+- Course map changed: no; these low-resolution candidates are not mapped as new approved masters.
+
+The 20 replacement assets still need to be generated as independent high-resolution files, uploaded, visually reviewed, and then integrated into the map and offline cache. The 20 REWORK items are **not yet resolved**.
