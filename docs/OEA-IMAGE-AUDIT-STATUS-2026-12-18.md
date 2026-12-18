@@ -350,3 +350,8 @@ This candidate has not yet been uploaded to the repository or integrated. All ba
 ## Batch 36 candidate handoff package
 
 A ZIP package containing three standalone visual candidates (Emergency Call Sign, Emergency Contact List, Readiness Declaration) was assembled and integrity-checked: `OEA_BATCH36_REWORK_CANDIDATES_2026-12-18.zip` (5,804,346 bytes). It was saved to the user's Library under `/OFFSHORE ENGLISH ACADEMY/REWORK/`. This is a review handoff only: no candidate is counted as approved or integrated. Binary upload to the TEST Git branch and repository-side verification remain outstanding; source dispositions, visual map, and offline CORE remain unchanged.
+
+
+## Batch 36 package second-pass QA
+
+The three PNGs inside the handoff ZIP were reopened individually. Emergency Contact List and Readiness Declaration meet their candidate-level visual safeguards and can proceed to repository-ingestion review. Emergency Call Sign is a correct-topic draft but still lacks a displayed sample call-sign value and an explicit `SAMPLE — NOT FOR OPERATIONAL USE` footer; it is not ready for approval. None of the three has been integrated into the TEST repository tree; the archive is a Library handoff only. Detailed item review: `docs/OEA-20-UNAPPROVED-CANDIDATES-VISUAL-REVIEW-2026-12-18.md` (commit `9364dbc5e204bae4ff85ae8af8891753029ff23a`).
