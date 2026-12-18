@@ -174,3 +174,12 @@ Los otros cuatro candidatos de tanda 36 permanecen HOLD: `critical-message-forma
 - De las 32 con candidato, **27** siguen explícitamente `REWORK_PENDING` en el ledger de 194; los otros **5** permanecen HOLD fuera de ese ledger.
 
 El registro maestro queda en **613 rutas aprobadas únicas**. Las dos aprobaciones nuevas son didácticas únicamente. Renderizado real y reapertura offline siguen pendientes de prueba en navegador/dispositivo.
+
+
+## Addendum — cobertura exacta de vocabulario de los 16 módulos (17 dic 2026)
+
+Se volvieron a leer los 16 archivos `course-data1.js` a `course-data16.js` y se contrastaron los 640 términos únicos con las claves explícitas del mapa visual. Con el análisis reproducible de las claves literales del mapa se obtuvieron **438 términos con clave exacta** y **202 términos sin clave exacta**. El conteo anterior de 200 queda supersedido por esta nueva extracción; no se ocultó ni se compensó la diferencia.
+
+Se creó `docs/OEA-COURSE-TERMS-202-NO-EXACT-MAP-REVIEW-2026-12-17.csv`, con módulo, lección, término y la clave existente más parecida solo como pista de revisión. **Ninguna coincidencia aproximada se asignó automáticamente**: términos relacionados como “crew complement” y “crew”, o “vessel call sign” y “emergency call sign”, no son equivalentes exactos para el enrutamiento didáctico.
+
+Los 202 términos requieren decisión semántica y visual individual; no se deben rellenar con imágenes genéricas solo para elevar la cobertura. El registro maestro contiene ahora **613 rutas aprobadas únicas**, tras las dos aprobaciones visuales adicionales de la tanda 36.
