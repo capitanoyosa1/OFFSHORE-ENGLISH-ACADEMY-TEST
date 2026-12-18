@@ -207,3 +207,10 @@ No se aprobaron los candidatos que muestran recortes que afectan títulos o cont
 - En el ledger normalizado de 194, 11 filas adicionales pasaron de REWORK a aprobación visual; en el estado postintegración quedan 160 aprobadas, 13 integradas con runtime pendiente y 21 REWORK pendientes.
 
 Las aprobaciones son únicamente didácticas. No se ha validado la exactitud operacional de los documentos, datos de ejemplo o configuraciones representadas. La prueba de renderizado real y de reapertura offline continúa pendiente.
+
+
+## Addendum — verificación cruzada de términos mapeados (17 dic 2026)
+
+La comparación final de los 640 términos únicos con las claves del mapa, aplicando la normalización y el comportamiento de claves repetidas del código, confirma **438 términos con clave exacta** y **202 sin clave exacta**. De los 438 mapeados, las rutas físicas existen para todos: **434 apuntan a rutas incluidas en el registro de aprobaciones** y **4 apuntan a fotografías de apoyo existentes pero aún no incluidas en el registro** (`crew-rank-officers.jpg`, `helm-order-merchant-freighter.jpg`, `rudder-angle-indicator-passenger-ship.jpg`, `engine-telegraph-photo.jpg`). Estas cuatro no se elevaron a aprobación sin revisión visual individual.
+
+Por tanto, no hay rutas físicas rotas entre los 438 términos con clave exacta en esta extracción; el déficit principal de cobertura exacta sigue siendo los 202 términos sin clave, más las cuatro rutas de apoyo pendientes de aprobación formal. El CSV de 202 términos conserva las claves parecidas solo como pistas, sin asignaciones automáticas.
