@@ -84,7 +84,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 2,6,lesson,damaged insulation,damaged insulation,assets/generated_batches/OEA_batch30_25_separadas/equipment-defect.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 2,6,lesson,oil-contaminated deck,oil-contaminated deck,assets/approved_terms/oil-containment-barrier.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 2,6,lesson,restricted access,restricted access,assets/approved_terms/restricted-deck-access.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
-2,6,lesson,deficient lighting,,,,,,,NO_MAP_KEY
+2,6,lesson,deficient lighting,deficient lighting,assets/approved_terms/emergency-lighting.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 2,7,lesson,task allocation,task allocation,assets/generated_batches/OEA_batch19_25_separadas/bridge-resource-allocation.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 2,7,lesson,work sequence,work sequence,assets/approved_terms/loading-sequence-revision.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 2,7,lesson,radio check,radio check,assets/generated_batches/OEA_batch36_25_separadas/radio-watch.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
@@ -151,7 +151,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 3,8,lesson,transfer checklist,transfer checklist,assets/generated_batches/OEA_batch21_25_separadas/bulk-transfer-checklist.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,8,lesson,cargo receipt,cargo receipt,assets/generated_batches/OEA_batch21_25_separadas/cargo-transfer-log.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,glossary,glossary,installation control room,,,,,,,NO_MAP_KEY
-3,glossary,glossary,cargo manifest discrepancy,,,,,,,NO_MAP_KEY
+3,glossary,glossary,cargo manifest discrepancy,cargo manifest discrepancy,assets/approved_terms/cargo-delivery-discrepancy.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,glossary,glossary,transfer authorisation,transfer authorisation,assets/generated_batches/OEA_batch23_25_separadas/passenger-transfer-certificate.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,glossary,glossary,approach briefing,approach briefing,assets/generated_batches/OEA_batch23_25_separadas/transfer-approach-briefing.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 3,glossary,glossary,environmental exclusion zone,environmental exclusion zone,assets/generated_batches/OEA_batch33_25_separadas/lifting-exclusion-zone.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
@@ -209,7 +209,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 4,glossary,glossary,working pressure range,working pressure range,assets/generated_batches/OEA_batch21_25_separadas/cargo-hose-pressure-rating.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 4,glossary,glossary,component identification plate,,,,,,,NO_MAP_KEY
 4,glossary,glossary,contamination control,contamination control,assets/generated_batches/OEA_batch33_25_separadas/pollution-prevention-equipment.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
-4,glossary,glossary,hose assembly certificate,,,,,,,NO_MAP_KEY
+4,glossary,glossary,hose assembly certificate,hose assembly certificate,assets/approved_terms/hose-pressure-certificate.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 4,glossary,glossary,flushing procedure,flushing procedure,assets/approved_terms/hose-drain-procedure.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 4,glossary,glossary,mechanical alignment,,,,,,,NO_MAP_KEY
 4,glossary,glossary,seal contact surface,,,,,,,NO_MAP_KEY
@@ -260,7 +260,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 5,8,lesson,consignment tracking,consignment tracking,assets/generated_batches/OEA_batch31_25_separadas/offshore-logistics.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 5,8,lesson,vendor lead time,,,,,,,NO_MAP_KEY
 5,8,lesson,technical submittal,technical submittal,assets/approved_terms/technical-submittal.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
-5,glossary,glossary,requisition approval,,,,,,,NO_MAP_KEY
+5,glossary,glossary,requisition approval,requisition approval,assets/generated_batches/OEA_batch31_25_separadas/shore-office-approval.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 5,glossary,glossary,supplier performance review,supplier performance review,assets/generated_batches/OEA_batch29_25_separadas/performance-review.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 5,glossary,glossary,goods received report,,,,,,,NO_MAP_KEY
 5,glossary,glossary,commercial terms,,,,,,,NO_MAP_KEY
