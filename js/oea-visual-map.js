@@ -1903,6 +1903,14 @@
     try { spoken = decodeURIComponent(button.dataset.speak || ''); } catch (_) { spoken = button.dataset.speak || ''; }
     const context = activeContext(button, spoken);
     window.oeaVisualContext = context;
+    // Preload the exact approved image as soon as Listen is tapped, before speech starts.
+    const imageSrc = context.kind === 'term' ? context.src : context.sceneSrc;
+    if (imageSrc) {
+      const preload = new Image();
+      preload.decoding = 'async';
+      preload.src = imageSrc;
+      window.oeaVisualPreload = preload;
+    }
     window.oeaTermPlayback = context.kind === 'term';
   }, true);
 
