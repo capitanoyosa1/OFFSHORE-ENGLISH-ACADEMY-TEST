@@ -382,3 +382,8 @@ Four additional pending terms were assigned unused, approved images: deficient l
 
 
 The r28 GitHub Pages preview workflow (run `50300711026`, run number 879) completed successfully. JavaScript validation, Pages configuration, upload and publication all succeeded. Preview URL: https://capitanoyosa1.github.io/OFFSHORE-ENGLISH-ACADEMY-TEST/ . Browser-level visual and offline-reopen checks remain outstanding.
+
+
+## Assignment pass r29 — 2026-12-18
+
+Thirteen pending terms received distinct, previously unused approved images: standby position, defective repeater, course alteration, steering mode selector, wave period, hose handling team, test bench, lockout device, shore-base inventory, tool inspection register, broadcast intelligibility, announcement repeat interval and sound signal interval. All 13 files were already in service-worker CORE, so the offline cache list did not need expansion. Totals: **619/731 assigned**, **112 without an approved map key**, **0 broken paths**, **0 active unapproved routes**, **525 unique image paths**, and **94 repeated uses**. Static validation and browser/offline verification are separate; no browser visual check is claimed.
