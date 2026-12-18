@@ -300,3 +300,10 @@ A triptych draft containing a Crew Appraisal panel was rejected for integration 
 A dedicated single-topic `CREW APPRAISAL` illustration was generated: an officer conducting an appraisal discussion with a crew member, with five complete criteria (Safety, Teamwork, Competence, Reliability, Development). It is English-only, fully framed, and uses the merchant-marine shipboard office setting. It remains a candidate pending repository binary upload and verification; no approval, map, or offline-cache changes were made. The review log was updated in commit `04d0e6eef65da7dd273fc91daf514d63d4f1e980`.
 
 The separate `LEADERSHIP STYLE` standalone candidate remains pending repository ingestion. The three-panel combined draft is not accepted as a term asset. Original files and dispositions remain unchanged.
+
+
+## Batch 30 candidate selection and six-image handoff — 2026-12-18
+
+A standalone Command Philosophy candidate was selected after full-size visual comparison. It clearly presents Safety First, Teamwork Always, Operational Excellence, and Respect & Integrity without the foreground obstruction seen in the alternate draft. The standalone Leadership Style and Crew Appraisal candidates remain pending repository ingestion. The combined triptych remains rejected as a single-term image.
+
+A six-candidate handoff package was created locally at `/mnt/data/OEA_REWORK_PACK_V2.zip`, including Crane Slew Limit, Inspection Close-Out, Inspection Due List, Leadership Style, Crew Appraisal, and Command Philosophy. The package is not evidence of repository integration. No binary was committed, reopened, or verified from GitHub; no candidate is promoted, mapped, or cached. Original sources and all existing register dispositions remain unchanged. Detailed review updated in commit `89f085e6498848c74d8f758defab069e67ce038e`.
