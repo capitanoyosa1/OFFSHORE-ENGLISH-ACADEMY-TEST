@@ -29,7 +29,7 @@ The following routes were removed from the map and from service-worker CORE:
 
 ## Approved asset use and duplicates
 
-The 577 approved term routes use 484 unique image paths. There are 93 additional term uses across 80 repeated-path groups; these existing repetitions require semantic review and were not increased in this reconciliation. The approved register contains 621 approved paths; 137 approved paths are not currently used by the 731 current term records.
+The 593 approved term routes use 501 unique image paths. There are 92 additional term uses across 80 repeated-path groups; the latest pass did not add repeated paths. The approved register contains 621 approved paths; 120 approved paths are not currently used by the 731 current term records.
 
 ## Protection and limitations
 
@@ -43,4 +43,4 @@ The 577 approved term routes use 484 unique image paths. There are 93 additional
 
 ## Next action
 
-Continue with the 154 terms lacking an approved map key. Use only clearly representative, unused approved assets; do not force semantic substitutions or reuse an image already assigned to another term. Keep unresolved terms pending new artwork or explicit rework.
+Continue with the 138 terms lacking an approved map key. Use only clearly representative, unused approved assets; do not force semantic substitutions or reuse an image already assigned to another term. Keep unresolved terms pending new artwork or explicit rework.
