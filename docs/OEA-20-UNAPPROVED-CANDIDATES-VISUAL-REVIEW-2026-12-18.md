@@ -178,3 +178,14 @@ The following exact generated files were assembled into a standalone review pack
 Package: `OEA_BATCH36_REWORK_CANDIDATES_2026-12-18.zip` (5,804,346 bytes). ZIP integrity check passed. The archive was saved to the user's Library at `/OFFSHORE ENGLISH ACADEMY/REWORK/OEA_BATCH36_REWORK_CANDIDATES_2026-12-18.zip`.
 
 The package is a handoff/review deliverable, not a repository integration. All three candidates remain pending exact binary upload to the TEST branch, repository-side reopen/visual verification, and master-register reconciliation. The original source files remain unchanged and REWORK_PENDING. No visual-map or service-worker changes were made.
+
+
+## Batch 36 — package contents re-opened and checked individually
+
+The exact three PNGs inside `OEA_BATCH36_REWORK_CANDIDATES_2026-12-18.zip` were reopened from the assembled package for a stricter second-pass check:
+
+- `emergency-contact-list-candidate.png`: topic and six categories are clear; every contact value is a non-dialable placeholder and the warning `TRAINING EXAMPLE — NOT FOR OPERATIONAL USE` is prominent. Candidate may proceed to final repository-ingestion review.
+- `readiness-declaration-candidate.png`: all five checkboxes are empty, status is `UNDER REVIEW`, and `SAMPLE — NOT FOR OPERATIONAL USE` is prominent. No signature or READY/clearance stamp. Candidate may proceed to final repository-ingestion review.
+- `emergency-call-sign-candidate.png`: the radio-transmission topic is correct and `SAMPLE VESSEL` is used, but the graphic does not actually display a sample call-sign value and lacks the explicit `SAMPLE — NOT FOR OPERATIONAL USE` footer. Retain as a useful draft, but require one final refinement before approval.
+
+Thus the ZIP is valid as a handoff archive, but it is **not** a fully approved three-image set. No candidate has been uploaded to the TEST Git tree, added to approved_terms, visual map, or offline CORE. All original sources remain unchanged and REWORK_PENDING.
