@@ -9,6 +9,19 @@
   // Exact vocabulary visuals: original offline diagrams, not generic scene substitutes.
   // Add mappings only when the visual directly teaches the named term.
   const TERM_IMAGES = Object.freeze({
+    'standby position': 'assets/generated_batches/OEA_batch24_25_separadas/transfer-station-keeping.png',
+    'defective repeater': 'assets/generated_batches/OEA_batch30_25_separadas/equipment-fault.png',
+    'course alteration': 'assets/generated_batches/OEA_batch34_25_separadas/wheel-over-calculation.png',
+    'steering mode selector': 'assets/generated_batches/OEA_batch18_25_separadas/dp-operating-mode.png',
+    'wave period': 'assets/generated_batches/OEA_batch30_25_separadas/sea-state.png',
+    'hose handling team': 'assets/generated_batches/OEA_batch30_25_separadas/transfer-hose-disconnection.png',
+    'test bench': 'assets/generated_batches/OEA_batch31_25_separadas/marine-workshop.png',
+    'lockout device': 'assets/generated_batches/OEA_batch31_25_separadas/equipment-isolation.png',
+    'shore-base inventory': 'assets/approved_terms/safety-equipment-inventory.png',
+    'tool inspection register': 'assets/generated_batches/OEA_batch33_25_separadas/lifting-gear-inspection-colour-code.png',
+    'broadcast intelligibility': 'assets/generated_batches/OEA_batch32_25_separadas/vessel-public-address-system.png',
+    'announcement repeat interval': 'assets/generated_batches/OEA_batch32_25_separadas/repeat-instruction.png',
+    'sound signal interval': 'assets/generated_batches/OEA_batch32_25_separadas/attention-signal.png',
     'deficient lighting': 'assets/approved_terms/emergency-lighting.png',
     'hose assembly certificate': 'assets/approved_terms/hose-pressure-certificate.png',
     'cargo manifest discrepancy': 'assets/approved_terms/cargo-delivery-discrepancy.png',
