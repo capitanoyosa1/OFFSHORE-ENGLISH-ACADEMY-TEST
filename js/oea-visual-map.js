@@ -9,8 +9,6 @@
   // Exact vocabulary visuals: original offline diagrams, not generic scene substitutes.
   // Add mappings only when the visual directly teaches the named term.
   const TERM_IMAGES = Object.freeze({
-    'service due date': 'assets/approved_terms/service-due-date.png',
-    'rest hour record': 'assets/approved_terms/rest-hour-record.png',
   
     'navigation light configuration': 'assets/approved_terms/navigation-light-configuration.png',
     'echo sounder alarm setting': 'assets/approved_terms/echo-sounder-alarm-setting.png',
@@ -22,7 +20,6 @@
     'thruster response time': 'assets/approved_terms/thruster-response-time.png',
     'emergency generator': 'assets/approved_terms/emergency-generator.png',
     'watch': 'assets/generated_batches/OEA_batch36_25_separadas/radio-watch.png',
-    'wheelhouse': 'assets/terms/watch-merchant-bridge.jpg',
     'handover': 'assets/generated_batches/OEA_batch34_25_separadas/command-handover.png',
     'logbook': 'assets/generated_batches/OEA_batch36_25_separadas/communication-log.png',
     'briefing': "assets/approved_terms/passenger-briefing.png",
@@ -42,7 +39,6 @@
     'maneuvering': 'assets/terms/maneuvering-c-rambler.jpg',
     'entering port': 'assets/terms/entering-port-avery-island.jpg',
     'alongside': 'assets/terms/alongside-fast-hauler-fast-tiger.jpg',
-    'crew rank': 'assets/terms/crew-rank-officers.jpg',
     'crew': 'assets/generated_batches/OEA_batch34_25_separadas/crew-retention.png',
     'task': "assets/generated_batches/OEA_batch25_25_separadas/overdue-task.png",
     'assign': 'assets/terms/assign.svg',
@@ -65,8 +61,6 @@
     'cargo transfer': "assets/generated_batches/OEA_batch21_25_separadas/cargo-transfer-log.png",
     'defect notification': 'assets/approved_terms/deficiency-notice.png',
     'helm order': "assets/generated_batches/OEA_batch19_25_separadas/wheel-order.png",
-    'rudder angle indicator': 'assets/terms/rudder-angle-indicator-passenger-ship.jpg',
-    'engine telegraph': 'assets/terms/engine-telegraph-photo.jpg',
     'technician service report': 'assets/approved_terms/service-provider-report.png',
     'supporting documentation': 'assets/approved_terms/cargo-documentation-pack.png',
     'delivery discrepancy': 'assets/approved_terms/cargo-delivery-discrepancy.png',
