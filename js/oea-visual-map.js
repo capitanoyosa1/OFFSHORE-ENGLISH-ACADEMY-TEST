@@ -1048,6 +1048,13 @@
     'squat effect': 'assets/approved_terms/squat-effect.png',
     'thruster response time': 'assets/approved_terms/thruster-response-time.png',
 
+    // Normalized course-term aliases for approved PNGs whose spelling differs by hyphenation.
+    'squat effect': 'assets/approved_terms/squat-effect.png',
+    'service due date': 'assets/approved_terms/service-due-date.png',
+    'competency matrix': 'assets/approved_terms/competency-matrix.png',
+    'distress call': 'assets/approved_terms/distress-call.png',
+    'safety message': 'assets/approved_terms/safety-message.png',
+
   });
 
 
