@@ -6,22 +6,22 @@ const CACHE = "oea-course-v4-full-image-audit-r46-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
-  "./assets/module-photos/01_bridge-communication.jpg",
-  "./assets/module-photos/02_navigation-watch.jpg",
-  "./assets/module-photos/03_safety-briefing.jpg",
-  "./assets/module-photos/04_deck-inspection.jpg",
-  "./assets/module-photos/05_cargo-operations.jpg",
-  "./assets/module-photos/06_firefighting.jpg",
-  "./assets/module-photos/07_engine-room.jpg",
-  "./assets/module-photos/08_medical-emergency.jpg",
-  "./assets/module-photos/09_offshore-vessel.jpg",
-  "./assets/module-photos/10_radar-ecdis.jpg",
-  "./assets/module-photos/11_deck-securing.jpg",
-  "./assets/module-photos/12_platform-operations.jpg",
-  "./assets/module-photos/13_team-leadership.jpg",
-  "./assets/module-photos/14_lifesaving-equipment.jpg",
-  "./assets/module-photos/15_engine-department.jpg",
-  "./assets/module-photos/16_master-interview.jpg"
+  "./assets/modulos/Modulo-01/bridge-communication.jpg",
+  "./assets/modulos/Modulo-02/navigation-watch.jpg",
+  "./assets/modulos/Modulo-03/safety-briefing.jpg",
+  "./assets/modulos/Modulo-04/deck-inspection.jpg",
+  "./assets/modulos/Modulo-05/cargo-operations.jpg",
+  "./assets/modulos/Modulo-06/firefighting.jpg",
+  "./assets/modulos/Modulo-07/engine-room.jpg",
+  "./assets/modulos/Modulo-08/medical-emergency.jpg",
+  "./assets/modulos/Modulo-09/offshore-vessel.jpg",
+  "./assets/modulos/Modulo-10/radar-ecdis.jpg",
+  "./assets/modulos/Modulo-11/deck-securing.jpg",
+  "./assets/modulos/Modulo-12/platform-operations.jpg",
+  "./assets/modulos/Modulo-13/team-leadership.jpg",
+  "./assets/modulos/Modulo-14/lifesaving-equipment.jpg",
+  "./assets/modulos/Modulo-15/engine-department.jpg",
+  "./assets/modulos/Modulo-16/master-interview.jpg"
 ];
 const CORE = [
   // r44: two exact approved lesson illustrations.
@@ -170,7 +170,7 @@ const CORE = [
   "./assets/approved_terms/severity-rating.png",
   "./assets/approved_terms/maintenance-deferral.png",
   "./assets/approved_terms/risk-assessment-matrix.png",
-  "./", "./index.html", "./manifest.webmanifest", "./assets/cover-ship.jpg",
+  "./", "./index.html", "./manifest.webmanifest", "./assets/portada/cover-ship.jpg",
   "./assets/icon-192.png", "./assets/icon-512.png",
   // Special aliases for rescued images also precached for offline use.
   "./assets/approved_terms/backload-segregation.png",
