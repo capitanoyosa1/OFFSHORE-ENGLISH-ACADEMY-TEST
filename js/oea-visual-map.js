@@ -32,8 +32,8 @@
     'broadcast intelligibility': 'assets/generated_batches/OEA_batch32_25_separadas/vessel-public-address-system.png',
     'announcement repeat interval': 'assets/generated_batches/OEA_batch32_25_separadas/repeat-instruction.png',
     'sound signal interval': 'assets/generated_batches/OEA_batch32_25_separadas/attention-signal.png',
-    'deficient lighting': 'assets/approved_terms/emergency-lighting.png',
-    'hose assembly certificate': 'assets/approved_terms/hose-pressure-certificate.png',
+    'deficient lighting': 'assets/generated_batches/OEA_batch24_25_separadas/emergency-lighting.png',
+    'hose assembly certificate': 'assets/generated_batches/OEA_batch21_25_separadas/hose-pressure-certificate.png',
     'cargo manifest discrepancy': 'assets/approved_terms/cargo-delivery-discrepancy.png',
     'requisition approval': 'assets/generated_batches/OEA_batch31_25_separadas/shore-office-approval.png',
   
