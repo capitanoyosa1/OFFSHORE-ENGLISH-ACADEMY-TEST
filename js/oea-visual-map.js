@@ -1859,9 +1859,10 @@
       return { kind:'term', term:spoken, src:moduleIndex >= 1 && moduleIndex <= 6 ? moduleGlossaryImage(moduleIndex, spoken) : termImage(spoken) };
     }
     if (button.closest('.term-audio')) return { kind:'term', term:spoken, src:termImage(spoken) };
-    const moduleIndex = Number(window.mi ?? window.oeaModuleIndex ?? 0);
-    const lessonIndex = Number(window.li ?? window.oeaLessonIndex ?? 0);
-    const lesson = window.COURSE_MODULES?.[moduleIndex]?.lessons?.[lessonIndex] || null;
+    const moduleIndex = typeof mi === 'number' ? mi : 0;
+    const lessonIndex = typeof li === 'number' ? li : 0;
+    const modules = typeof COURSE_MODULES !== 'undefined' ? COURSE_MODULES : [];
+    const lesson = modules[moduleIndex]?.lessons?.[lessonIndex] || null;
     const lessonContent = lesson?.content || {};
     const lessonArea = [
       document.getElementById('lessonModule')?.textContent || '',
