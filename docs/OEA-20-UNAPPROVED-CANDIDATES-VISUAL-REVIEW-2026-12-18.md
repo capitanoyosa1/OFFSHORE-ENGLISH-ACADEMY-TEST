@@ -94,3 +94,17 @@ A new standalone `CRITICAL MESSAGE FORMAT` teaching illustration was generated a
 Working candidate: `/mnt/data/wide_crisp_colorful_illustrated_poster_style_sce.png` (1536 × 1024).
 
 This is a generated candidate only. It has not been uploaded to TEST, re-opened from GitHub, approved, mapped, or cached. Original batch 36 source remains unchanged and `REWORK_PENDING`.
+
+
+## Batch 36 derivative-generation quality gate — 2026-12-18
+
+During the next correction attempt, several generated drafts repeatedly returned the **Critical Message Format** topic even though the intended targets were Emergency Call Sign and Emergency Contact List. These are topic mismatches and are rejected; they must not be renamed or repurposed as replacements for the requested terms.
+
+The only candidate that may be considered for the Critical Message Format concept is the explicitly labeled sample/training board. It is still pending visual comparison, repository upload, and verification. No candidate has been integrated.
+
+The remaining batch 36 work is still:
+- Emergency Call Sign — must visually teach the spoken vessel call sign/radio identification, using a clearly fictional `SAMPLE VESSEL` and `SAMPLE CALL SIGN`.
+- Emergency Contact List — must show contact categories with non-dialable placeholders such as `NOT FOR USE`, never realistic phone numbers.
+- Readiness Declaration — must be a classroom-only review example with a prominent `SAMPLE — NOT FOR OPERATIONAL USE` warning and no operational authorization language.
+
+All four source files remain unchanged and `REWORK_PENDING`.
