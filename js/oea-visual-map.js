@@ -1792,9 +1792,9 @@
 
   const MODULE_VOCABULARY_OVERRIDES = Object.freeze({
     // Module 1 principal vocabulary: individually reviewed, distinct maritime visuals.
-    "watch": "assets/Términos/Modulo-14/Leccion-01/Vocabulary/watch-rotation.png",
-    "handover": "assets/Términos/Modulo-12/Leccion-05/Vocabulary/personnel-handover.png",
-    "logbook": "assets/Términos/Modulo-01/Vocabulary-principal/bridge-to-bridge-communication.jpg",
+    "watch": "assets/Términos/Modulo-01/Vocabulary-principal/watch.png",
+    "handover": "assets/Términos/Modulo-01/Vocabulary-principal/handover.png",
+    "logbook": "assets/Términos/Modulo-01/Vocabulary-principal/logbook.png",
     "briefing": "assets/Términos/Modulo-02/Leccion-01/Vocabulary/task-briefing.png",
     "update": "assets/Términos/Modulo-07/Leccion-08/Vocabulary/situation-update.png",
     "permission": "assets/Términos/Modulo-01/Leccion-04/Vocabulary/authorization-status.png",
