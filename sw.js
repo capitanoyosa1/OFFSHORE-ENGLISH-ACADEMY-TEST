@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-term-listen-640-module-vocabulary-routing-r51-20261218";
+const CACHE = "oea-course-v4-term-listen-640-module-vocabulary-routing-r52-m1-vocabulary-images-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -23,7 +23,11 @@ const MODULE_IMAGES = [
   "./assets/modulos/Modulo-15/15_engine-department.jpg",
   "./assets/modulos/Modulo-16/16_master-interview.jpg"
 ];
-const CORE = [  // r44: two exact approved lesson illustrations.
+const CORE = [
+  // Module 1 principal vocabulary: all 15 assigned images available offline.
+  "./assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-lotes/OEA_batch31_25_separadas/daily-vessel-report.png",
+  "./assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-escenas/underway-fast-giant.jpg",
+  // r44: two exact approved lesson illustrations.
   // r43: approved distinct leadership lesson illustration.
   // r41: approved distinct lesson-level illustrations.
   "./assets/Términos/Modulo-03/Leccion-05/Vocabulary/transfer-postponement.png",
