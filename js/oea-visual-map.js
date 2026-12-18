@@ -1796,7 +1796,7 @@
 
   function instructorFor(value) {
     const text = normalize(value);
-    if (/dynamic positioning|\\bdp\\b|dp console|thruster allocation|position reference|consequence analysis|joystick|station keeping|dp capability/.test(text)) return 'assets/assistant/instructores/03_consola_dp.jpg';
+    if (/dynamic positioning|\bdp\b|dp console|thruster allocation|position reference|consequence analysis|joystick|station keeping|dp capability/.test(text)) return 'assets/assistant/instructores/03_consola_dp.jpg';
     if (/bow control|forecastle|foredeck|bow station|anchor handling|windlass|forward mooring|bow thruster/.test(text)) return 'assets/assistant/instructores/02_controles_de_proa.jpg';
     if (/mooring|socaire|bollard|fairlead|capstan|winch|heaving line|tugger|mooring line/.test(text)) return 'assets/assistant/instructores/04_socaire.jpg';
     if (/engine|machinery|generator|pump|compressor|valve|maintenance|lubricat|cooling|fuel|electrical|hydraulic|workshop|pressure transducer/.test(text)) return 'assets/assistant/instructores/06_departamento_de_maquinas.jpg';
