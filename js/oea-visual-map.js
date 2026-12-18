@@ -925,9 +925,36 @@
     if (/crew|personnel|team|officer|department|rank|supervisor|meeting|handover|document|report|checklist|permit|certificate|manifest|invoice|record|email|quotation|purchase order/.test(text)) return 'assets/08_instruccion_general_monitor.jpg';
     return 'assets/08_instruccion_general_monitor.jpg';
   }
+  const VERIFIED_LOCAL_TERM_IMAGES = new Set([
+    
+  ]);
+  function generatedTermVisual(term) {
+    const t = String(term || 'Maritime term');
+    const s = t.toLowerCase();
+    const kind = /radar|chart|compass|gyro|navigation|bearing|course|position|route|ecdis/.test(s) ? 'navigation'
+      : /radio|vhf|call sign|message|communication|announcement|read back|signal|channel|distress|urgency/.test(s) ? 'radio'
+      : /engine|pump|valve|hydraulic|shaft|motor|generator|pressure|filter|bearing|machinery|compressor/.test(s) ? 'machinery'
+      : /fire|safety|hazard|risk|emergency|alarm|injury|lifeboat|rescue|ppe|harness|helmet|glove/.test(s) ? 'safety'
+      : /cargo|deck|lifting|sling|shackle|lashing|crane|hose|mooring|bollard|anchor|winch/.test(s) ? 'deck'
+      : /crew|officer|captain|master|rank|personnel|team|supervisor|department|handover|briefing/.test(s) ? 'crew'
+      : /weather|wind|wave|current|visibility|sea state|swell|forecast/.test(s) ? 'weather' : 'document';
+    const art = {
+      navigation:'<circle cx="320" cy="178" r="86" fill="none" stroke="#e6b85c" stroke-width="9"/><path d="M320 94 L344 178 L320 160 L296 178 Z" fill="#e6b85c"/><path d="M320 262 L296 178 L320 196 L344 178 Z" fill="#f4f7fa"/>',
+      radio:'<rect x="260" y="95" width="120" height="150" rx="16" fill="#d8e7ef" stroke="#e6b85c" stroke-width="8"/><path d="M285 130 H355 M285 155 H355" stroke="#183d56" stroke-width="9"/><circle cx="320" cy="205" r="17" fill="#e6b85c"/><path d="M320 95 V65 M300 65 H340" stroke="#e6b85c" stroke-width="7"/>',
+      machinery:'<circle cx="320" cy="175" r="72" fill="#d8e7ef" stroke="#e6b85c" stroke-width="10"/><circle cx="320" cy="175" r="27" fill="#183d56"/><path d="M320 82 V108 M320 242 V268 M227 175 H253 M387 175 H413 M254 109 L274 129 M366 221 L386 241 M386 109 L366 129 M274 221 L254 241" stroke="#e6b85c" stroke-width="18" stroke-linecap="round"/>',
+      safety:'<path d="M320 82 L410 116 V182 Q400 242 320 274 Q240 242 230 182 V116 Z" fill="#e6b85c"/><path d="M320 112 V215 M320 240 V244" stroke="#183d56" stroke-width="17" stroke-linecap="round"/>',
+      deck:'<path d="M205 200 H435 L405 245 H245 Z" fill="#e6b85c"/><path d="M270 200 V130 H365 V200 M290 130 V105 H345 V130" fill="none" stroke="#d8e7ef" stroke-width="12"/><path d="M320 105 V65" stroke="#e6b85c" stroke-width="8"/>',
+      crew:'<circle cx="320" cy="125" r="42" fill="#e6b85c"/><path d="M235 260 Q245 178 320 178 Q395 178 405 260 Z" fill="#d8e7ef"/><path d="M280 84 H360" stroke="#183d56" stroke-width="12"/>',
+      weather:'<path d="M235 190 Q235 145 280 145 Q295 95 350 112 Q385 120 390 155 Q430 155 430 195 Q430 220 400 220 H260 Q235 220 235 190Z" fill="#d8e7ef"/><path d="M265 250 Q290 230 315 250 T365 250 T415 250" fill="none" stroke="#e6b85c" stroke-width="10"/>',
+      document:'<path d="M260 80 H355 L395 120 V270 H260 Z" fill="#d8e7ef" stroke="#e6b85c" stroke-width="9"/><path d="M355 80 V120 H395 M285 155 H365 M285 185 H365 M285 215 H345" fill="none" stroke="#183d56" stroke-width="9" stroke-linecap="round"/>'
+    }[kind];
+    const label = t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').slice(0,54);
+    const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400"><rect width="640" height="400" rx="24" fill="#102d43"/><path d="M24 24 H616 V376 H24 Z" fill="none" stroke="#e6b85c" stroke-width="5" rx="20"/><text x="320" y="48" fill="#e6b85c" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">OFFSHORE ENGLISH ACADEMY</text>'+art+'<path d="M60 294 H580" stroke="#55758a" stroke-width="2"/><text x="320" y="335" fill="#fff" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">'+label+'</text><text x="320" y="360" fill="#b9cfdb" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">LOCAL OFFLINE VOCABULARY VISUAL · '+kind.toUpperCase()+'</text></svg>';
+    return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  }
   function termImage(value) {
     const key = normalize(value);
-    return NORMALIZED_TERM_IMAGES[key] || '';
+    const mapped = NORMALIZED_TERM_IMAGES[key] || '';\n    return mapped && VERIFIED_LOCAL_TERM_IMAGES.has(mapped) ? mapped : generatedTermVisual(value);
   }
   function activeContext(button, spoken) {
     const isTerm = !!button.closest('.term-audio');
