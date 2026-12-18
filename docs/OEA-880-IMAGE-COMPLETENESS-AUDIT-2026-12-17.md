@@ -132,3 +132,15 @@ El registro `assets/generated_batches/APPROVED-ASSET-REGISTER-ALL-2026-12-16.csv
 De esas 598 rutas aprobadas, **584** aparecen referenciadas en el mapa visual y **163** aparecen como rutas literales en el service worker. La aplicación también almacena recursos dinámicamente después de una descarga en línea; por ello, no aparecer en el texto del service worker no significa que el archivo no pueda descargarse, pero sí significa que no se puede garantizar su disponibilidad offline antes de haberlo solicitado. Las 598 rutas aprobadas existen; esto no equivale a 598 pruebas de renderizado/offline.
 
 El inventario físico CSV fue ampliado con cuatro controles adicionales por archivo: pertenencia al registro aprobado, número de referencias del mapa, referencias literales del service worker y grupo de duplicado binario. Así se puede distinguir una copia aprobada de un original de tanda y de un recurso que solo se descarga dinámicamente.
+
+
+## Corrección del registro aprobado — 17 dic 2026
+
+Al contrastar el registro maestro con el ledger de integración se encontraron **13 PNG ya presentes en `assets/approved_terms/`, con ruta exacta en el mapa y referencia en el service worker, pero ausentes del CSV maestro de aprobaciones**. Se añadieron al registro maestro y al inventario físico:
+
+- Tandas 18–19, 25–26, 30, 32–34.
+- Archivos: `thruster-response-time`, `squat-effect`, `service-due-date`, `rest-hour-record`, `competency-matrix`, `professional-reference`, `emergency-generator`, `lifting-point-identification`, `distress-call`, `echo-sounder-alarm-setting`, `navigation-light-configuration`, `position-sensor-integrity` y `safety-message`.
+
+El registro aprobado queda ahora en **611 rutas únicas**, todas existentes: **235** en `assets/approved_terms/` y **376** en carpetas de tanda. De las 611, 584 aparecen en el mapa visual y 176 aparecen literalmente en el service worker. El inventario físico se actualizó para marcar esas 13 rutas como incluidas en el registro aprobado.
+
+La aprobación es didáctica. El estado de ejecución sigue siendo `INTEGRATED_IN_CODE_PRECACHE_RUNTIME_PENDING` para las 13; no se declara prueba real de renderizado ni de reapertura offline.
