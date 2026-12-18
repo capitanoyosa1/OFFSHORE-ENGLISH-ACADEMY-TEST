@@ -87,10 +87,20 @@ jobs:
           if missing:
               raise SystemExit("ERROR: rutas offline inexistentes:\n" + "\n".join(missing))
           visual_map = (root / "js/oea-visual-map.js").read_text(encoding="utf-8")
-          term_block = re.search(r"const\\s+COURSE_TERM_IMAGES\\s*=\\s*Object\\.freeze\\(\\{([\\s\\S]*?)\\n\\s*\\}\\);", visual_map)
-          if not term_block:
+          marker = "const COURSE_TERM_IMAGES = Object.freeze({"
+          map_start = visual_map.find(marker)
+          if map_start < 0:
               raise SystemExit("ERROR: no se encontró COURSE_TERM_IMAGES")
-          term_routes = re.findall(r'''"([^"]+)"\s*:\s*"(assets/Términos/Modulo-\d+/Leccion-\d+/Vocabulary/[^"]+)"''', term_block.group(1))
+          map_start = visual_map.find("{", map_start) + 1
+          map_end = visual_map.find("\n  });", map_start)
+          if map_end < 0:
+              raise SystemExit("ERROR: COURSE_TERM_IMAGES no tiene cierre válido")
+          term_routes = []
+          for line in visual_map[map_start:map_end].splitlines():
+              if "assets/Términos/Modulo-" not in line:
+                  continue
+              term, path = line.strip().rstrip(",").split(":", 1)
+              term_routes.append((term.strip().strip('"'), path.strip().strip('"')))
           if len(term_routes) != 640:
               raise SystemExit(f"ERROR: se esperaban 640 rutas de vocabulario; encontradas {len(term_routes)}")
           terms = [term for term, _ in term_routes]
