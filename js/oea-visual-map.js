@@ -530,7 +530,7 @@
     'pressure transducer': "assets/generated_batches/OEA_batch31_25_separadas/hydraulic-pressure-transducer.png",
     'workshop': "assets/generated_batches/OEA_batch31_25_separadas/marine-workshop.png",
     'service report': 'assets/terms/equipment-service-report.svg',
-    'shore office': 'assets/terms/shore-based-operations-office.svg',
+    'shore office': 'assets/generated_batches/OEA_batch31_25_separadas/shore-based-operations-office.png',
     'daily report': 'assets/terms/daily-vessel-report.svg',
     'request': "assets/generated_batches/OEA_batch31_25_separadas/technical-supply-request.png",
     'delivery': "assets/generated_batches/OEA_batch31_25_separadas/ship-supply-delivery.png",
