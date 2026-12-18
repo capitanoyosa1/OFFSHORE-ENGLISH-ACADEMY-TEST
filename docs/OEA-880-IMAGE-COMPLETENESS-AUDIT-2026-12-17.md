@@ -155,3 +155,22 @@ Se reconcilió una de las 68 rutas heredadas ausentes: el término **shore offic
 - `docs/OEA-EFFECTIVE-MAP-68-UNRESOLVED-ROUTES-2026-12-17.csv`: la fila quedó como `RESOLVED_APPROVED_REGISTERED_SOURCE`.
 
 Resultado del ledger de rutas: **1 resuelta y 67 todavía abiertas**. De las abiertas, **34** tienen un archivo homónimo en una carpeta de tanda pero siguen HOLD/no aprobadas; **33** no tienen candidato exacto. Los originales se conservaron. El precache fue corregido en código, pero requiere prueba real de instalación y reapertura offline antes de declarar runtime verificado.
+
+
+## Addendum — revisión visual y conciliación adicional de rutas heredadas (17 dic 2026)
+
+Se revisaron visualmente los seis candidatos de la tanda 36 que no tenían registro individual en el ledger de 194. Dos se consideraron aptos como ayudas de vocabulario, sin certificación operacional:
+
+- `message-acknowledgement-time.png`: la pantalla representa claramente el mensaje recibido, su acuse y el intervalo de reconocimiento. Los valores son ilustrativos, no un plazo normativo.
+- `message-authentication.png`: la lista visual asocia correctamente la autenticación con verificación de remitente, distintivo de llamada, clave y contenido. Es una ayuda de vocabulario, no un procedimiento de ciberseguridad certificado.
+
+Ambas rutas se registraron como aprobación visual, se añadieron al mapa exacto, al precache `CORE`, al registro maestro y al inventario físico. No se copiaron ni alteraron los originales.
+
+Los otros cuatro candidatos de tanda 36 permanecen HOLD: `critical-message-format.png` y `readiness-declaration.png` contienen datos/identificadores de buque de ejemplo que podrían confundirse con datos operativos; `emergency-call-sign.png` usa un distintivo ficticio repetido como si fuera una llamada real; `emergency-contact-list.png` presenta números telefónicos de ejemplo que podrían confundirse con contactos reales. Requieren rediseño con datos inequívocamente ficticios o sin datos de contacto/identificación.
+
+### Estado actualizado de rutas heredadas
+- **3 resueltas**: `shore office`, `message acknowledgement time` y `message authentication`.
+- **65 abiertas**: 32 con archivo homónimo aún no aprobado y 33 sin candidato exacto.
+- De las 32 con candidato, **27** siguen explícitamente `REWORK_PENDING` en el ledger de 194; los otros **5** permanecen HOLD fuera de ese ledger.
+
+El registro maestro queda en **613 rutas aprobadas únicas**. Las dos aprobaciones nuevas son didácticas únicamente. Renderizado real y reapertura offline siguen pendientes de prueba en navegador/dispositivo.
