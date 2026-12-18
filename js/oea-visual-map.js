@@ -1790,6 +1790,20 @@
     Object.entries(COURSE_TERM_IMAGES).map(([term, path]) => [normalize(term), path])
   ));
 
+  const MODULE_GLOSSARY_OVERRIDES = Object.freeze({
+    "master s standing instruction": "assets/Términos/Modulo-01/Vocabulary-principal/master-s-standing-instruction.png",
+    "manufacturer s service bulletin": "assets/Términos/Modulo-04/Vocabulary-principal/manufacturer-s-service-bulletin.png"
+  });
+
+  function moduleGlossaryImage(moduleIndex, value) {
+    const key = normalize(value);
+    const folder = 'assets/Términos/Modulo-' + String(moduleIndex).padStart(2, '0') + '/Vocabulary-principal/';
+    const path = NORMALIZED_TERM_IMAGES[key] || MODULE_GLOSSARY_OVERRIDES[key] || '';
+    if (!path.startsWith(folder)) return '';
+    const filename = path.split('/').pop().replace(/\.(png|jpe?g|webp)$/i, '');
+    return filename === key.replace(/ /g, '-') ? path : '';
+  }
+
   const NORMALIZED_TERM_IMAGES = Object.freeze(Object.fromEntries(
     Object.entries(TERM_IMAGES).map(([term, path]) => [normalize(term), path])
   ));
@@ -1810,6 +1824,10 @@
     return NORMALIZED_COURSE_TERM_IMAGES[key] || (APPROVED_VISUAL_TERMS.has(key) ? (NORMALIZED_TERM_IMAGES[key] || '') : '');
   }
   function activeContext(button, spoken) {
+    if (button.closest('.module-term-audio')) {
+      const moduleIndex = Number(button.closest('#moduleVocab')?.dataset.moduleIndex || 0);
+      return { kind:'term', term:spoken, src:moduleGlossaryImage(moduleIndex, spoken) };
+    }
     if (button.closest('.term-audio')) return { kind:'term', term:spoken, src:termImage(spoken) };
     const lessonArea = [
       document.getElementById('lessonModule')?.textContent || '',
