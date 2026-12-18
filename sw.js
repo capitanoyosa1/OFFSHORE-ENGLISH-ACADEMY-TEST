@@ -2,26 +2,26 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-term-listen-640-instructor-routing-r48-20261218";
+const CACHE = "oea-course-v4-term-listen-640-instructor-routing-r49-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
-  "./assets/modulos/Modulo-01/bridge-communication.jpg",
-  "./assets/modulos/Modulo-02/navigation-watch.jpg",
-  "./assets/modulos/Modulo-03/safety-briefing.jpg",
-  "./assets/modulos/Modulo-04/deck-inspection.jpg",
-  "./assets/modulos/Modulo-05/cargo-operations.jpg",
-  "./assets/modulos/Modulo-06/firefighting.jpg",
-  "./assets/modulos/Modulo-07/engine-room.jpg",
-  "./assets/modulos/Modulo-08/medical-emergency.jpg",
-  "./assets/modulos/Modulo-09/offshore-vessel.jpg",
-  "./assets/modulos/Modulo-10/radar-ecdis.jpg",
-  "./assets/modulos/Modulo-11/deck-securing.jpg",
-  "./assets/modulos/Modulo-12/platform-operations.jpg",
-  "./assets/modulos/Modulo-13/team-leadership.jpg",
-  "./assets/modulos/Modulo-14/lifesaving-equipment.jpg",
-  "./assets/modulos/Modulo-15/engine-department.jpg",
-  "./assets/modulos/Modulo-16/master-interview.jpg"
+  "./assets/modulos/Modulo-01/01_bridge-communication.jpg",
+  "./assets/modulos/Modulo-02/02_navigation-watch.jpg",
+  "./assets/modulos/Modulo-03/03_safety-briefing.jpg",
+  "./assets/modulos/Modulo-04/04_deck-inspection.jpg",
+  "./assets/modulos/Modulo-05/05_cargo-operations.jpg",
+  "./assets/modulos/Modulo-06/06_firefighting.jpg",
+  "./assets/modulos/Modulo-07/07_engine-room.jpg",
+  "./assets/modulos/Modulo-08/08_medical-emergency.jpg",
+  "./assets/modulos/Modulo-09/09_offshore-vessel.jpg",
+  "./assets/modulos/Modulo-10/10_radar-ecdis.jpg",
+  "./assets/modulos/Modulo-11/11_deck-securing.jpg",
+  "./assets/modulos/Modulo-12/12_platform-operations.jpg",
+  "./assets/modulos/Modulo-13/13_team-leadership.jpg",
+  "./assets/modulos/Modulo-14/14_lifesaving-equipment.jpg",
+  "./assets/modulos/Modulo-15/15_engine-department.jpg",
+  "./assets/modulos/Modulo-16/16_master-interview.jpg"
 ];
 const CORE = [  // r44: two exact approved lesson illustrations.
   // r43: approved distinct leadership lesson illustration.
@@ -728,7 +728,7 @@ self.addEventListener("install", event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
     // All scene images used by lessons are required for a complete offline install.
-    await cache.addAll([...CORE, ...OPTIONAL_SCENES]);
+    await cache.addAll([...MODULE_IMAGES, ...CORE, ...OPTIONAL_SCENES]);
     await self.skipWaiting();
   })());
 });
