@@ -9,6 +9,10 @@
   // Exact vocabulary visuals: original offline diagrams, not generic scene substitutes.
   // Add mappings only when the visual directly teaches the named term.
   const TERM_IMAGES = Object.freeze({
+    'deficient lighting': 'assets/approved_terms/emergency-lighting.png',
+    'hose assembly certificate': 'assets/approved_terms/hose-pressure-certificate.png',
+    'cargo manifest discrepancy': 'assets/approved_terms/cargo-delivery-discrepancy.png',
+    'requisition approval': 'assets/generated_batches/OEA_batch31_25_separadas/shore-office-approval.png',
   
     'navigation light configuration': 'assets/approved_terms/navigation-light-configuration.png',
     'echo sounder alarm setting': 'assets/approved_terms/echo-sounder-alarm-setting.png',
