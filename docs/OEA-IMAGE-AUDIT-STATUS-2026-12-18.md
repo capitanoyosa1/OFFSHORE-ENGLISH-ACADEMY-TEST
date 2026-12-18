@@ -127,3 +127,18 @@ Post-change verification on the TEST branch:
 - Six recovered phrase illustrations exist, are mapped, and are cached.
 
 These are static repository-path checks only; they do not prove browser rendering, installation, or offline reopen behavior.
+
+
+## Semantic recovery of six additional missing routes — r14
+
+Six missing map routes now use existing, approved, visually reviewed maritime illustrations: radio watch → watch; command handover → handover; communication log → logbook; lifting operation toolbox talk → toolbox talk; exclusion barrier → barrier; damage-control team → team. These are contextual examples of the broader terms, not universal definitions. All six are mapped and in CORE precache.
+
+Post-change static verification:
+- 823 visual-map entries; **47** missing paths remain.
+- The 47 consist of **27** terms without a suitable approved same-basename or semantic equivalent and **20** candidates still unapproved/REWORK.
+- 252 CORE image references; **0** missing CORE paths.
+- **0** missing service-worker image references.
+- **0** duplicate exact map keys.
+- Cache version: `oea-course-v4-full-image-audit-r14-20261218`.
+
+This remains a static repository audit. Browser rendering and offline reopen behavior have not yet been tested.
