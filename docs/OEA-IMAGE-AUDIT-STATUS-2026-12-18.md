@@ -92,3 +92,14 @@ The overall 880/880 goal remains open and is not certified:
 - No original image files were deleted or overwritten.
 - HOLD remains separate from REWORK; a source image is never approved merely because a related derivative exists.
 - Didactic visual approval is not technical or operational certification.
+
+
+## Follow-up route integrity repair — 2026-12-18
+
+A separate full-path audit found 75 absent SVG targets in `js/oea-visual-map.js`. Reconciliation against the approved-asset register allowed 22 safe repairs using already approved PNG assets. These 22 routes were corrected and their PNGs added to service-worker CORE. Cache version advanced to `oea-course-v4-full-image-audit-r12-20261218`.
+
+Post-repair checks: 53 missing visual-map paths remain; 260 service-worker image references with zero missing files; zero conflicting duplicate visual-map keys. The 53 unresolved paths are 33 with no same-basename image candidate and 20 same-basename candidates lacking an approved register row. None were auto-approved or routed.
+
+Detailed report: `docs/OEA-VISUAL-MAP-MISSING-SVG-AUDIT-2026-12-18.md`.
+
+Browser rendering and real offline reopen tests remain outstanding. The 880-image goal is not certified.
