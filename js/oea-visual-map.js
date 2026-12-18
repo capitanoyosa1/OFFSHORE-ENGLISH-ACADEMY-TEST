@@ -943,7 +943,7 @@
     "permit conditions": "assets/generated_batches/recovered-batches-35-38/38-lifting-permit.jpg",
     "stop-work authority": "assets/generated_batches/stop-work-authority.png",
     "task sequence": "assets/generated_batches/OEA_batch23_25_separadas/boarding-sequence.png",
-    "worksite handover": "assets/generated_batches/OEA_batch23_25_separadas/personnel-handover.png",
+    "worksite handover": "assets/generated_batches/worksite-handover.png",
     "corrective instruction": "assets/generated_batches/OEA_batch29_25_separadas/corrective-measure.png",
     "job safety analysis": "assets/approved_terms/transfer-risk-assessment.png",
     "lifting supervisor": "assets/approved_terms/lift-supervisor.png",
