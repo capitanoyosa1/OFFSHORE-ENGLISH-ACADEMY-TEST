@@ -208,3 +208,16 @@ Post-change static verification:
 - Cache: `oea-course-v4-full-image-audit-r18-20261218`.
 
 Browser rendering and offline reopen tests remain outstanding.
+
+
+
+## Master register reconciliation of the 20 reviewed candidates — 2026-12-18
+
+The 20 visually reviewed unapproved same-basename candidates have now been explicitly recorded in the master asset register as `REWORK_PENDING`. This closes the missing-register-row gap without approving or integrating any source image.
+
+Master register now contains **645 rows**:
+- **621** `APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION`
+- **23** `REWORK_PENDING` (3 pre-existing plus these 20 candidates)
+- **1** `HOLD_OWNER_CONFIRMATION`
+
+All 20 new source paths are unique. Sixteen correspond to existing rows in the separate 194-row pending ledger; four batch 36 items are supplemental and do not change that ledger's 194-row scope. No source was copied to approved assets, mapped, or added to offline CORE. The 880-image target remains uncertified.
