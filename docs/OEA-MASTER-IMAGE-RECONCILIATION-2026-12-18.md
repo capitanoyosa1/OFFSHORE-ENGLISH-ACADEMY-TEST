@@ -24,15 +24,15 @@ The 640-term matrix was reconciled against the live `TERM_IMAGES` map, actual Gi
 
 | Course visual requirement | Count |
 |---|---:|
-| Vocabulary terms with an approved mapped image | 149 |
-| Vocabulary terms without a valid approved map | 491 |
+| Vocabulary terms with an approved mapped image | 148 |
+| Vocabulary terms without a valid approved map | 492 |
 | Lesson images without a mapped lesson visual | 128 |
-| **Total visual slots still unresolved** | **619** |
+| **Total visual slots still unresolved** | **620** |
 | **Total course visual slots** | **768** |
 
-The 149 approved mappings use 149 distinct image paths. No image path is shared between the 146 currently approved mapped terms after the nine route corrections and the two new assignments.
+The 148 approved mappings use 148 distinct image paths. No image path is shared between the 146 currently approved mapped terms after the nine route corrections and the two new assignments.
 The 496 missing term routes are not all automatically requests for new artwork: some may be resolved by finding and assigning an existing approved asset. Each must be matched individually before approval.
-All 128 lesson-photo slots remain unassigned in the coverage matrix. On 2026-12-18, six additional approved course terms were resolved in this continuation: `watch handover checklist`, `crew appraisal`, `gust threshold`, `pilot card amendment`, and `deck loading sequence`. both paths exist in the Git tree and were added to the Service Worker precache (cache r39). The visual map currently defines term routes, not a separate lesson-image map.
+All 128 lesson-photo slots remain unassigned in the coverage matrix. On 2026-12-18, six additional approved course terms were resolved in this continuation: `watch handover checklist`, `crew appraisal`, `gust threshold`, `pilot card amendment`; `deck loading sequence` remains pending because its candidate image is already assigned to `offloading sequence`. both paths exist in the Git tree and were added to the Service Worker precache (cache r39). The visual map currently defines term routes, not a separate lesson-image map.
 
 The canonical corrected file is `docs/OEA-IMAGE-COVERAGE-RECONCILED-2026-12-18.csv`. It records the mapped path, file-existence check, master-register status and reconciled disposition for all 768 rows.
 
