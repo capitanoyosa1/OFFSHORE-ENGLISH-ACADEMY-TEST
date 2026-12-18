@@ -286,3 +286,10 @@ The original remains unchanged and `REWORK_PENDING`. The derivative is not yet u
 ## Batch 30 REWORK image preparation log
 
 Reviewed the three batch 30 sources and recorded their precise issues. Generated command-philosophy draft imagery was not promoted: subsequent generations repeated the same heading instead of producing a distinct leadership-style visual, and therefore are explicitly excluded. Crew Appraisal artwork remains to be generated. Detailed preparation log: `docs/OEA-BATCH30-REWORK-IMAGE-REVIEW-2026-12-18.md`. All original assets remain `REWORK_PENDING`; register, visual map and service-worker CORE are unchanged.
+
+
+## Batch 30 continuation — Leadership Style
+
+A standalone Leadership Style candidate has been generated and visually reviewed: captain briefing the crew on a vessel bridge, with four distinct leadership approaches (Democratic, Transformational, Situational, Servant), complete heading and board, English-only content. It remains a candidate pending binary upload and repository-side re-open verification.
+
+A triptych draft containing a Crew Appraisal panel was rejected for integration because it combines three terms in one image. Crew Appraisal still requires a standalone illustration. No original disposition changed and no candidate was promoted, mapped, or cached. Review log updated in commit `cb7326b03f2df6c8b73b53639ea88d6af28f8f92`.
