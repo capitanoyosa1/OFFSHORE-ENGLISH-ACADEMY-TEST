@@ -6,28 +6,41 @@ Branch: `image-inventory-audit-2026-12-15`
 
 ## Decision
 
-The reported 94-item list cannot safely be applied as-is. The repository contains conflicting audit snapshots and a course-data scope that does not reproduce the 880-entry count. No speculative term-to-image mappings were added.
+The historical 94-item summary is not reproducible against the current course source. It is superseded by the item-level reconciliation rebuilt from the current 16 course-data files, effective visual map, Git tree, master approval register and service-worker CORE.
 
-## Conflicts verified on the current branch
+## Current verified state
 
-1. `docs/OEA-APPROVED-IMAGE-ASSIGNMENT-PASS-2026-12-18.md` reports 623 approved assets and 94 unresolved terms (78 without a map key, 11 broken paths, 5 not approved).
-2. `docs/OEA-IMAGE-AUDIT-STATUS-2026-12-18.md` reports a later master-register state of 645 rows: 621 approved, 23 REWORK_PENDING and 1 HOLD_OWNER_CONFIRMATION. It explicitly reopens three previously approved images (`squat-effect.png`, `service-due-date.png`, `rest-hour-record.png`) and holds `professional-reference.png`.
-3. The current `js/oea-visual-map.js` still contains map routes for `service due date` and `rest hour record`, while `sw.js` still precaches those two images. This conflicts with the later status report, which says these routes were removed because the images were reopened as REWORK.
-4. Parsing the 16 current course-data files yields 640 lesson-vocabulary entries plus 241 glossary entries (881 rows, 731 unique term strings). This does not reproduce the 880-entry scope claimed by the assignment-pass report.
-5. The current exact-term map and current register do not reproduce the 78/11/5 split. A direct normalized comparison of current lesson vocabulary and glossary terms produces a different set; therefore the 94 names cannot be inferred from the published totals without the original itemized audit manifest.
+- **731 unique course terms**: 640 lesson vocabulary entries plus 91 module glossary entries.
+- **577** have an approved image, an existing path and a service-worker CORE entry.
+- **154** have no current approved map key.
+- **0** broken mapped paths.
+- **0** mapped routes use an unapproved, HOLD or REWORK image.
+- The current itemized record is `docs/OEA-TERM-IMAGE-RECONCILIATION-2026-12-18.csv`.
 
-## Safe disposition
+The previous CSV incorrectly listed 496 approved mappings and 231 missing keys. Rechecking the current source map found 83 existing declarations omitted from that CSV. Six ineligible routes were then removed, producing the verified 577/154 split.
 
-- Do not mark any REWORK or HOLD asset as approved.
-- Do not guess semantic substitutions for terms whose approved-equivalent status is not evidenced.
-- Keep production `main` untouched.
-- Treat the 94-item assignment-pass summary as superseded until its item-level list is reconciled against the current course-data files, current visual map, current master register and current service-worker CORE list.
-- The separate 12-term new-art queue and 20-item REWORK queue remain distinct; neither can be silently converted into approved assignments.
+## Excluded routes
 
-## Required inputs for a valid close-out
+The following routes were removed from the map and from service-worker CORE:
+- `crew rank`, `rudder angle indicator`, `engine telegraph`, and `wheelhouse`: their referenced image paths are not listed as approved in the master register.
+- `service due date` and `rest hour record`: their images were reopened as REWORK_PENDING after full-resolution review (embedded Spanish translation / unrelated project-status stamp).
 
-Rebuild one authoritative row per unique target term from the current 16 course-data files, with source module/lesson, current map key, current path, Git-tree existence, master-register disposition and CORE precache status. Then resolve only exact or clearly representative assets whose master-register disposition is `APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION`. Any term without such an asset must remain explicitly pending new artwork or REWORK.
+`squat effect` remains REWORK_PENDING and is not mapped. The owner-confirmation HOLD for `professional-reference.png` remains separate.
 
-## Scope limitation
+## Approved asset use and duplicates
 
-This document records a repository consistency blocker; it does not claim that 94 assignments have been completed, that the 880-image goal is certified, or that browser rendering/offline reopening has been tested.
+The 577 approved term routes use 484 unique image paths. There are 93 additional term uses across 80 repeated-path groups; these existing repetitions require semantic review and were not increased in this reconciliation. The approved register contains 621 approved paths; 137 approved paths are not currently used by the 731 current term records.
+
+## Protection and limitations
+
+- All changes remain on `image-inventory-audit-2026-12-15`.
+- Production `main` was not modified.
+- Original image binaries were not deleted or overwritten.
+- REWORK and HOLD remain separate and are not promoted.
+- The historical 94-item split (78 no key, 11 broken, 5 unapproved) is not treated as closed because its item-level manifest was not recovered.
+- The current 880 target is not certified: the present source files reconstruct 731 unique terms, not 880.
+- Static repository checks do not prove browser rendering, PWA installation or offline reopening.
+
+## Next action
+
+Continue with the 154 terms lacking an approved map key. Use only clearly representative, unused approved assets; do not force semantic substitutions or reuse an image already assigned to another term. Keep unresolved terms pending new artwork or explicit rework.
