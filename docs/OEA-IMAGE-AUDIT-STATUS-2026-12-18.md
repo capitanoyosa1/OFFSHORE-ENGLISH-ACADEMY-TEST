@@ -319,3 +319,8 @@ Reopened all four batch 36 REWORK sources individually. Findings confirm identif
 Generated a standalone `CRITICAL MESSAGE FORMAT` candidate using sample-only vessel and position fields, `TRAINING EXERCISE` nature, and a prominent `SAMPLE — NOT FOR OPERATIONAL USE` warning. The candidate retains the five message-field labels and full board framing. Detailed findings and candidate disposition are in the visual review report (commit `16d3e8ddda08bcf84789acd89d6e653a83e62cea`).
 
 Candidate is not yet uploaded to TEST, approved, mapped, or cached. Original source remains `REWORK_PENDING`. The updated local review bundle is `OEA_REWORK_PACK_V3.zip` (seven candidate images plus README); this bundle is not itself repository integration.
+
+
+## Batch 36 generation quality gate
+
+Generated drafts intended for Emergency Call Sign and Emergency Contact List repeatedly rendered Critical Message Format instead. These topic-mismatched drafts have been rejected and are not counted as corrected candidates. No batch 36 image was integrated or promoted. The detailed rejection and remaining replacement specifications are recorded in the 20-candidate visual review report (commit `7616b15c6f012f6bc8ad6941eee3230c553bf8cb`).
