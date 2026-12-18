@@ -98,3 +98,8 @@ Four terms were assigned distinct, unused approved assets: `deficient lighting` 
 
 
 The r28 preview deployment succeeded (GitHub Actions run `50300711026`, run 879). The preview is published at https://capitanoyosa1.github.io/OFFSHORE-ENGLISH-ACADEMY-TEST/ . Static workflow validation passed; browser rendering and real offline reopening have not yet been tested.
+
+
+## Assignment pass r29 — 2026-12-18
+
+Thirteen distinct unused approved images were assigned to 13 terms and were already present in CORE. The reconciliation now reports **619/731 assigned**, **112 pending**, **0 broken paths**, **0 active unapproved routes**, **525 unique image paths**, and **94 repeated uses**. No artwork was generated in this pass; unresolved terms still require suitable artwork or approved candidates.
