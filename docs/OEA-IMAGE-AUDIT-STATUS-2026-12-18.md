@@ -333,3 +333,8 @@ Two distinct batch 36 candidates were generated and visually reviewed:
 - Emergency Contact List: Coast Guard, Port Control, Offshore Platform, Medical/Medevac, Company DPA, and MRCC categories; all contact values are placeholders (`NOT FOR USE` / `SAMPLE ONLY`) and the panel is marked `TRAINING EXAMPLE — NOT FOR OPERATIONAL USE`.
 
 Both remain candidates pending exact binary ingestion and repository-side re-open verification. Readiness Declaration attempts continued to return unrelated Emergency Call Sign art or a combined triptych, so those drafts were rejected. No original status changed; no candidate was promoted, mapped, or cached. Detailed review: `docs/OEA-20-UNAPPROVED-CANDIDATES-VISUAL-REVIEW-2026-12-18.md` (commit `59d316144f212ddd78fd54236c7cda92e8e3b622`).
+
+
+## Readiness Declaration candidate quality gate
+
+Three further generated attempts were visually checked and rejected: two standalone designs displayed completed checklists and READY stamps/signatures, and one was a combined triptych ending in READY FOR SAFE OPERATIONS. None is suitable for a didactic image because it could be mistaken for an operational readiness authorization and/or violates the single-term image requirement. The valid replacement specification now requires a standalone SAMPLE — NOT FOR OPERATIONAL USE form, blank/unchecked or UNDER REVIEW fields, and no signatures or READY/clearance wording. Detailed disposition: `docs/OEA-20-UNAPPROVED-CANDIDATES-VISUAL-REVIEW-2026-12-18.md` (commit `9f287a364368ca62da2da7ff490799a8cf355967`).
