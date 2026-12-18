@@ -1791,9 +1791,22 @@
   ));
 
   const MODULE_VOCABULARY_OVERRIDES = Object.freeze({
-    "watch": "assets/Términos/Modulo-01/Vocabulary-principal/watch.png",
-    "handover": "assets/Términos/Modulo-01/Vocabulary-principal/handover.png",
-    "logbook": "assets/Términos/Modulo-01/Vocabulary-principal/logbook.png"
+    // Module 1 principal vocabulary: individually reviewed, distinct maritime visuals.
+    "watch": "assets/Términos/Modulo-14/Leccion-01/Vocabulary/watch-rotation.png",
+    "handover": "assets/Términos/Modulo-12/Leccion-05/Vocabulary/personnel-handover.png",
+    "logbook": "assets/Términos/Modulo-01/Vocabulary-principal/bridge-to-bridge-communication.jpg",
+    "briefing": "assets/Términos/Modulo-02/Leccion-01/Vocabulary/task-briefing.png",
+    "update": "assets/Términos/Modulo-07/Leccion-08/Vocabulary/situation-update.png",
+    "permission": "assets/Términos/Modulo-01/Leccion-04/Vocabulary/authorization-status.png",
+    "instruction": "assets/Términos/Modulo-01/Vocabulary-principal/master-s-standing-instruction.png",
+    "report": "assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-lotes/OEA_batch31_25_separadas/daily-vessel-report.png",
+    "status": "assets/Términos/Modulo-01/Vocabulary-principal/manoeuvring-status.png",
+    "delay": "assets/Términos/Modulo-03/Leccion-05/Vocabulary/operational-delay.png",
+    "condition": "assets/Términos/Modulo-15/Leccion-06/Vocabulary/unsafe-condition.png",
+    "confirm": "assets/Términos/Modulo-05/Leccion-07/Vocabulary/acknowledgement-of-receipt.jpg",
+    "available": "assets/Términos/Modulo-01/Leccion-03/Vocabulary/operational-status.png",
+    "proceed": "assets/Términos/Modulo-01/Leccion-04/Vocabulary/permission-to-proceed.png",
+    "underway": "assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-escenas/underway-fast-giant.jpg"
   });
 
   const MODULE_GLOSSARY_OVERRIDES = Object.freeze({
@@ -1804,7 +1817,10 @@
   function moduleGlossaryImage(moduleIndex, value) {
     const key = normalize(value);
     const folder = 'assets/Términos/Modulo-' + String(moduleIndex).padStart(2, '0') + '/Vocabulary-principal/';
-    const path = MODULE_VOCABULARY_OVERRIDES[key] || NORMALIZED_TERM_IMAGES[key] || MODULE_GLOSSARY_OVERRIDES[key] || '';
+    // Explicit principal-vocabulary assignments may reuse any approved image in the repository.
+    const assigned = MODULE_VOCABULARY_OVERRIDES[key];
+    if (assigned) return assigned;
+    const path = NORMALIZED_TERM_IMAGES[key] || MODULE_GLOSSARY_OVERRIDES[key] || '';
     if (!path.startsWith(folder)) return '';
     const filename = path.split('/').pop().replace(/\.(png|jpe?g|webp)$/i, '');
     return filename === key.replace(/ /g, '-') ? path : '';
