@@ -14,7 +14,7 @@ Scope: repository-wide physical inventory, approved register, original pending l
 
 ## Master approved-asset register
 
-The current master register contains 625 rows:
+The current master register contains 645 rows:
 
 | Disposition | Rows |
 |---|---:|
