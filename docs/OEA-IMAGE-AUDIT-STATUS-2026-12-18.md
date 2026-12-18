@@ -260,3 +260,10 @@ This is a source-level/static check. A real browser install, service-worker acti
 The batch 33 source `crane-slew-limit.png` contains the typo “CRANG SLEW LIMIT”. A corrected English-only derivative was generated with the proper heading and warning text, clear crane swing/exclusion sector, and OEA semi-realistic merchant-marine anime style. Review record: `docs/OEA-CRANE-SLEW-LIMIT-REWORK-REVIEW-2026-12-18.md`.
 
 The source remains unchanged and `REWORK_PENDING`. The corrected derivative is created in the working session but still awaits binary upload to the TEST branch and final re-open verification. It is not yet counted as approved, mapped, or cached. Do not change the master register disposition until repository ingestion is verified.
+
+
+## Second visual pass on unapproved candidates — 2026-12-18
+
+A second full-size visual pass confirmed the previously recorded REWORK decisions for the remaining candidates in batches 31–34. It specifically confirmed clipped report/checklist/card content, a stray graphic fragment, clipped headings, and visible `SAAVEDRA TIDE` vessel markings on several samples. Batch 36 examples continue to require fictionalized identifiers/contact data and `SAMPLE / NOT FOR OPERATIONAL USE` safeguards. Detailed item-by-item findings are recorded in `docs/OEA-20-UNAPPROVED-CANDIDATES-VISUAL-REVIEW-2026-12-18.md` (commit `5d6417938d08ca007c02c8e6b05c74ef4127aad6`).
+
+No source image was changed or promoted. The corrected crane-slew derivative is still not committed as a repository asset; its status remains pending binary ingestion. Counts remain unchanged: 621 approved, 23 rework, and 1 owner-confirmation hold in the 645-row master register. This work does not certify 880/880 completion or browser/offline runtime behavior.
