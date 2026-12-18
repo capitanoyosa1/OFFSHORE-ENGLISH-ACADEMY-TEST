@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-full-image-audit-r12-20261218";
+const CACHE = "oea-course-v4-full-image-audit-r13-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -24,6 +24,14 @@ const MODULE_IMAGES = [
   "./assets/module-photos/16_master-interview.jpg"
 ];
 const CORE = [
+  // Six visually verified, previously approved phrase illustrations.
+  "./assets/generated_batches/OEA_batch27_25_separadas/i-didnt-catch-the-last-part.png",
+  "./assets/generated_batches/OEA_batch27_25_separadas/thats-a-good-point.png",
+  "./assets/generated_batches/OEA_batch28_25_separadas/im-just-heading-to-the-mess.png",
+  "./assets/generated_batches/OEA_batch28_25_separadas/ill-be-back-shortly.png",
+  "./assets/generated_batches/OEA_batch28_25_separadas/ill-take-care-of-it.png",
+  "./assets/generated_batches/OEA_batch28_25_separadas/im-not-sure-i-follow.png",
+
   // Newly approved 13-term image batch — included in install precache for offline lessons.
   // Existing approved visual recovered for the exact legacy term route.
   // Legacy offshore platform visual approved for vocabulary association.
