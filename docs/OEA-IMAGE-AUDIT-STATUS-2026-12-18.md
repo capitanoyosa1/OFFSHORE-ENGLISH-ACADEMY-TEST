@@ -293,3 +293,10 @@ Reviewed the three batch 30 sources and recorded their precise issues. Generated
 A standalone Leadership Style candidate has been generated and visually reviewed: captain briefing the crew on a vessel bridge, with four distinct leadership approaches (Democratic, Transformational, Situational, Servant), complete heading and board, English-only content. It remains a candidate pending binary upload and repository-side re-open verification.
 
 A triptych draft containing a Crew Appraisal panel was rejected for integration because it combines three terms in one image. Crew Appraisal still requires a standalone illustration. No original disposition changed and no candidate was promoted, mapped, or cached. Review log updated in commit `cb7326b03f2df6c8b73b53639ea88d6af28f8f92`.
+
+
+## Batch 30 continuation — standalone Crew Appraisal candidate
+
+A dedicated single-topic `CREW APPRAISAL` illustration was generated: an officer conducting an appraisal discussion with a crew member, with five complete criteria (Safety, Teamwork, Competence, Reliability, Development). It is English-only, fully framed, and uses the merchant-marine shipboard office setting. It remains a candidate pending repository binary upload and verification; no approval, map, or offline-cache changes were made. The review log was updated in commit `04d0e6eef65da7dd273fc91daf514d63d4f1e980`.
+
+The separate `LEADERSHIP STYLE` standalone candidate remains pending repository ingestion. The three-panel combined draft is not accepted as a term asset. Original files and dispositions remain unchanged.
