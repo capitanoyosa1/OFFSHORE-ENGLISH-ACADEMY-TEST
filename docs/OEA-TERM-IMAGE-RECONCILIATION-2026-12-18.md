@@ -11,50 +11,64 @@ The current 16 course-data files contain:
 - **91** additional module glossary entries.
 - **731** unique term records in the reconstructed scope.
 
-The earlier assignment-pass note claims 880 course vocabulary entries. The current 16 source files do not reproduce that total; the remaining 149 records are not itemized in the files/reports inspected. This audit does not invent missing terms.
+The earlier 880-entry summary is not reproduced by the current course files. The remaining 149 historical records are not itemized in the current source files/reports inspected. This audit does not invent missing terms.
 
-## Reconciled assignment state
+## Current reconciled assignment state
+
+The item-level CSV has been rebuilt from the current course-data rows, effective `TERM_IMAGES` declarations, Git tree, current approval register and service-worker CORE list.
 
 | Status | Count |
 |---|---:|
-| Existing approved image, working path, included in offline CORE | **496** |
-| No exact visual-map key | **231** |
-| Existing route not listed as approved in the master register | **4** |
+| Existing approved image, working path, included in offline CORE | **577** |
+| No current approved map key | **154** |
 | Broken mapped path | **0** |
-| Approved path missing from offline CORE | **0** |
+| Mapped route not approved / on HOLD / REWORK | **0** |
 | **Total unique records** | **731** |
 
-The four routes not approved in the current master register are:
+The prior CSV reported 496 approved assignments and 231 terms without a key. Reconciliation found **83 existing map declarations missing from that CSV**. After excluding six routes that were not eligible for use, the current verified approved assignment count is 577.
+
+## Six routes removed from course mapping
+
+These routes were removed from `js/oea-visual-map.js` and their image files removed from service-worker CORE. No original binaries were deleted.
+
+**Not listed as approved in the current master register:**
 - `crew rank` → `assets/terms/crew-rank-officers.jpg`
 - `rudder angle indicator` → `assets/terms/rudder-angle-indicator-passenger-ship.jpg`
 - `engine telegraph` → `assets/terms/engine-telegraph-photo.jpg`
 - `wheelhouse` → `assets/terms/watch-merchant-bridge.jpg`
 
-These files exist and are cached, but are not in the current approved register. They remain unresolved and were not promoted.
+**Reopened as REWORK_PENDING:**
+- `service due date` → `assets/approved_terms/service-due-date.png` (permanent Spanish translation embedded).
+- `rest hour record` → `assets/approved_terms/rest-hour-record.png` (unrelated project-status stamp embedded).
 
-## Safe assignments completed
+`squat effect` remains REWORK_PENDING and has no active course map route.
 
-Since the initial inventory, **60 additional terms** have been assigned approved, existing, offline-cached visuals. These were selected from the master register using direct term matches or clear maritime-context visual associations; no HOLD/REWORK assets were used. The assignments are recorded individually in the CSV.
+## Current approval-register state
 
-Two exact approved register matches from the initial pass are also mapped:
-- `I didn't catch the last part.` → `assets/generated_batches/OEA_batch27_25_separadas/i-didnt-catch-the-last-part.png`
-- `That's a good point.` → `assets/generated_batches/OEA_batch27_25_separadas/thats-a-good-point.png`
+The itemized master register contains **645 rows**:
+- **621 APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION**
+- **23 REWORK_PENDING**
+- **1 HOLD_OWNER_CONFIRMATION**
 
-Both assets were already approved, present in the Git tree and in service-worker CORE. No new artwork or cache entry was needed.
+The 20 individually reviewed unapproved candidates remain REWORK_PENDING and are not promoted. The separate HOLD for `professional-reference.png` remains excluded pending owner confirmation.
 
-## Reconciliation of the historical 94
+## Reuse and unused approved repertoire
 
-The historical summary of 78 missing keys, 11 broken paths and 5 unapproved images is not reproducible against the current 731 source records. Current static verification finds 291 no-key records and four mapped routes without approval, with zero broken paths. The 94-item manifest itself was not found. Therefore the historic 94 cannot be declared closed, and the count must not be mixed with this current source-derived inventory.
+The 577 approved term assignments currently use **484 unique image paths**. This means **93 term assignments reuse an image path already assigned to another term** (80 repeated-path groups). These existing repetitions require semantic review; they were not silently increased in this pass.
 
-## Integrity
+There are **137 approved register paths** not currently used by the 731 course-term records. These are potential candidates for the next assignment pass, but each proposed match must be semantically appropriate and must not be a HOLD or REWORK asset.
 
-- Course terms were extracted from all 16 current course-data files.
-- Map keys were parsed as complete quoted source lines to preserve apostrophes in phrase terms.
-- Image paths were compared against the recursive Git tree.
-- Approval was compared against the master approved-asset register.
-- Offline cache inclusion was checked against service-worker CORE.
-- Work remains on TEST branch; production `main` was not modified.
-- Static checks do not replace browser rendering or an actual offline installation/reopen test.
-- Current status was recalculated from the updated item-level CSV after the 60 additional assignments.
+## Offline and integrity checks
 
-Item-level detail: `docs/OEA-TERM-IMAGE-RECONCILIATION-2026-12-18.csv`.
+- All 577 currently assigned approved image paths exist in the Git tree.
+- All 577 are included in service-worker CORE.
+- No broken paths remain among the 731 current course terms.
+- Service-worker cache version: `oea-course-v4-full-image-audit-r27-20261218`.
+- The phrase terms `I didn't catch the last part.` and `That's a good point.` remain mapped to their approved existing illustrations.
+- The malformed trailing map insertion was removed; the phrase mappings remain in the `TERM_IMAGES` object.
+- Work remains on the TEST branch; production `main` was not modified.
+- These are static repository checks. Browser rendering, PWA installation and real offline reopening on Android/iOS remain untested.
+
+## Next work
+
+Continue with the 154 terms lacking an approved map key. Match only unused approved assets with a clear, recognizable visual relationship. Do not force an association when the image is too narrow, misleading or already assigned elsewhere. Keep REWORK and HOLD separate, and create new artwork only for terms with no suitable approved image.
