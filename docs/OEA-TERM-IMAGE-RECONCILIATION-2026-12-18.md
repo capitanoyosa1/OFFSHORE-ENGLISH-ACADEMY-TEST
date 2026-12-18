@@ -19,13 +19,13 @@ The item-level CSV has been rebuilt from the current course-data rows, effective
 
 | Status | Count |
 |---|---:|
-| Existing approved image, working path, included in offline CORE | **593** |
-| No current approved map key | **138** |
+| Existing approved image, working path, included in offline CORE | **602** |
+| No current approved map key | **129** |
 | Broken mapped path | **0** |
 | Mapped route not approved / on HOLD / REWORK | **0** |
 | **Total unique records** | **731** |
 
-The prior CSV reported 496 approved assignments and 231 terms without a key. Review of the JavaScript source found **184 mapping lines (143 unique normalized keys) misplaced inside the `meaningObserver` callback instead of the `TERM_IMAGES` object**, making the file syntactically invalid and those mappings inactive. They were restored to `TERM_IMAGES`; 83 of the restored keys correspond to current course terms and 60 are legacy aliases. After excluding six ineligible routes and completing 16 new approved assignments plus one improved match, the current verified approved assignment count is 593.
+The prior CSV reported 496 approved assignments and 231 terms without a key. Review of the JavaScript source found **184 mapping lines (143 unique normalized keys) misplaced inside the `meaningObserver` callback instead of the `TERM_IMAGES` object**, making the file syntactically invalid and those mappings inactive. They were restored to `TERM_IMAGES`; 83 of the restored keys correspond to current course terms and 60 are legacy aliases. After excluding six ineligible routes, completing 16 new approved assignments plus one improved match, and then adding nine further approved assignments, the current verified approved assignment count is 602.
 
 ## Six routes removed from course mapping
 
@@ -54,14 +54,14 @@ The 20 individually reviewed unapproved candidates remain REWORK_PENDING and are
 
 ## Reuse and unused approved repertoire
 
-The 593 approved term assignments currently use **501 unique image paths**. This means **92 term assignments reuse an image path already assigned to another term** (80 repeated-path groups). The latest pass reduced reuse by one and did not add any repeated path.
+The 602 approved term assignments currently use **510 unique image paths**. This means **92 term assignments reuse an image path already assigned to another term** (80 repeated-path groups). Both latest passes avoided adding repeated paths.
 
-There are **120 approved register paths** not currently used by the 731 course-term records. These are potential candidates for the next assignment pass, but each proposed match must be semantically appropriate and must not be a HOLD or REWORK asset.
+There are **111 approved register paths** not currently used by the 731 course-term records. These are potential candidates for the next assignment pass, but each proposed match must be semantically appropriate and must not be a HOLD or REWORK asset.
 
 ## Offline and integrity checks
 
-- All 593 currently assigned approved image paths exist in the Git tree.
-- All 593 are included in service-worker CORE.
+- All 602 currently assigned approved image paths exist in the Git tree.
+- All 602 are included in service-worker CORE.
 - No broken paths remain among the 731 current course terms.
 - Service-worker cache version: `oea-course-v4-full-image-audit-r27-20261218`.
 - The phrase terms `I didn't catch the last part.` and `That's a good point.` remain mapped to their approved existing illustrations.
@@ -82,4 +82,11 @@ New assignments: `current direction`, `crew competency record`, `worksite bounda
 
 Improved match: `appraisal record` now uses the approved `performance-evidence.png` illustration rather than sharing the competency-matrix illustration.
 
-Updated result: **593 assigned approved images; 138 terms still without an approved map key; 0 broken course-term paths; 0 mapped unapproved routes.**
+Updated result after the second r27 pass: **602 assigned approved images; 129 terms still without an approved map key; 0 broken course-term paths; 0 mapped unapproved routes.**
+
+
+## Second approved-image assignment pass — 2026-12-18 (r27)
+
+Nine further terms were assigned distinct, unused approved images: `cargo acceptance`, `transfer authorisation`, `connection integrity`, `offshore installation`, `document revision`, `emergency communication failure`, `conning command`, `watch alarm` and `hand signal`. All nine files were verified present, approved and already in service-worker CORE. No image path was reused.
+
+Current total: **602 approved mapped terms; 129 terms without an approved map key; 510 unique image paths; 92 repeated uses across 80 groups**. The 129 pending terms remain open for further approved-asset matching or new artwork where no suitable image exists.
