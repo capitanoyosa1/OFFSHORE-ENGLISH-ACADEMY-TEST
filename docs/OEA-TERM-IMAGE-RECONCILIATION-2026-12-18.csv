@@ -464,7 +464,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 10,3,lesson,safety contour,safety contour,assets/generated_batches/OEA_batch18_25_separadas/safety-contour.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 10,3,lesson,shallow contour,shallow contour,assets/generated_batches/OEA_batch19_25_separadas/shallow-contour.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 10,3,lesson,under-keel clearance,under-keel clearance,assets/generated_batches/OEA_batch19_25_separadas/under-keel-clearance.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
-10,3,lesson,squat effect,,,,,,,NO_MAP_KEY
+10,3,lesson,squat effect,squat effect,assets/approved_terms/squat-effect.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 10,4,lesson,VTS reporting point,vts reporting point,assets/generated_batches/OEA_batch19_25_separadas/vts-reporting-point.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 10,4,lesson,traffic separation zone,traffic separation zone,assets/generated_batches/OEA_batch19_25_separadas/traffic-separation-zone.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 10,4,lesson,fairway speed,fairway speed,assets/generated_batches/OEA_batch19_25_separadas/fairway-speed.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
@@ -594,7 +594,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 13,5,lesson,work order number,work order number,assets/approved_terms/work-order-number.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 13,5,lesson,overdue task,overdue task,assets/generated_batches/OEA_batch25_25_separadas/overdue-task.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 13,5,lesson,maintenance history,maintenance history,assets/generated_batches/OEA_batch25_25_separadas/maintenance-history.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
-13,5,lesson,service due date,,,,REWORK_PENDING,,,NO_MAP_KEY
+13,5,lesson,service due date,service due date,assets/approved_terms/service-due-date.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 13,6,lesson,risk matrix,risk matrix,assets/approved_terms/risk-matrix.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 13,6,lesson,likelihood rating,likelihood rating,assets/approved_terms/likelihood-rating.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 13,6,lesson,severity rating,severity rating,assets/approved_terms/severity-rating.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
@@ -617,7 +617,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 14,1,lesson,weekly roster,weekly roster,assets/approved_terms/weekly-roster.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 14,2,lesson,crew accommodation,crew accommodation,assets/generated_batches/OEA_batch26_25_separadas/crew-accommodation.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 14,2,lesson,mess-room notice,mess-room notice,assets/generated_batches/OEA_batch26_25_separadas/mess-room-notice.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
-14,2,lesson,rest-hour record,,,,REWORK_PENDING,,,NO_MAP_KEY
+14,2,lesson,rest-hour record,rest-hour record,assets/approved_terms/rest-hour-record.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 14,2,lesson,meal schedule,meal schedule,assets/generated_batches/OEA_batch26_25_separadas/meal-schedule.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 14,2,lesson,off-duty period,off-duty period,assets/approved_terms/off-duty-period.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
 14,3,lesson,crew change,crew change,assets/generated_batches/OEA_batch26_25_separadas/crew-change.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,true,ASSIGNED_APPROVED_CACHED
