@@ -978,9 +978,27 @@
     "revised ETA": "assets/generated_batches/OEA_batch31_25_separadas/estimated-time-of-arrival.png",
     "career progression": "assets/approved_terms/competency-matrix.png",
     "command endorsement": "assets/approved_terms/command-experience.png",
-    "appraisal record": "assets/approved_terms/competency-matrix.png",
+    "appraisal record": "assets/generated_batches/OEA_batch34_25_separadas/performance-evidence.png",
     "reporting line": "assets/generated_batches/OEA_batch36_25_separadas/communications-hierarchy.png",
     "conning officer": "assets/generated_batches/OEA_batch36_25_separadas/contingency-command.png",
+
+    // Additional exact/representative assignments from unused approved assets.
+    "current direction": "assets/generated_batches/OEA_batch34_25_separadas/tidal-stream-atlas.png",
+    "crew competency record": "assets/generated_batches/OEA_batch34_25_separadas/training-matrix.png",
+    "worksite boundary": "assets/generated_batches/OEA_batch33_25_separadas/no-go-area.png",
+    "function test": "assets/generated_batches/OEA_batch31_25_separadas/equipment-test.png",
+    "weather assessment": "assets/generated_batches/OEA_batch30_25_separadas/weather-window.png",
+    "voice evacuation message": "assets/generated_batches/OEA_batch32_25_separadas/shipboard-announcement.png",
+    "emergency contact point": "assets/generated_batches/OEA_batch36_25_separadas/distress-relay.png",
+    "crew response team": "assets/generated_batches/OEA_batch32_25_separadas/emergency-command-post.png",
+    "contamination control": "assets/generated_batches/OEA_batch33_25_separadas/pollution-prevention-equipment.png",
+    "damaged insulation": "assets/generated_batches/OEA_batch30_25_separadas/equipment-defect.png",
+    "deck loading plan": "assets/generated_batches/OEA_batch33_25_separadas/deck-cargo-securing-manual.png",
+    "material requisition": "assets/generated_batches/OEA_batch31_25_separadas/technical-supply-request.png",
+    "consignment tracking": "assets/generated_batches/OEA_batch31_25_separadas/offshore-logistics.png",
+    "temporary access boundary": "assets/generated_batches/OEA_batch32_25_separadas/keep-clear-zone.png",
+    "announcement priority": "assets/generated_batches/OEA_batch32_25_separadas/urgent-priority.png",
+    "bearing housing": "assets/generated_batches/OEA_batch34_25_separadas/visual-bearing.png",
 
   });
 
