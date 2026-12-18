@@ -17,7 +17,7 @@ The historical 94-item summary is not reproducible against the current course so
 - **0** mapped routes use an unapproved, HOLD or REWORK image.
 - The current itemized record is `docs/OEA-TERM-IMAGE-RECONCILIATION-2026-12-18.csv`.
 
-The previous CSV incorrectly listed 496 approved mappings and 231 missing keys. Rechecking the current source map found 83 existing declarations omitted from that CSV. Six ineligible routes were then removed, producing the verified 577/154 split.
+The previous CSV incorrectly listed 496 approved mappings and 231 missing keys. Source inspection found 184 mapping lines (143 unique normalized keys) placed inside the `meaningObserver` callback instead of the `TERM_IMAGES` object, which made the JavaScript invalid and the mappings inactive. These were restored to `TERM_IMAGES`; 83 restored keys match current course terms and 60 are legacy aliases. Six ineligible routes were then removed, producing the verified 577/154 split.
 
 ## Excluded routes
 
