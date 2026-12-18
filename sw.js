@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-term-listen-640-module-vocabulary-routing-r52-m1-vocabulary-images-20261218-image-display-3s-m1-glossary-fix-inline-translation-2s-preload-20261218-corrected-vocabulary-translations-v2-20261218-semantic-term-image-replacements-20261218-revert-unverified-image-alternatives-20261218-inspection-closeout-approved-replacement-20261218";
+const CACHE = "oea-course-v4-term-listen-640-module-vocabulary-routing-r52-m1-vocabulary-images-20261218-image-display-3s-m1-glossary-fix-inline-translation-2s-preload-20261218-corrected-vocabulary-translations-v2-20261218-semantic-term-image-replacements-20261218-revert-unverified-image-alternatives-20261218-inspection-closeout-approved-replacement-20261218-approved-fallback-route-reconciliation-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
