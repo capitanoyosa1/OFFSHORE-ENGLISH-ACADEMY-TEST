@@ -1,0 +1,14 @@
+filename,approved_asset_path,visual_map_path,service_worker_precache,status,runtime_verification
+competency-matrix.png,assets/approved_terms/competency-matrix.png,assets/approved_terms/competency-matrix.png,YES,INTEGRATED_IN_CODE_PRECACHE_RUNTIME_PENDING,NOT_TESTED
+distress-call.png,assets/approved_terms/distress-call.png,assets/approved_terms/distress-call.png,YES,INTEGRATED_IN_CODE_PRECACHE_RUNTIME_PENDING,NOT_TESTED
+echo-sounder-alarm-setting.png,assets/approved_terms/echo-sounder-alarm-setting.png,assets/approved_terms/echo-sounder-alarm-setting.png,YES,INTEGRATED_IN_CODE_PRECACHE_RUNTIME_PENDING,NOT_TESTED
+emergency-generator.png,assets/approved_terms/emergency-generator.png,assets/approved_terms/emergency-generator.png,YES,INTEGRATED_IN_CODE_PRECACHE_RUNTIME_PENDING,NOT_TESTED
+lifting-point-identification.png,assets/approved_terms/lifting-point-identification.png,assets/approved_terms/lifting-point-identification.png,YES,INTEGRATED_IN_CODE_PRECACHE_RUNTIME_PENDING,NOT_TESTED
+navigation-light-configuration.png,assets/approved_terms/navigation-light-configuration.png,assets/approved_terms/navigation-light-configuration.png,YES,INTEGRATED_IN_CODE_PRECACHE_RUNTIME_PENDING,NOT_TESTED
+position-sensor-integrity.png,assets/approved_terms/position-sensor-integrity.png,assets/approved_terms/position-sensor-integrity.png,YES,INTEGRATED_IN_CODE_PRECACHE_RUNTIME_PENDING,NOT_TESTED
+professional-reference.png,assets/approved_terms/professional-reference.png,assets/approved_terms/professional-reference.png,YES,INTEGRATED_IN_CODE_PRECACHE_RUNTIME_PENDING,NOT_TESTED
+rest-hour-record.png,assets/approved_terms/rest-hour-record.png,assets/approved_terms/rest-hour-record.png,YES,INTEGRATED_IN_CODE_PRECACHE_RUNTIME_PENDING,NOT_TESTED
+safety-message.png,assets/approved_terms/safety-message.png,assets/approved_terms/safety-message.png,YES,INTEGRATED_IN_CODE_PRECACHE_RUNTIME_PENDING,NOT_TESTED
+service-due-date.png,assets/approved_terms/service-due-date.png,assets/approved_terms/service-due-date.png,YES,INTEGRATED_IN_CODE_PRECACHE_RUNTIME_PENDING,NOT_TESTED
+squat-effect.png,assets/approved_terms/squat-effect.png,assets/approved_terms/squat-effect.png,YES,INTEGRATED_IN_CODE_PRECACHE_RUNTIME_PENDING,NOT_TESTED
+thruster-response-time.png,assets/approved_terms/thruster-response-time.png,assets/approved_terms/thruster-response-time.png,YES,INTEGRATED_IN_CODE_PRECACHE_RUNTIME_PENDING,NOT_TESTED
