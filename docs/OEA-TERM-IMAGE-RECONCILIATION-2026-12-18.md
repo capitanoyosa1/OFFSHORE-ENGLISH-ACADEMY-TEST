@@ -17,8 +17,8 @@ The earlier assignment-pass note claims 880 course vocabulary entries. The curre
 
 | Status | Count |
 |---|---:|
-| Existing approved image, working path, included in offline CORE | **436** |
-| No exact visual-map key | **291** |
+| Existing approved image, working path, included in offline CORE | **496** |
+| No exact visual-map key | **231** |
 | Existing route not listed as approved in the master register | **4** |
 | Broken mapped path | **0** |
 | Approved path missing from offline CORE | **0** |
@@ -34,7 +34,9 @@ These files exist and are cached, but are not in the current approved register. 
 
 ## Safe assignments completed
 
-Two exact approved register matches are now mapped:
+Since the initial inventory, **60 additional terms** have been assigned approved, existing, offline-cached visuals. These were selected from the master register using direct term matches or clear maritime-context visual associations; no HOLD/REWORK assets were used. The assignments are recorded individually in the CSV.
+
+Two exact approved register matches from the initial pass are also mapped:
 - `I didn't catch the last part.` → `assets/generated_batches/OEA_batch27_25_separadas/i-didnt-catch-the-last-part.png`
 - `That's a good point.` → `assets/generated_batches/OEA_batch27_25_separadas/thats-a-good-point.png`
 
@@ -53,5 +55,6 @@ The historical summary of 78 missing keys, 11 broken paths and 5 unapproved imag
 - Offline cache inclusion was checked against service-worker CORE.
 - Work remains on TEST branch; production `main` was not modified.
 - Static checks do not replace browser rendering or an actual offline installation/reopen test.
+- Current status was recalculated from the updated item-level CSV after the 60 additional assignments.
 
 Item-level detail: `docs/OEA-TERM-IMAGE-RECONCILIATION-2026-12-18.csv`.
