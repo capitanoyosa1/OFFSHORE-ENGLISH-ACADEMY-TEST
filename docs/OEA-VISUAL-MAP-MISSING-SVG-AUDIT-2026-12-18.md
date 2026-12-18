@@ -128,3 +128,13 @@ The other **20** same-basename candidates were deliberately not routed: they hav
 - Conflicting duplicate term keys: **zero**.
 - The remaining 53 broken SVG references consist of 33 with no same-basename candidate plus 20 whose same-basename candidate is not approved.
 - No claim is made that the full 880-image target, browser rendering, or offline reopen behavior has been certified.
+
+
+## Visual review of the 20 unapproved raster candidates
+
+All 20 same-basename candidates without an approved master-register row were opened and visually inspected individually. **0 approved; 20 remain REWORK_PENDING.** The issues include clipped titles/forms, ambiguous checklist states, a spelling error, identifiable vessel details, and operational-looking contact/position data. None was routed into the map or offline CORE.
+
+Detailed item-by-item findings: `docs/OEA-20-UNAPPROVED-CANDIDATES-VISUAL-REVIEW-2026-12-18.md`.
+
+The remaining 33 no-same-basename terms were also compared semantically against approved assets. Some related illustrations exist (for example watch relief/rotation for “watch”, personnel/command handover for “handover”, and passenger briefing for “briefing”), but these are narrower or different concepts, not reliable substitutes for the missing exact term illustrations. They remain unmapped pending a specific visual review or new artwork. No generic scene was promoted to an exact term image.
+
