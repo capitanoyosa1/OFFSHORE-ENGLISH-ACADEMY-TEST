@@ -427,3 +427,23 @@ The 11 r32 JPG files were uploaded by the repository owner to `assets/generated_
 - Master approved-asset register was not located among the accessible paths in this pass; its separate register-row reconciliation remains outstanding. No changes were made to `main`.
 
 This is static repository validation. Browser rendering, offline reopening, and a successful GitHub Pages workflow must still be checked before claiming full deployment verification.
+
+
+## r33 — three pending REWORK terms resolved — 2026-12-18
+
+The repository owner uploaded corrected English-only replacements to `assets/approved_terms/`. Each binary was fetched from the TEST branch and visually inspected:
+
+- `squat-effect.png`: offshore vessel illustration clearly showing reduced under-keel clearance; no embedded Spanish.
+- `service-due-date.png`: clean calendar/due-date illustration in English, without a fabricated operational date.
+- `rest-hour-record.png`: clean rest-hour log with Date, Work Hours, Rest Hours and Remarks; no unrelated project stamp.
+
+Integration completed:
+- Added exact semantic mappings and approved-term entries in `js/oea-visual-map.js`.
+- Added all three files to service-worker CORE; cache advanced to `oea-course-v4-full-image-audit-r33-20261218`.
+- Updated the three term rows in `docs/OEA-TERM-IMAGE-RECONCILIATION-2026-12-18.csv` to `ASSIGNED_APPROVED_CACHED`.
+- Updated the master approved-asset register to `APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION`.
+- Updated the historical generated-source ledger to `SUPERSEDED_BY_APPROVED_DERIVATIVE`; original source images remain retained.
+
+Static syntax validation passed for both `js/oea-visual-map.js` and `sw.js`. All three exact paths, mappings, cache entries, and reconciliation rows were re-fetched and confirmed in the TEST branch.
+
+Course vocabulary reconciliation is now **731/731 terms assigned** (no remaining `NO_MAP_KEY` rows). This closes the three outstanding vocabulary-image assignments. It does not certify the entire 880-image repository audit or browser/offline runtime: actual lesson rendering, service-worker installation, offline reload, and Pages deployment status remain to be checked. Production `main` remains untouched.
