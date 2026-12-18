@@ -174,3 +174,19 @@ Post-change static verification:
 - Cache: `oea-course-v4-full-image-audit-r16-20261218`.
 
 Browser rendering and offline reopen tests remain outstanding.
+
+
+
+## Five more semantic routes recovered — r17
+
+Five approved English-only contextual illustrations were visually checked and mapped: final status update → update; lifting permit → permission; standby instruction → instruction; crew retention → crew; unsafe condition → hazard. Four unique image paths were newly added to CORE (hazard's image was already cached).
+
+Post-change static verification:
+- 823 visual-map entries; **34** missing paths remain.
+- The 34 consist of **14** terms without a suitable approved equivalent and **20** unapproved/REWORK candidates.
+- 261 CORE image references; **0** missing CORE paths.
+- **0** missing service-worker image references.
+- **0** duplicate exact map keys.
+- Cache: `oea-course-v4-full-image-audit-r17-20261218`.
+
+Browser rendering and offline reopen tests remain outstanding.
