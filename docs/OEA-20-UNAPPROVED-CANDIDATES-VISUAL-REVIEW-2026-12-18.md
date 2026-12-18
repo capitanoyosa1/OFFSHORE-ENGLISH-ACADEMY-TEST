@@ -44,3 +44,14 @@ The four batch 36 candidates were also visually reviewed. They contain vessel id
 - Inspect each replacement individually before updating the master register, visual map, and offline precache.
 
 This review does not alter the original 194-row disposition ledger. Four batch 36 items were additional unregistered same-basename candidates and are documented here as REWORK_PENDING pending ledger reconciliation. No claim is made that the 880-image target or runtime/offline behavior is certified.
+
+
+
+## Master-register reconciliation — 2026-12-18
+
+All 20 reviewed candidates have now been added to `APPROVED-ASSET-REGISTER-ALL-2026-12-16.csv` with explicit `REWORK_PENDING` status. This is a disposition record only: it does not approve, copy, map, or cache any of the source images.
+
+- 16 entries (batches 26 and 30–34) already had corresponding rows in the separate 194-row pending ledger.
+- 4 batch 36 entries are supplemental to that 194-row ledger; they are now captured in the master register without changing the 194-row ledger's scope or row count.
+- The 20 source paths are unique in the master register.
+- All originals remain unchanged and none was added to `assets/approved_terms/`, the visual map, or service-worker CORE.
