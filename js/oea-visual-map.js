@@ -1837,6 +1837,10 @@
       if (re.test(p)) score[key] += 3;
       if (re.test(m)) score[key] += 1;
     }
+    // Explicit operational setting outranks incidental words from other contexts.
+    if (/bridge officer|bridge team|bridge operations|bridge communication|on the bridge|relief master|newly joined officer|platform control/.test(s)) score.bridge += 5;
+    if (/deck team|deck maintenance|deck work party|deck inspection|deck worksite|deck machinery|oil-contaminated deck|banksman|stores transfer/.test(s)) score.deck += 5;
+    if (/deck machinery|deck hydraulic|deck power pack/.test(s)) score.engine = Math.max(0, score.engine - 4);
     const selected = Object.entries(score).sort((a,b) => b[1]-a[1])[0];
     if (!selected || selected[1] === 0) return 'assets/assistant/instructores/08_instruccion_general_monitor.jpg';
     return ({
