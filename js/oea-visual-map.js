@@ -8,6 +8,7 @@
 
   // Exact vocabulary visuals: original offline diagrams, not generic scene substitutes.
   // Add mappings only when the visual directly teaches the named term.
+  const TERM_IMAGES = Object.freeze({
   
     'navigation light configuration': 'assets/approved_terms/navigation-light-configuration.png',
     'service due date': 'assets/approved_terms/service-due-date.png',
