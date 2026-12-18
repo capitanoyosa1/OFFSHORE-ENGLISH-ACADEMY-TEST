@@ -11,13 +11,13 @@ The historical 94-item summary is not reproducible against the current course so
 ## Current verified state
 
 - **731 unique course terms**: 640 lesson vocabulary entries plus 91 module glossary entries.
-- **593** have an approved image, an existing path and a service-worker CORE entry.
-- **138** have no current approved map key.
+- **602** have an approved image, an existing path and a service-worker CORE entry.
+- **129** have no current approved map key.
 - **0** broken mapped paths.
 - **0** mapped routes use an unapproved, HOLD or REWORK image.
 - The current itemized record is `docs/OEA-TERM-IMAGE-RECONCILIATION-2026-12-18.csv`.
 
-The previous CSV incorrectly listed 496 approved mappings and 231 missing keys. Source inspection found 184 mapping lines (143 unique normalized keys) placed inside the `meaningObserver` callback instead of the `TERM_IMAGES` object, which made the JavaScript invalid and the mappings inactive. These were restored to `TERM_IMAGES`; 83 restored keys match current course terms and 60 are legacy aliases. Six ineligible routes were removed. A further 16 terms were assigned unused approved images and one duplicate assignment was improved, producing the verified 593/138 split.
+The previous CSV incorrectly listed 496 approved mappings and 231 missing keys. Source inspection found 184 mapping lines (143 unique normalized keys) placed inside the `meaningObserver` callback instead of the `TERM_IMAGES` object, which made the JavaScript invalid and the mappings inactive. These were restored to `TERM_IMAGES`; 83 restored keys match current course terms and 60 are legacy aliases. Six ineligible routes were removed. A further 16 terms were assigned unused approved images and one duplicate assignment was improved, producing the verified 593/138 split, followed by nine further approved unique assignments to reach 602/129.
 
 ## Excluded routes
 
@@ -43,4 +43,4 @@ The 593 approved term routes use 501 unique image paths. There are 92 additional
 
 ## Next action
 
-Continue with the 138 terms lacking an approved map key. Use only clearly representative, unused approved assets; do not force semantic substitutions or reuse an image already assigned to another term. Keep unresolved terms pending new artwork or explicit rework.
+Continue with the 129 terms lacking an approved map key. Use only clearly representative, unused approved assets; do not force semantic substitutions or reuse an image already assigned to another term. Keep unresolved terms pending new artwork or explicit rework.
