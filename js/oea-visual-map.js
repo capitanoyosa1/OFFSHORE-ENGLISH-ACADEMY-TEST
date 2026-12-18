@@ -1814,16 +1814,40 @@
     Object.entries(TERM_IMAGES).map(([term, path]) => [normalize(term), path])
   ));
 
-  function instructorFor(value) {
-    const text = normalize(value);
-    if (/dynamic positioning|\bdp\b|dp console|thruster allocation|position reference|consequence analysis|joystick|station keeping|dp capability/.test(text)) return 'assets/assistant/instructores/03_consola_dp.jpg';
-    if (/bow control|forecastle|foredeck|bow station|anchor handling|windlass|forward mooring|bow thruster/.test(text)) return 'assets/assistant/instructores/02_controles_de_proa.jpg';
-    if (/mooring|socaire|bollard|fairlead|capstan|winch|heaving line|tugger|mooring line/.test(text)) return 'assets/assistant/instructores/04_socaire.jpg';
-    if (/engine|machinery|generator|pump|compressor|valve|maintenance|lubricat|cooling|fuel|electrical|hydraulic|workshop|pressure transducer/.test(text)) return 'assets/assistant/instructores/06_departamento_de_maquinas.jpg';
-    if (/galley|kitchen|cook|catering|food hygiene|food preparation|cold room|provision|meal service/.test(text)) return 'assets/assistant/instructores/07_cocina.jpg';
-    if (/deck operation|deck inspection|cargo|loading|discharg|crane|lifting|hose handling|lashing|rigging|worksite|permit to work|safety|fire|emergency|muster|lifeboat|risk|hazard|medical|injury|spill|evacuation|man overboard|platform|offshore|rig|installation|personnel transfer|wellhead|subsea|weather|wind|wave|current|sea state|swell|visibility/.test(text)) return 'assets/assistant/instructores/05_cubierta.jpg';
-    if (/chart table|chartroom|nautical chart|passage plan|chart correction|bearing|route planning|navigation|bridge watch|watchkeeping|\bwatch\b|handover|takeover|watch relief|logbook|standing order|standing instruction|conning|wheelhouse|bridge wing|helm|radar|ecdis|compass|gyro|course alteration|vessel position/.test(text)) return 'assets/assistant/instructores/01_mesa_de_cartas.jpg';
-    return 'assets/assistant/instructores/08_instruccion_general_monitor.jpg';
+  // Scenario-first instructor routing. The lesson's actual scenario is weighted above
+  // generic words in a question, objective or module title to prevent false matches.
+  function instructorFor(spoken, scenario, lessonMeta) {
+    const s = normalize(scenario || '');
+    const p = normalize(spoken || '');
+    const m = normalize(lessonMeta || '');
+    const score = {
+      dp: 0, bow: 0, mooring: 0, engine: 0, galley: 0, deck: 0, bridge: 0
+    };
+    const rules = [
+      ['dp', /dynamic positioning|\bdp\b|dp console|thruster allocation|position reference|consequence analysis|joystick|station keeping|dp capability|reference system|power management/],
+      ['bow', /bow control|forecastle|foredeck|bow station|anchor handling|windlass|forward mooring|bow thruster|anchor party|anchor windlass/],
+      ['mooring', /mooring|socaire|bollard|fairlead|capstan|winch|heaving line|tugger|mooring line|alongside|breast line|spring line/],
+      ['engine', /engine room|engine-room|machinery|generator|pump|compressor|valve|maintenance|lubricat|cooling|fuel|electrical|hydraulic|workshop|pressure transducer|motor|boiler|purifier/],
+      ['galley', /galley|kitchen|cook|catering|food hygiene|food preparation|cold room|provision|meal service/],
+      ['deck', /deck operation|deck inspection|cargo|loading|discharg|crane|lifting|hose handling|lashing|rigging|worksite|permit to work|safety|fire|emergency|muster|lifeboat|risk|hazard|medical|injury|spill|evacuation|man overboard|platform|offshore|rig|installation|personnel transfer|wellhead|subsea|weather|wind|wave|current|sea state|swell|visibility|passenger transfer|rescue/],
+      ['bridge', /chart table|chartroom|nautical chart|passage plan|chart correction|bearing|route planning|navigation|bridge watch|watchkeeping|\bwatch\b|handover|takeover|watch relief|logbook|standing order|standing instruction|conning|wheelhouse|bridge wing|helm|radar|ecdis|compass|gyro|course alteration|vessel position|collision avoidance|lookout|pilotage|restricted visibility/]
+    ];
+    for (const [key, re] of rules) {
+      if (re.test(s)) score[key] += 8;
+      if (re.test(p)) score[key] += 3;
+      if (re.test(m)) score[key] += 1;
+    }
+    const selected = Object.entries(score).sort((a,b) => b[1]-a[1])[0];
+    if (!selected || selected[1] === 0) return 'assets/assistant/instructores/08_instruccion_general_monitor.jpg';
+    return ({
+      dp:'assets/assistant/instructores/03_consola_dp.jpg',
+      bow:'assets/assistant/instructores/02_controles_de_proa.jpg',
+      mooring:'assets/assistant/instructores/04_socaire.jpg',
+      engine:'assets/assistant/instructores/06_departamento_de_maquinas.jpg',
+      galley:'assets/assistant/instructores/07_cocina.jpg',
+      deck:'assets/assistant/instructores/05_cubierta.jpg',
+      bridge:'assets/assistant/instructores/01_mesa_de_cartas.jpg'
+    })[selected[0]];
   }
   function termImage(value) {
     const key = normalize(value);
@@ -1835,13 +1859,20 @@
       return { kind:'term', term:spoken, src:moduleIndex >= 1 && moduleIndex <= 6 ? moduleGlossaryImage(moduleIndex, spoken) : termImage(spoken) };
     }
     if (button.closest('.term-audio')) return { kind:'term', term:spoken, src:termImage(spoken) };
+    const moduleIndex = Number(window.mi ?? window.oeaModuleIndex ?? 0);
+    const lessonIndex = Number(window.li ?? window.oeaLessonIndex ?? 0);
+    const lesson = window.COURSE_MODULES?.[moduleIndex]?.lessons?.[lessonIndex] || null;
+    const lessonContent = lesson?.content || {};
     const lessonArea = [
       document.getElementById('lessonModule')?.textContent || '',
-      document.getElementById('lessonTitle')?.textContent || '',
-      document.getElementById('lessonObjective')?.textContent || '',
+      lesson?.title || document.getElementById('lessonTitle')?.textContent || '',
+      lessonContent.objective || document.getElementById('lessonObjective')?.textContent || '',
       button.closest('.content')?.id || ''
     ].join(' ');
-    return { kind:'instructor', sceneSrc:instructorFor(spoken + ' ' + lessonArea) };
+    // Scenario text is the strongest signal; the spoken sentence and section are
+    // secondary. This keeps a generic question inside its real onboard situation.
+    const sceneSrc = instructorFor(spoken, lessonContent.scenario || '', lessonArea);
+    return { kind:'instructor', sceneSrc, scenario:lessonContent.scenario || '', lesson:lesson?.title || '' };
   }
 
   document.addEventListener('click', event => {
