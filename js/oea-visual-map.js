@@ -910,6 +910,7 @@
       img.className = 'oea-term-image';
       img.loading = 'lazy';
       img.decoding = 'async';
+      img.onerror = () => { img.remove(); };
       img.style.cssText = 'display:block;width:100%;max-width:360px;max-height:180px;object-fit:contain;object-position:left center;margin:8px 0 2px;border-radius:8px;background:#e7eef1;';
       node.appendChild(img);
     }
