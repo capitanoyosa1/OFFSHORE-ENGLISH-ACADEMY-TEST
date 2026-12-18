@@ -85,3 +85,12 @@ The four source images were reopened and checked individually at their stored di
 - `readiness-declaration.png`: the dialogue names the vessel and makes an unqualified statement that crew, equipment, and systems are ready to proceed. Redesign as an explicitly fictional classroom example with a visible `SAMPLE — NOT FOR OPERATIONAL USE` marking and neutral wording such as `Readiness is being reviewed`, not a real operational authorization.
 
 All four remain `REWORK_PENDING`. Originals remain unchanged and excluded from the approved route map and offline CORE.
+
+
+## Batch 36 — first replacement candidate generated
+
+A new standalone `CRITICAL MESSAGE FORMAT` teaching illustration was generated after confirming the source's vessel identity, precise position, and medical-emergency particulars. The candidate replaces those with `SAMPLE VESSEL`, `SAMPLE ONLY`, and `TRAINING EXERCISE`; it retains the five message fields and prominently displays `SAMPLE — NOT FOR OPERATIONAL USE`. The full board is visible and the content is English-only.
+
+Working candidate: `/mnt/data/wide_crisp_colorful_illustrated_poster_style_sce.png` (1536 × 1024).
+
+This is a generated candidate only. It has not been uploaded to TEST, re-opened from GitHub, approved, mapped, or cached. Original batch 36 source remains unchanged and `REWORK_PENDING`.
