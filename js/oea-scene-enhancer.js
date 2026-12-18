@@ -73,14 +73,16 @@
       return;
     }
     if (visual.kind === 'instructor') {
-      const instructor = document.getElementById('oeaAssistantImage');
-      if (instructor && img.getAttribute('src') !== instructor.getAttribute('src')) img.src = instructor.src;
+      // Instructor panel uses a fixed local scene background. Never retain the
+      // previous term image or an obsolete instructor portrait in this bubble.
       const lesson = getLessonText();
       const backdrop = visual.sceneSrc || chooseScene(lesson, phrase) || 'assets/bridge-navigation.jpg';
       bubble.style.backgroundImage = 'linear-gradient(rgba(7,24,39,.28),rgba(7,24,39,.58)),url("' + backdrop + '")';
       bubble.style.backgroundSize = 'cover';
       bubble.style.backgroundPosition = 'center';
-      img.alt = 'Maritime English instructor teaching in the relevant shipboard area';
+      img.removeAttribute('src');
+      img.style.display = 'none';
+      img.alt = '';
       lastPhrase = phrase;
       pendingClick = false;
       return;
