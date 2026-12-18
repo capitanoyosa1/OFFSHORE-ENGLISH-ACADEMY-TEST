@@ -143,3 +143,15 @@ The generation attempt for `readiness-declaration.png` returned unrelated Emerge
 - Readiness Declaration: no acceptable standalone replacement generated; topic-mismatched drafts rejected.
 
 All original sources remain unchanged and `REWORK_PENDING`. No candidate has been approved, added to approved_terms, visual map, or service-worker CORE.
+
+
+## Batch 36 — Readiness Declaration attempts continued; drafts rejected
+
+The latest attempts produced:
+1. A standalone form with checked items and a prominent `READY` stamp, implying an actual operational readiness determination.
+2. A second signed declaration with all readiness items checked and another `READY` stamp.
+3. A three-topic triptych combining Emergency Call Sign, Emergency Contact List, and Readiness Declaration, with a “READY FOR SAFE OPERATIONS” conclusion.
+
+All three are rejected for this learning asset. The first two visually imply that a real vessel/crew/equipment readiness review has been completed; the third violates the requirement for one standalone image per vocabulary term and still implies clearance to operate.
+
+No Readiness Declaration replacement is accepted. A valid candidate must be standalone, clearly labeled `SAMPLE — NOT FOR OPERATIONAL USE`, show review fields as blank/unchecked or `UNDER REVIEW`, and avoid signatures, completion stamps, or language declaring the vessel ready to proceed. The source remains unchanged and `REWORK_PENDING`.
