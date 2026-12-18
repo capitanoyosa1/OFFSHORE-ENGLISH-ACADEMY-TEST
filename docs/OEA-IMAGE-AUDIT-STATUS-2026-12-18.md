@@ -324,3 +324,12 @@ Candidate is not yet uploaded to TEST, approved, mapped, or cached. Original sou
 ## Batch 36 generation quality gate
 
 Generated drafts intended for Emergency Call Sign and Emergency Contact List repeatedly rendered Critical Message Format instead. These topic-mismatched drafts have been rejected and are not counted as corrected candidates. No batch 36 image was integrated or promoted. The detailed rejection and remaining replacement specifications are recorded in the 20-candidate visual review report (commit `7616b15c6f012f6bc8ad6941eee3230c553bf8cb`).
+
+
+## Batch 36 continuation — two standalone candidates prepared
+
+Two distinct batch 36 candidates were generated and visually reviewed:
+- Emergency Call Sign: VHF radio transmission using `SAMPLE VESSEL`, plus a checklist of call sign, nature of emergency, position, and intention.
+- Emergency Contact List: Coast Guard, Port Control, Offshore Platform, Medical/Medevac, Company DPA, and MRCC categories; all contact values are placeholders (`NOT FOR USE` / `SAMPLE ONLY`) and the panel is marked `TRAINING EXAMPLE — NOT FOR OPERATIONAL USE`.
+
+Both remain candidates pending exact binary ingestion and repository-side re-open verification. Readiness Declaration attempts continued to return unrelated Emergency Call Sign art or a combined triptych, so those drafts were rejected. No original status changed; no candidate was promoted, mapped, or cached. Detailed review: `docs/OEA-20-UNAPPROVED-CANDIDATES-VISUAL-REVIEW-2026-12-18.md` (commit `59d316144f212ddd78fd54236c7cda92e8e3b622`).
