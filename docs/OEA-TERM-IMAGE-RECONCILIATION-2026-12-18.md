@@ -54,9 +54,9 @@ The 20 individually reviewed unapproved candidates remain REWORK_PENDING and are
 
 ## Reuse and unused approved repertoire
 
-The 577 approved term assignments currently use **484 unique image paths**. This means **93 term assignments reuse an image path already assigned to another term** (80 repeated-path groups). These existing repetitions require semantic review; they were not silently increased in this pass.
+The 593 approved term assignments currently use **501 unique image paths**. This means **92 term assignments reuse an image path already assigned to another term** (80 repeated-path groups). The latest pass reduced reuse by one and did not add any repeated path.
 
-There are **137 approved register paths** not currently used by the 731 course-term records. These are potential candidates for the next assignment pass, but each proposed match must be semantically appropriate and must not be a HOLD or REWORK asset.
+There are **120 approved register paths** not currently used by the 731 course-term records. These are potential candidates for the next assignment pass, but each proposed match must be semantically appropriate and must not be a HOLD or REWORK asset.
 
 ## Offline and integrity checks
 
