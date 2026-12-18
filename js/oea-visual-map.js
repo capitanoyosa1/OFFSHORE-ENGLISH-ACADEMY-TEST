@@ -7,6 +7,23 @@
   if (window.OEAVisualMapperInstalled) return;
   window.OEAVisualMapperInstalled = true;
 
+  // Approved, distinct lesson-level illustrations (audit r41).
+  const LESSON_IMAGES = Object.freeze([
+    { match: /watch handover|bridge watch/, path: 'assets/generated_batches/OEA_batch26_25_separadas/watch-rotation.png' },
+    { match: /weather conditions/, path: 'assets/generated_batches/weather-observation.png' },
+    { match: /\bstandby\b/, path: 'assets/generated_batches/standby-area.png' },
+    { match: /requesting spare parts/, path: 'assets/generated_batches/spare-parts-request.png' },
+    { match: /daily reports/, path: 'assets/generated_batches/OEA_batch31_25_separadas/daily-vessel-report.png' },
+    { match: /oil spill/, path: 'assets/generated_batches/oil-contaminated-deck.png' },
+    { match: /crane operations/, path: 'assets/generated_batches/OEA_batch33_25_separadas/crane-load-chart.png' },
+    { match: /cargo securing/, path: 'assets/generated_batches/OEA_batch20_25_separadas/cargo-securing-plan.png' },
+    { match: /platform approach/, path: 'assets/generated_batches/approach-corridor.png' },
+    { match: /crew transfer/, path: 'assets/generated_batches/OEA_batch23_25_separadas/crew-transfer-log.png' },
+    { match: /passenger briefing/, path: 'assets/generated_batches/task-briefing.png' },
+    { match: /supervising work/, path: 'assets/generated_batches/stop-work-authority.png' },
+    { match: /cargo transfer/, path: 'assets/generated_batches/OEA_batch36_25_separadas/transfer-postponement.png' },
+  ]);
+
   // Exact vocabulary visuals: original offline diagrams, not generic scene substitutes.
   // Add mappings only when the visual directly teaches the named term.
   const TERM_IMAGES = Object.freeze({
@@ -1143,6 +1160,8 @@
 
   function sceneFor(value) {
     const text = normalize(value);
+    const lessonImage = LESSON_IMAGES.find(item => item.match.test(text));
+    if (lessonImage) return lessonImage.path;
     // Specific shipboard locations take priority over broad terms such as "operation" or "communication".
     if (/chart table|chartroom|nautical chart|passage plan|chart correction|bearing|route planning|navigation|bridge watch|watchkeeping/.test(text)) return 'assets/01_mesa_de_cartas.jpg';
     if (/bow control|forecastle control|foredeck station|bow station|anchor handling|windlass|forward mooring|bow thruster control/.test(text)) return 'assets/02_controles_de_proa.jpg';
