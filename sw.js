@@ -24,6 +24,8 @@ const MODULE_IMAGES = [
   "./assets/module-photos/16_master-interview.jpg"
 ];
 const CORE = [
+  "./assets/approved_terms/service-due-date.png",
+  "./assets/approved_terms/rest-hour-record.png",
   // Two approved English-only examples: stock availability and stop-work pause.
   "./assets/generated_batches/OEA_batch31_25_separadas/spare-stock-availability.png",
   "./assets/generated_batches/OEA_batch36_25_separadas/operational-pause.png",
