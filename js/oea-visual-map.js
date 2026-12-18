@@ -954,7 +954,8 @@
   }
   function termImage(value) {
     const key = normalize(value);
-    const mapped = NORMALIZED_TERM_IMAGES[key] || '';\n    return mapped && VERIFIED_LOCAL_TERM_IMAGES.has(mapped) ? mapped : generatedTermVisual(value);
+    const mapped = NORMALIZED_TERM_IMAGES[key] || '';
+    return mapped && VERIFIED_LOCAL_TERM_IMAGES.has(mapped) ? mapped : generatedTermVisual(value);
   }
   function activeContext(button, spoken) {
     const isTerm = !!button.closest('.term-audio');
