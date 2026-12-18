@@ -144,3 +144,14 @@ Al contrastar el registro maestro con el ledger de integración se encontraron *
 El registro aprobado queda ahora en **611 rutas únicas**, todas existentes: **235** en `assets/approved_terms/` y **376** en carpetas de tanda. De las 611, 584 aparecen en el mapa visual y 176 aparecen literalmente en el service worker. El inventario físico se actualizó para marcar esas 13 rutas como incluidas en el registro aprobado.
 
 La aprobación es didáctica. El estado de ejecución sigue siendo `INTEGRATED_IN_CODE_PRECACHE_RUNTIME_PENDING` para las 13; no se declara prueba real de renderizado ni de reapertura offline.
+
+
+## Addendum — recuperación de ruta heredada “shore office” (17 dic 2026)
+
+Se reconcilió una de las 68 rutas heredadas ausentes: el término **shore office** ya tenía una imagen fuente exacta en `assets/generated_batches/OEA_batch31_25_separadas/shore-based-operations-office.png`, y esa misma ruta constaba en el registro maestro de aprobaciones. Por tanto, no se promovió un HOLD ni se infirió una aprobación: se reutilizó una imagen ya aprobada.
+
+- `js/oea-visual-map.js`: la clave `shore office` ahora apunta a esa ruta aprobada existente.
+- `sw.js`: se añadió la misma ruta a `CORE` para precache de instalación y uso offline.
+- `docs/OEA-EFFECTIVE-MAP-68-UNRESOLVED-ROUTES-2026-12-17.csv`: la fila quedó como `RESOLVED_APPROVED_REGISTERED_SOURCE`.
+
+Resultado del ledger de rutas: **1 resuelta y 67 todavía abiertas**. De las abiertas, **33** tienen un archivo homónimo en una carpeta de tanda pero siguen HOLD/no aprobadas; **33** no tienen candidato exacto. Los originales se conservaron. El precache fue corregido en código, pero requiere prueba real de instalación y reapertura offline antes de declarar runtime verificado.
