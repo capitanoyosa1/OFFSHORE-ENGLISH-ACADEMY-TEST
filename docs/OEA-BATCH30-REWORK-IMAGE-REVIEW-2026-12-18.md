@@ -47,3 +47,12 @@ Working file: `/mnt/data/a_crisp_clean_brightly_lit_anime_style_illustra.png` (1
 Visual caution: the progress bars are generic visual indicators, not a completed appraisal record or real rating. The illustration must be presented as a teaching example only if integrated.
 
 This remains a candidate, not an approval. It has not been uploaded to the repository, added to `assets/approved_terms/`, visual map, or service-worker CORE. Original `crew-appraisal.png` remains unchanged and `REWORK_PENDING`.
+
+
+## Command Philosophy candidate selection and consolidated package
+
+A standalone Command Philosophy candidate was selected after full-size comparison. The selected artwork presents a bridge briefing with four principles: Safety First, Teamwork Always, Operational Excellence, and Respect & Integrity. Unlike the alternate draft, its principle labels are not obstructed by foreground crew members. The combined three-panel triptych remains rejected as an integration asset.
+
+A consolidated working package was prepared locally as `/mnt/data/OEA_REWORK_PACK_V2.zip`. It contains six standalone candidates: Crane Slew Limit, Inspection Close-Out, Inspection Due List, Leadership Style, Crew Appraisal, and Command Philosophy, plus a README with strict pending-disposition notes.
+
+The package is a handoff bundle only. None of the six files has been ingested into GitHub TEST or reopened from the repository. Therefore all source images remain unchanged and REWORK_PENDING; no master-register, approved_terms, visual-map, or service-worker CORE changes are authorized by this package. The Crew Appraisal checkmarks/progress indicators are illustrative and not a real performance assessment.
