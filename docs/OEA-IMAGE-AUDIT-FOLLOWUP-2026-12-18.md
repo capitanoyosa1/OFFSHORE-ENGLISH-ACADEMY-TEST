@@ -31,12 +31,37 @@ The 33 package files were checked individually in a contact-sheet review, with c
 - The two fallback routes exist and are already approved in the master register.
 
 ## Master approval register after this review
-The master register now contains 670 rows:
-- 647 `APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION`
-- 22 `REWORK_PENDING`
+The master register contains 670 rows:
+- 660 `APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION`
+- 9 `REWORK_PENDING`
 - 1 `HOLD_OWNER_CONFIRMATION`
 
-The 23 approvals are didactic visual approvals only. They are not technical or operational certifications.
+The 13 newly promoted records were individually checked as clear, recognizable vocabulary cues. The practical standard accepts them as visual aids despite modest source resolution; this does not certify their text as operational data or the images as technical references.
+
+The 9 remaining REWORK records are:
+- `inspection-due-list.png` — Spanish translation remains embedded in the title area.
+- `inspection-close-out.png` — Spanish translation remains embedded in the title area.
+- `message-acknowledgement.png` — title is visibly clipped.
+- `crane-slew-limit.png` — the sign misspells “CRANE”.
+- `emergency-response-party.png` — scene reads as a crew meeting rather than a response party in action.
+- `shipboard-pollution-response-plan.png` — document/title is clipped and unreadable.
+- `emergency-contact-list.png` — contains realistic-looking phone numbers; do not publish as contact data.
+- `designated-work-leader.png` — unrelated DP Console banner.
+- `sign-on-record.png` — sample name and signature are visible.
+
+The separate HOLD remains `professional-reference.png`; it contains a personal name and still requires owner confirmation or a fictional replacement.
+
+## Recovered source archives and candidates
+A new Library search and inspection recovered additional source material not present in the prior repository-only check:
+
+- `OEA_6_tandas_27_paneles_2026-12-14.zip`: 27 separated JPEG panels, with a manifest naming six source collages (T01–T06). The panels are 500–1,402 px wide and remain explicitly unreviewed. Several are partial crops, split compositions or repeated scenes; none was auto-approved or mapped.
+- `OEA-IMAGE-AUDIT-PACKAGE-2026-12-17.zip`: four collage JPGs (`oea_batch_1.jpg` through `oea_batch_4.jpg`), an indexed contact sheet, an inventory CSV and a 45-row REWORK list. Its README states the archive contains 158 PNGs and is a candidate/audit package, not an integration or approval package.
+- `OEA_batch01_20_panels.zip` and `OEA_batch05_20_panels.zip`: 20 panel files each. They are retained as recovered source candidates; no term assignment or approval is inferred from filenames.
+- `OEA_REWORK_DERIVATIVES_2026-12-18.zip`: corrected full-size candidates for inspection due list, inspection close-out and crane slew limit.
+- `OEA_REWORK_PACK_V3.zip`: candidates for command philosophy, leadership style, crew appraisal and critical message format, plus duplicate inspection/crane candidates.
+- `OEA_BATCH36_REWORK_CANDIDATES_2026-12-18.zip`: candidates for emergency call sign, emergency contact list and readiness declaration.
+
+These ZIPs were inspected for contents and previewed. The corrected candidates are not yet committed to the TEST repository, so they are not counted as integrated or as replacements in the master register. The recovered early-batch panels and collages are also not yet term-reconciled or approved.
 
 ## 880-image target remains open
 This follow-up does not certify the 880-image goal. The authoritative 880-item source list is still not recovered; the available historical draft has 885 rows and source material for batches 1–12 remains incomplete. Do not treat duplicate storage paths as additional unique illustrations or infer that the repository's 1,021 raster paths satisfy the 880-unique-image target.
