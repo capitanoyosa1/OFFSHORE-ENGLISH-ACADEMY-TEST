@@ -90,3 +90,8 @@ Updated result after the second r27 pass: **602 assigned approved images; 129 te
 Nine further terms were assigned distinct, unused approved images: `cargo acceptance`, `transfer authorisation`, `connection integrity`, `offshore installation`, `document revision`, `emergency communication failure`, `conning command`, `watch alarm` and `hand signal`. All nine files were verified present, approved and already in service-worker CORE. No image path was reused.
 
 Current total: **602 approved mapped terms; 129 terms without an approved map key; 510 unique image paths; 92 repeated uses across 80 groups**. The 129 pending terms remain open for further approved-asset matching or new artwork where no suitable image exists.
+
+
+## Assignment pass r28 — 2026-12-18
+
+Four terms were assigned distinct, unused approved assets: `deficient lighting` → `emergency-lighting.png`; `hose assembly certificate` → `hose-pressure-certificate.png`; `cargo manifest discrepancy` → `cargo-delivery-discrepancy.png`; `requisition approval` → `shore-office-approval.png`. The two assets not previously in service-worker CORE were added to precache. Current totals: **606/731 assigned**, **125 without approved map keys**, **0 broken paths**, **0 active unapproved routes**, **514 unique paths**, and **92 repeated uses**. Static verification only; browser rendering and offline reopening remain pending.
