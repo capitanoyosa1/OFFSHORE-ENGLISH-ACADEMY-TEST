@@ -91,3 +91,32 @@ Se abrieron los 34 PNG pendientes de las tandas 35–38 a tamaño completo y se 
 **Balance de rescate de tandas 35–38: 4 recuperables mediante edición derivada y 30 que requieren rediseño/reconstrucción.** Los 34 originales permanecen intactos. No se han generado todavía las imágenes derivadas ni se han integrado como aprobadas.
 
 La fase de rescate debe producir copias nuevas en carpetas de revisión, conservar los originales, validar terminología/seguridad y someter los resultados a aprobación antes de sustituir referencias en el curso.
+
+
+## Auditoría de integración del mapa visual — 2026-12-17
+
+Se inspeccionó el archivo real `js/oea-visual-map.js` de esta rama.
+
+- Entradas de mapeo término → recurso encontradas: **839**.
+- Rutas de recurso distintas: **819**.
+- Extensiones en las rutas: **583 PNG, 211 SVG y 45 JPG**.
+- Se detectaron **15 rutas repetidas** dentro del mapa (20 entradas de mapeo adicionales sobre las 819 rutas únicas). Repetir una ruta no equivale automáticamente a duplicar el archivo: puede ser una referencia compartida por más de un término, pero requiere validación semántica.
+- El mapa contiene referencias bajo `assets/approved_terms/`, `assets/terms/` y `assets/generated_batches/`.
+
+### Qué demuestra y qué no demuestra
+- Las 839 entradas demuestran que existen referencias declaradas en el mapa de vocabulario.
+- No demuestran que los 819 archivos binarios estén presentes, que abran correctamente, que sean imágenes distintas, que estén aprobados individualmente o que cubran exactamente las 880 imágenes recibidas.
+- El service worker indica que varios recursos se almacenan al primer acceso exitoso en línea; por tanto, estar referenciado en el mapa tampoco demuestra que ya esté descargado y disponible offline.
+- No se puede calcular todavía el total de imágenes físicas integradas ni declarar cerrada la auditoría de 880: falta un inventario de archivos reales por ruta, contraste binario y reconciliación con las 38 tandas.
+
+### Corrección de estado
+La cifra **417** corresponde a candidatas aprobadas visualmente en las tandas 15–38, no a 417 imágenes físicamente integradas. Las **176** restantes de esas tandas son rework/corrección según el desglose individual. Las tandas 13–14 suman otras 50 sin decisión individual. Las tandas 1–12 siguen sin reconciliación completa. No debe presentarse la cifra anterior de 341 como integración comprobada: el registro disponible no la respalda con un inventario de archivos físicos.
+
+### Próximo control obligatorio
+Generar un inventario físico recursivo de `assets/` en el repositorio y cruzarlo con:
+1. las 819 rutas únicas del mapa;
+2. la lista de originales de las 38 tandas;
+3. los estados APPROVED, HOLD, REWORK y NOT REVIEWED;
+4. los recursos precargados o descargados dinámicamente por el service worker.
+
+Solo después de ese cruce se podrá informar cuántas de las 880 están presentes, integradas, aprobadas, duplicadas, faltantes o pendientes. No se modificaron imágenes, rutas, el curso ni la rama principal en esta auditoría.
