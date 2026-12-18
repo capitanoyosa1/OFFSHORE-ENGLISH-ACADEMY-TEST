@@ -30,3 +30,7 @@ The deployment workflow now checks:
 
 ## Branch safety
 Changes are confined to `image-inventory-audit-2026-12-15`. The `main` branch was not modified.
+
+
+## Deployment validation update
+The workflow's route parser reads the generated map entries line-by-line so terms containing apostrophes remain valid. The legacy one-off transfer-postponement path assertion was removed; the workflow now validates the complete 640-route map and its offline-cache coverage directly.
