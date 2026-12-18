@@ -9,6 +9,7 @@
 
   // Approved, distinct lesson-level illustrations (audit r41).
   const LESSON_IMAGES = Object.freeze([
+    { match: /leadership questions/, path: 'assets/generated_batches/OEA_batch30_25_separadas/leadership-style.png' },
     { match: /daily reports/, path: 'assets/generated_batches/OEA_batch31_25_separadas/daily-vessel-report.png' },
     { match: /cargo transfer/, path: 'assets/generated_batches/OEA_batch36_25_separadas/transfer-postponement.png' },
   ]);
