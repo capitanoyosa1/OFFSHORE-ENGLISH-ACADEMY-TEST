@@ -237,3 +237,18 @@ r19 static verification:
 - **0** duplicate exact map keys.
 - Error fallback code present in the term-image insertion path.
 - Browser rendering, real offline reopen, and Android/iOS behavior remain untested.
+
+
+
+## Service-worker CORE syntax and offline asset-list check — r20
+
+A syntax defect was found during review of the offline asset list: the `...MODULES` spread in the `CORE` array lacked a trailing comma before the following approved image entries. The comma has been added and the cache advanced to `oea-course-v4-full-image-audit-r20-20261218`.
+
+Static path reconciliation after the fix:
+- All **16/16** course-data files exist.
+- All **16/16** module-photo files referenced by `MODULE_IMAGES` exist.
+- All literal image references in the service worker resolve to existing tree paths.
+- All listed optional scene assets resolve to existing paths.
+- The `MODULES` and `MODULE_IMAGES` spreads are present in CORE, which is included in install-time `cache.addAll([...CORE, ...OPTIONAL_SCENES])`.
+
+This is a source-level/static check. A real browser install, service-worker activation, offline reopen, and Android/iOS validation have not yet been run.
