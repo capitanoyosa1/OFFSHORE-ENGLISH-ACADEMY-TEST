@@ -142,3 +142,19 @@ Post-change static verification:
 - Cache version: `oea-course-v4-full-image-audit-r14-20261218`.
 
 This remains a static repository audit. Browser rendering and offline reopen behavior have not yet been tested.
+
+
+
+## Three more semantic image routes recovered — r15
+
+Three approved, English-only maritime illustrations were visually checked and mapped: unsafe condition → condition; proceed-to-location → proceed; under-keel clearance → clearance. All three are now in CORE precache.
+
+Post-change static verification:
+- 823 visual-map entries; **44** missing paths remain.
+- The 44 consist of **24** terms without a suitable approved equivalent and **20** unapproved/REWORK candidates.
+- 255 CORE image references; **0** missing CORE paths.
+- **0** missing service-worker image references.
+- **0** duplicate exact map keys.
+- Cache: `oea-course-v4-full-image-audit-r15-20261218`.
+
+Browser rendering and offline reopen tests are still outstanding.
