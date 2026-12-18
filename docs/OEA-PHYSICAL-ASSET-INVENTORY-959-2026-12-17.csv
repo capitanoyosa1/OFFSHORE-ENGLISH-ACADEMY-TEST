@@ -940,7 +940,7 @@ repository_path,blob_sha,size_bytes,extension,asset_group,approved_register_memb
 "assets/module-photos/14_lifesaving-equipment.jpg","8ea1c4166280c0019d87b3283966b0f79a2139c1","41549","jpg","APP_SUPPORT_OR_SCENE","NO","0","1","NO","1"
 "assets/module-photos/15_engine-department.jpg","f4686fec4e4d65bc0ce5b04b8eb39a4349c6e301","39581","jpg","APP_SUPPORT_OR_SCENE","NO","0","1","NO","1"
 "assets/module-photos/16_master-interview.jpg","b419ab3b6c7b99b974e81610de761bf54e9422eb","26932","jpg","APP_SUPPORT_OR_SCENE","NO","0","1","NO","1"
-"assets/offshore-platform.jpg","b85bd44489d66204d5b62c2875cc3756ec6c621d","59913","jpg","APP_SUPPORT_OR_SCENE","NO","0","1","NO","1"
+"assets/offshore-platform.jpg","b85bd44489d66204d5b62c2875cc3756ec6c621d","59913","jpg","APP_SUPPORT_OR_SCENE","YES","1","1","NO","1"
 "assets/radio-vhf.jpg","dd28e1e7a58201a666b912d6c45d717c19b4a2a4","48126","jpg","APP_SUPPORT_OR_SCENE","NO","0","1","NO","1"
 "assets/safety-emergency.jpg","e0f1372f0fc3d1e088ab867aaae9e1e2e7f2cad6","40591","jpg","APP_SUPPORT_OR_SCENE","NO","0","1","NO","1"
 "assets/technical-explanation.jpg","c33eb13ea6cbdacc261f25a6f8c89b3d217d6431","45645","jpg","APP_SUPPORT_OR_SCENE","NO","0","1","NO","1"
