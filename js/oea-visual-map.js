@@ -14,7 +14,7 @@
 
     { match: /leadership questions/, path: 'assets/generated_batches/OEA_batch30_25_separadas/leadership-style.png' },
     { match: /daily reports/, path: 'assets/generated_batches/OEA_batch31_25_separadas/daily-vessel-report.png' },
-    { match: /cargo transfer/, path: 'assets/generated_batches/OEA_batch36_25_separadas/transfer-postponement.png' },
+    { match: /cargo transfer/, path: 'assets/generated_batches/transfer-postponement.png' },
   ]);
 
   // Exact vocabulary visuals: original offline diagrams, not generic scene substitutes.
