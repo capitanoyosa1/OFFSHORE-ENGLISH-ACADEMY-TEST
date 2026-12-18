@@ -94,4 +94,7 @@ Current total: **602 approved mapped terms; 129 terms without an approved map ke
 
 ## Assignment pass r28 — 2026-12-18
 
-Four terms were assigned distinct, unused approved assets: `deficient lighting` → `emergency-lighting.png`; `hose assembly certificate` → `hose-pressure-certificate.png`; `cargo manifest discrepancy` → `cargo-delivery-discrepancy.png`; `requisition approval` → `shore-office-approval.png`. The two assets not previously in service-worker CORE were added to precache. Current totals: **606/731 assigned**, **125 without approved map keys**, **0 broken paths**, **0 active unapproved routes**, **514 unique paths**, and **92 repeated uses**. Static verification only; browser rendering and offline reopening remain pending.
+Four terms were assigned distinct, unused approved assets: `deficient lighting` → `emergency-lighting.png`; `hose assembly certificate` → `hose-pressure-certificate.png`; `cargo manifest discrepancy` → `cargo-delivery-discrepancy.png`; `requisition approval` → `shore-office-approval.png`. The two assets not previously in service-worker CORE were added to precache. Current totals: **606/731 assigned**, **125 without approved map keys**, **0 broken paths**, **0 active unapproved routes**, **512 unique paths**, and **94 repeated uses**. Static verification only; browser rendering and offline reopening remain pending.
+
+
+The r28 preview deployment succeeded (GitHub Actions run `50300711026`, run 879). The preview is published at https://capitanoyosa1.github.io/OFFSHORE-ENGLISH-ACADEMY-TEST/ . Static workflow validation passed; browser rendering and real offline reopening have not yet been tested.
