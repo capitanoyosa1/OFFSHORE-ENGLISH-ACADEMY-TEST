@@ -274,3 +274,10 @@ No source image was changed or promoted. The corrected crane-slew derivative is 
 The batch 26 `inspection-close-out.png` source has a permanent Spanish subtitle, a neighboring-card fragment at the top, and clipped lower close-out content. A new English-only semi-realistic merchant-marine anime derivative was generated and visually checked at full size. It shows the complete heading, all three checklist lines, and a clear CLOSED state. Review record: `docs/OEA-INSPECTION-CLOSE-OUT-REWORK-REVIEW-2026-12-18.md`.
 
 The original remains unchanged and `REWORK_PENDING`. The new derivative remains outside the repository pending binary ingestion and repository-side verification; it has not been promoted, mapped, or cached. Approved/rework/hold totals remain unchanged.
+
+
+## Corrected derivative prepared — inspection due list
+
+The batch 26 `inspection-due-list.png` source has a Spanish subtitle, a clipped lower table, and contradictory status cues (DUE labels paired with green completion ticks). A new English-only derivative was generated and visually checked: four complete equipment rows consistently show DUE / PENDING, without completion ticks or identifying vessel marks. Review: `docs/OEA-INSPECTION-DUE-LIST-REWORK-REVIEW-2026-12-18.md`.
+
+The original remains unchanged and `REWORK_PENDING`. The derivative is not yet uploaded into TEST, approved, mapped, or cached. Master-register counts remain unchanged.
