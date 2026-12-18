@@ -1,0 +1,94 @@
+# OFFSHORE ENGLISH ACADEMY — image audit status
+
+Date: 2026-12-18
+Repository: `capitanoyosa1/OFFSHORE-ENGLISH-ACADEMY-TEST`
+Branch: `image-inventory-audit-2026-12-15`
+Scope: repository-wide physical inventory, approved register, original pending ledger, current course visual map and service-worker precache.
+
+## Current repository inventory
+
+- **959 physical image paths** in the Git tree.
+- **739 unique binary image contents** by Git blob SHA.
+- **220 additional exact-copy paths**; these are duplicate storage copies, not additional unique illustrations.
+- The physical count is not equivalent to the 880 target or to approved unique vocabulary coverage.
+
+## Master approved-asset register
+
+The current master register contains 625 rows:
+
+| Disposition | Rows |
+|---|---:|
+| APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION | **621** |
+| REWORK_PENDING | **3** |
+| HOLD_OWNER_CONFIRMATION | **1** |
+| **Total** | **625** |
+
+The three reopened approved-register assets are:
+- `squat-effect.png` — permanently embedded Spanish title/explanation; replace with English-only artwork.
+- `service-due-date.png` — permanently embedded Spanish translation; replace with English-only artwork.
+- `rest-hour-record.png` — unrelated project-status stamp (“45/45 Images Reworked Approved”) embedded in the course image; replace with a clean illustration.
+
+The owner-confirmation hold is:
+- `professional-reference.png` — the sample letter contains a personal name. Do not publish this image until the owner confirms intentional inclusion or authorizes a fictional placeholder.
+
+## Original 194-row pending ledger
+
+The 194 original source rows now reconcile as:
+
+| Disposition | Rows | Meaning |
+|---|---:|---|
+| APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION | **160** | Original source row has a didactic approval disposition. |
+| REWORK_PENDING | **29** | Active unresolved source/concept requiring a corrected image or exact replacement. |
+| SUPERSEDED_BY_APPROVED_DERIVATIVE | **4** | Original source is preserved but a separate approved derivative already covers the course term. |
+| HOLD_OWNER_CONFIRMATION | **1** | Public release held pending owner confirmation. |
+| **Total** | **194** | |
+
+The four superseded source files are:
+- Batch 18: `thruster-response-time.png`
+- Batch 30: `competency-matrix.png`
+- Batch 32: `emergency-generator.png`
+- Batch 33: `lifting-point-identification.png`
+
+For each, the approved derivative is a separate file with a different Git blob SHA, is listed in the master register, has an exact course-map route and is included in service-worker CORE. The original source file is not reclassified as approved.
+
+## Active REWORK by batch
+
+| Batch | Active REWORK |
+|---|---:|
+| 19 | 2 |
+| 25 | 1 |
+| 26 | 3 |
+| 30 | 6 |
+| 31 | 2 |
+| 32 | 3 |
+| 33 | 3 |
+| 34 | 9 |
+| **Total** | **29** |
+
+The 9 active batch 34 items are: bridge-watch-handover-checklist, distress-call, echo-sounder-alarm-setting, navigation-light-configuration, pilot-card, position-sensor-integrity, safety-message, urgency-message and vessel-particulars. Two other batch 34 files (navigational-equipment-status and route-validation) are approved candidates and already have exact map and precache entries.
+
+## Corrections and reconciliation completed on 18 Dec
+
+1. Batch 34 second visual review was recorded. The two already approved/integrated assets were reconciled; the remaining nine stay REWORK.
+2. Batch 32–33 review distinguished source files from approved high-resolution derivatives. Two source rows were marked SUPERSEDED_BY_APPROVED_DERIVATIVE; six other concepts remain active REWORK.
+3. Batch 30–31 review found six active batch 30 REWORK items and two batch 31 REWORK items. Competency matrix is covered by a separate approved derivative. Professional reference is held because of personal information in the derivative.
+4. Batch 18–19 and 25–26 review found one superseded source and six active REWORK items. The squat-effect, service-due-date and rest-hour-record derivatives were reopened because they violate the English-only/default-language and clean-course-art requirements.
+5. The four held image routes (`squat effect`, `service due date`, `rest hour record`, `professional reference`) were removed from `js/oea-visual-map.js` and from service-worker CORE. The cache name was advanced to `oea-course-v4-full-image-audit-r11-20261218`.
+6. The broad 35–38 visual-review tally was corrected: the 30 recovered JPG derivatives (8 + 8 + 6 + 8) are in the master approved register and exact visual map. `closed-loop-communication` is approved and integrated; it is not an active REWORK item.
+
+## Course coverage and 880 target
+
+The previous route audit found 438 of 640 current course vocabulary terms with exact visual-map keys. Four of those exact routes are now intentionally held and removed pending replacement. The current exact-key count is therefore **434/640** (430 approved exact routes plus four existing supporting scene assets not yet approved). **206 terms still have no exact map key.**
+
+The overall 880/880 goal remains open and is not certified:
+- No authoritative 880-row manifest has been recovered; historical records also refer to 874 unique illustrations and a 876-ID manifest.
+- Original source material for batches 1–12 is still missing (batches 1–6 have only a text note describing 27 collage panels; batches 7–12 have no recovered itemized source).
+- Static map and precache checks do not prove browser rendering, first install, Android/iOS behavior or offline reopening.
+
+## Protection
+
+- All work remains on `image-inventory-audit-2026-12-15`.
+- Production `main` was not modified.
+- No original image files were deleted or overwritten.
+- HOLD remains separate from REWORK; a source image is never approved merely because a related derivative exists.
+- Didactic visual approval is not technical or operational certification.
