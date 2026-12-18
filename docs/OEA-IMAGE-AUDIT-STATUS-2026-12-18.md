@@ -103,3 +103,12 @@ Post-repair checks: 53 missing visual-map paths remain; 260 service-worker image
 Detailed report: `docs/OEA-VISUAL-MAP-MISSING-SVG-AUDIT-2026-12-18.md`.
 
 Browser rendering and real offline reopen tests remain outstanding. The 880-image goal is not certified.
+
+
+## Visual review of unresolved same-basename candidates — 2026-12-18
+
+The 20 remaining same-basename PNG candidates were individually inspected. None qualifies for integration: all 20 remain `REWORK_PENDING`. Findings include cropped text/forms, ambiguous instructional meaning, spelling errors, and identifiable vessel/position/contact information in sample-looking documents. No unapproved candidate was added to the visual map or CORE precache.
+
+Detailed review: `docs/OEA-20-UNAPPROVED-CANDIDATES-VISUAL-REVIEW-2026-12-18.md`.
+
+The 33 terms with no same-basename candidate were compared against the approved register for semantic alternatives. Related assets exist for a few concepts, but they are not exact enough to safely replace those vocabulary terms; no speculative substitutions were made. They remain unmapped until new artwork or a verified exact equivalent is available.
