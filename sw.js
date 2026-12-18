@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-term-listen-640-module-vocabulary-routing-r52-m1-vocabulary-images-20261218-image-display-3s-m1-glossary-fix-inline-translation-2s-preload-20261218-corrected-vocabulary-translations-v2-20261218";
+const CACHE = "oea-course-v4-term-listen-640-module-vocabulary-routing-r52-m1-vocabulary-images-20261218-image-display-3s-m1-glossary-fix-inline-translation-2s-preload-20261218-corrected-vocabulary-translations-v2-20261218-semantic-term-image-replacements-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -24,6 +24,9 @@ const MODULE_IMAGES = [
   "./assets/modulos/Modulo-16/16_master-interview.jpg"
 ];
 const CORE = [
+  // Exact visual replacements for Sound Signal Interval and Command Endorsement.
+  "./assets/Términos/_ALTERNATIVAS/Modulo-10/sound-signal-interval--alternativa-025.png",
+  "./assets/Términos/_ALTERNATIVAS/Modulo-15/command-endorsement--alternativa-051.png",
   // Exact-name maritime vocabulary illustrations restored in the December 18 correction.
   "./assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-lotes/OEA_batch34_25_separadas/navigation-light-configuration.png",
   "./assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-lotes/OEA_batch34_25_separadas/echo-sounder-alarm-setting.png",
