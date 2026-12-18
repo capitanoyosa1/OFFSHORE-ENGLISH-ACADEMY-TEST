@@ -257,3 +257,24 @@ The four new unique image paths were added to CORE; the hazard image was already
 - Cache: `oea-course-v4-full-image-audit-r17-20261218`.
 
 Browser rendering and offline reopen tests remain outstanding.
+
+
+
+## Two more approved routes recovered — r18
+
+Two additional approved, visually inspected, English-only illustrations were mapped:
+
+- `available` → `assets/generated_batches/OEA_batch31_25_separadas/spare-stock-availability.png` (stock availability board).
+- `stop work` → `assets/generated_batches/OEA_batch36_25_separadas/operational-pause.png` (crew member clearly signaling an operational stop).
+
+Both were added to service-worker CORE. The remaining non-REWORK terms were checked against the approved register; 12 have no suitable approved English-only equivalent. See `docs/OEA-12-REMAINING-TERMS-NEW-ART-QUEUE-2026-12-18.md`.
+
+### r18 static verification
+- 823 map entries; **32** missing paths remain.
+- The 32 comprise **12** terms needing new artwork and **20** unapproved/REWORK candidates.
+- 263 CORE image references; **0** missing CORE paths.
+- **0** missing service-worker image references.
+- **0** duplicate exact map keys.
+- Cache: `oea-course-v4-full-image-audit-r18-20261218`.
+
+Browser rendering and offline reopen tests remain outstanding.
