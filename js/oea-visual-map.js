@@ -7,17 +7,7 @@
   if (window.OEAVisualMapperInstalled) return;
   window.OEAVisualMapperInstalled = true;
 
-  // Approved, distinct lesson-level illustrations (audit r41).
-  const LESSON_IMAGES = Object.freeze([
-    { match: /maintenance records/, path: 'assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-lotes/OEA_batch31_25_separadas/equipment-service-report.png' },
-    { match: /initial VHF call/, path: 'assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-lotes/OEA_batch36_25_separadas/emergency-call-sign.png' },
-
-    { match: /leadership questions/, path: 'assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-lotes/OEA_batch30_25_separadas/leadership-style.png' },
-    { match: /daily reports/, path: 'assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-lotes/OEA_batch31_25_separadas/daily-vessel-report.png' },
-    { match: /cargo transfer/, path: 'assets/Términos/Modulo-03/Leccion-05/Vocabulary/transfer-postponement.png' },
-  ]);
-
-  // Exact vocabulary visuals: original offline diagrams, not generic scene substitutes.
+  // Existing term image routes for approved non-lesson glossary entries: original offline diagrams, not generic scene substitutes.
   // Add mappings only when the visual directly teaches the named term.
   const TERM_IMAGES = Object.freeze({
     'gust threshold': 'assets/Términos/Modulo-03/Leccion-06/Vocabulary/wind-gust.jpg',
@@ -1152,49 +1142,685 @@
   }
   // Normalize mapping keys once so hyphens, apostrophes, capitalization and punctuation
   // in vocabulary terms resolve to the same stable, term-specific image path.
+
+  // Dedicated lesson vocabulary routes: 640 terms, one stable image path per term.
+  const COURSE_TERM_IMAGES = Object.freeze({
+    "crew rank": "assets/Términos/Modulo-01/Leccion-01/Vocabulary/crew-rank.jpg",
+    "department assignment": "assets/Términos/Modulo-01/Leccion-01/Vocabulary/department-assignment.png",
+    "crew complement": "assets/Términos/Modulo-01/Leccion-01/Vocabulary/crew-complement.jpg",
+    "vessel call sign": "assets/Términos/Modulo-01/Leccion-01/Vocabulary/vessel-call-sign.png",
+    "reporting line": "assets/Términos/Modulo-01/Leccion-01/Vocabulary/reporting-line.png",
+    "outgoing officer": "assets/Términos/Modulo-01/Leccion-02/Vocabulary/outgoing-officer.png",
+    "relieving officer": "assets/Términos/Modulo-01/Leccion-02/Vocabulary/relieving-officer.png",
+    "standing orders": "assets/Términos/Modulo-01/Leccion-02/Vocabulary/standing-orders.png",
+    "night order book": "assets/Términos/Modulo-01/Leccion-02/Vocabulary/night-order-book.png",
+    "bridge logbook": "assets/Términos/Modulo-01/Leccion-02/Vocabulary/bridge-logbook.png",
+    "operational status": "assets/Términos/Modulo-01/Leccion-03/Vocabulary/operational-status.png",
+    "outstanding item": "assets/Términos/Modulo-01/Leccion-03/Vocabulary/outstanding-item.jpg",
+    "readiness report": "assets/Términos/Modulo-01/Leccion-03/Vocabulary/readiness-report.png",
+    "work completion": "assets/Términos/Modulo-01/Leccion-03/Vocabulary/work-completion.png",
+    "defect notification": "assets/Términos/Modulo-01/Leccion-03/Vocabulary/defect-notification.png",
+    "clearance request": "assets/Términos/Modulo-01/Leccion-04/Vocabulary/clearance-request.png",
+    "authorization status": "assets/Términos/Modulo-01/Leccion-04/Vocabulary/authorization-status.png",
+    "permission to proceed": "assets/Términos/Modulo-01/Leccion-04/Vocabulary/permission-to-proceed.png",
+    "standby position": "assets/Términos/Modulo-01/Leccion-04/Vocabulary/standby-position.png",
+    "operational limit": "assets/Términos/Modulo-01/Leccion-04/Vocabulary/operational-limit.png",
+    "helm order": "assets/Términos/Modulo-01/Leccion-05/Vocabulary/helm-order.jpg",
+    "conning officer": "assets/Términos/Modulo-01/Leccion-05/Vocabulary/conning-officer.jpg",
+    "rudder angle indicator": "assets/Términos/Modulo-01/Leccion-05/Vocabulary/rudder-angle-indicator.jpg",
+    "engine telegraph": "assets/Términos/Modulo-01/Leccion-05/Vocabulary/engine-telegraph.jpg",
+    "steering gear alarm": "assets/Términos/Modulo-01/Leccion-05/Vocabulary/steering-gear-alarm.png",
+    "intermittent fault": "assets/Términos/Modulo-01/Leccion-06/Vocabulary/intermittent-fault.png",
+    "alarm acknowledgement": "assets/Términos/Modulo-01/Leccion-06/Vocabulary/alarm-acknowledgement.jpg",
+    "defective repeater": "assets/Términos/Modulo-01/Leccion-06/Vocabulary/defective-repeater.png",
+    "signal loss": "assets/Términos/Modulo-01/Leccion-06/Vocabulary/signal-loss.png",
+    "backup circuit": "assets/Términos/Modulo-01/Leccion-06/Vocabulary/backup-circuit.jpg",
+    "read-back": "assets/Términos/Modulo-01/Leccion-07/Vocabulary/read-back.png",
+    "closed-loop response": "assets/Términos/Modulo-01/Leccion-07/Vocabulary/closed-loop-response.jpg",
+    "course alteration": "assets/Términos/Modulo-01/Leccion-07/Vocabulary/course-alteration.png",
+    "speed reduction request": "assets/Términos/Modulo-01/Leccion-07/Vocabulary/speed-reduction-request.png",
+    "order execution": "assets/Términos/Modulo-01/Leccion-07/Vocabulary/order-execution.png",
+    "crew familiarization": "assets/Términos/Modulo-01/Leccion-08/Vocabulary/crew-familiarization.png",
+    "rank insignia": "assets/Términos/Modulo-01/Leccion-08/Vocabulary/rank-insignia.jpg",
+    "personnel directory": "assets/Términos/Modulo-01/Leccion-08/Vocabulary/personnel-directory.png",
+    "chain of command": "assets/Términos/Modulo-01/Leccion-08/Vocabulary/chain-of-command.png",
+    "sign-on record": "assets/Términos/Modulo-01/Leccion-08/Vocabulary/sign-on-record.png",
+    "work party": "assets/Términos/Modulo-02/Leccion-01/Vocabulary/work-party.png",
+    "task briefing": "assets/Términos/Modulo-02/Leccion-01/Vocabulary/task-briefing.png",
+    "risk assessment": "assets/Términos/Modulo-02/Leccion-01/Vocabulary/risk-assessment.png",
+    "permit conditions": "assets/Términos/Modulo-02/Leccion-01/Vocabulary/permit-conditions.jpg",
+    "safe work method": "assets/Términos/Modulo-02/Leccion-01/Vocabulary/safe-work-method.png",
+    "safety harness": "assets/Términos/Modulo-02/Leccion-02/Vocabulary/safety-harness.png",
+    "hard hat": "assets/Términos/Modulo-02/Leccion-02/Vocabulary/hard-hat.png",
+    "protective gloves": "assets/Términos/Modulo-02/Leccion-02/Vocabulary/protective-gloves.png",
+    "safety footwear": "assets/Términos/Modulo-02/Leccion-02/Vocabulary/safety-footwear.png",
+    "eye protection": "assets/Términos/Modulo-02/Leccion-02/Vocabulary/eye-protection.png",
+    "exclusion zone": "assets/Términos/Modulo-02/Leccion-03/Vocabulary/exclusion-zone.png",
+    "stop-work authority": "assets/Términos/Modulo-02/Leccion-03/Vocabulary/stop-work-authority.png",
+    "line of fire": "assets/Términos/Modulo-02/Leccion-03/Vocabulary/line-of-fire.png",
+    "dropped-object risk": "assets/Términos/Modulo-02/Leccion-03/Vocabulary/dropped-object-risk.png",
+    "manual handling": "assets/Términos/Modulo-02/Leccion-03/Vocabulary/manual-handling.png",
+    "task sequence": "assets/Términos/Modulo-02/Leccion-04/Vocabulary/task-sequence.png",
+    "toolbox record": "assets/Términos/Modulo-02/Leccion-04/Vocabulary/toolbox-record.png",
+    "supervisor check": "assets/Términos/Modulo-02/Leccion-04/Vocabulary/supervisor-check.png",
+    "worksite handover": "assets/Términos/Modulo-02/Leccion-04/Vocabulary/worksite-handover.png",
+    "corrective instruction": "assets/Términos/Modulo-02/Leccion-04/Vocabulary/corrective-instruction.png",
+    "job safety analysis": "assets/Términos/Modulo-02/Leccion-05/Vocabulary/job-safety-analysis.png",
+    "simultaneous operations": "assets/Términos/Modulo-02/Leccion-05/Vocabulary/simultaneous-operations.jpg",
+    "lifting supervisor": "assets/Términos/Modulo-02/Leccion-05/Vocabulary/lifting-supervisor.png",
+    "designated work leader": "assets/Términos/Modulo-02/Leccion-05/Vocabulary/designated-work-leader.png",
+    "pre-job briefing": "assets/Términos/Modulo-02/Leccion-05/Vocabulary/pre-job-briefing.png",
+    "unguarded machinery": "assets/Términos/Modulo-02/Leccion-06/Vocabulary/unguarded-machinery.png",
+    "damaged insulation": "assets/Términos/Modulo-02/Leccion-06/Vocabulary/damaged-insulation.png",
+    "oil-contaminated deck": "assets/Términos/Modulo-02/Leccion-06/Vocabulary/oil-contaminated-deck.png",
+    "restricted access": "assets/Términos/Modulo-02/Leccion-06/Vocabulary/restricted-access.png",
+    "deficient lighting": "assets/Términos/Modulo-02/Leccion-06/Vocabulary/deficient-lighting.png",
+    "task allocation": "assets/Términos/Modulo-02/Leccion-07/Vocabulary/task-allocation.png",
+    "work sequence": "assets/Términos/Modulo-02/Leccion-07/Vocabulary/work-sequence.png",
+    "radio check": "assets/Términos/Modulo-02/Leccion-07/Vocabulary/radio-check.png",
+    "handover point": "assets/Términos/Modulo-02/Leccion-07/Vocabulary/handover-point.png",
+    "cross-check": "assets/Términos/Modulo-02/Leccion-07/Vocabulary/cross-check.png",
+    "banksman": "assets/Términos/Modulo-02/Leccion-08/Vocabulary/banksman.png",
+    "hand signal": "assets/Términos/Modulo-02/Leccion-08/Vocabulary/hand-signal.png",
+    "tool tether": "assets/Términos/Modulo-02/Leccion-08/Vocabulary/tool-tether.png",
+    "pinch point": "assets/Términos/Modulo-02/Leccion-08/Vocabulary/pinch-point.png",
+    "worksite barricade": "assets/Términos/Modulo-02/Leccion-08/Vocabulary/worksite-barricade.png",
+    "platform control": "assets/Términos/Modulo-03/Leccion-01/Vocabulary/platform-control.png",
+    "installation manager": "assets/Términos/Modulo-03/Leccion-01/Vocabulary/installation-manager.png",
+    "500-metre zone": "assets/Términos/Modulo-03/Leccion-01/Vocabulary/500-metre-zone.png",
+    "approach corridor": "assets/Términos/Modulo-03/Leccion-01/Vocabulary/approach-corridor.png",
+    "standby area": "assets/Términos/Modulo-03/Leccion-01/Vocabulary/standby-area.png",
+    "VHF working channel": "assets/Términos/Modulo-03/Leccion-02/Vocabulary/vhf-working-channel.png",
+    "platform radio identifier": "assets/Términos/Modulo-03/Leccion-02/Vocabulary/platform-radio-identifier.png",
+    "cargo clearance": "assets/Términos/Modulo-03/Leccion-02/Vocabulary/cargo-clearance.png",
+    "hose string": "assets/Términos/Modulo-03/Leccion-02/Vocabulary/hose-string.png",
+    "manifold connection": "assets/Términos/Modulo-03/Leccion-02/Vocabulary/manifold-connection.png",
+    "transfer hose": "assets/Términos/Modulo-03/Leccion-03/Vocabulary/transfer-hose.png",
+    "weather operating window": "assets/Términos/Modulo-03/Leccion-03/Vocabulary/weather-operating-window.png",
+    "sea-state limit": "assets/Términos/Modulo-03/Leccion-03/Vocabulary/sea-state-limit.png",
+    "backload manifest": "assets/Términos/Modulo-03/Leccion-03/Vocabulary/backload-manifest.png",
+    "offloading sequence": "assets/Términos/Modulo-03/Leccion-03/Vocabulary/offloading-sequence.png",
+    "supply base": "assets/Términos/Modulo-03/Leccion-04/Vocabulary/supply-base.png",
+    "deck cargo list": "assets/Términos/Modulo-03/Leccion-04/Vocabulary/deck-cargo-list.png",
+    "personnel transfer": "assets/Términos/Modulo-03/Leccion-04/Vocabulary/personnel-transfer.png",
+    "cargo tally": "assets/Términos/Modulo-03/Leccion-04/Vocabulary/cargo-tally.png",
+    "platform reference point": "assets/Términos/Modulo-03/Leccion-04/Vocabulary/platform-reference-point.png",
+    "revised arrival time": "assets/Términos/Modulo-03/Leccion-05/Vocabulary/revised-arrival-time.png",
+    "operational delay": "assets/Términos/Modulo-03/Leccion-05/Vocabulary/operational-delay.png",
+    "cargo readiness": "assets/Términos/Modulo-03/Leccion-05/Vocabulary/cargo-readiness.png",
+    "transfer postponement": "assets/Términos/Modulo-03/Leccion-05/Vocabulary/transfer-postponement.png",
+    "estimated waiting period": "assets/Términos/Modulo-03/Leccion-05/Vocabulary/estimated-waiting-period.png",
+    "wind gust": "assets/Términos/Modulo-03/Leccion-06/Vocabulary/wind-gust.jpg",
+    "wave period": "assets/Términos/Modulo-03/Leccion-06/Vocabulary/wave-period.png",
+    "current direction": "assets/Términos/Modulo-03/Leccion-06/Vocabulary/current-direction.png",
+    "visibility restriction": "assets/Términos/Modulo-03/Leccion-06/Vocabulary/visibility-restriction.png",
+    "weather observation": "assets/Términos/Modulo-03/Leccion-06/Vocabulary/weather-observation.png",
+    "holding position": "assets/Términos/Modulo-03/Leccion-07/Vocabulary/holding-position.png",
+    "approach suspension": "assets/Términos/Modulo-03/Leccion-07/Vocabulary/approach-suspension.png",
+    "stand-off distance": "assets/Términos/Modulo-03/Leccion-07/Vocabulary/stand-off-distance.png",
+    "manoeuvring clearance": "assets/Términos/Modulo-03/Leccion-07/Vocabulary/manoeuvring-clearance.png",
+    "transfer readiness": "assets/Términos/Modulo-03/Leccion-07/Vocabulary/transfer-readiness.png",
+    "platform access permit": "assets/Términos/Modulo-03/Leccion-08/Vocabulary/platform-access-permit.jpg",
+    "radio check protocol": "assets/Términos/Modulo-03/Leccion-08/Vocabulary/radio-check-protocol.png",
+    "hose pressure test": "assets/Términos/Modulo-03/Leccion-08/Vocabulary/hose-pressure-test.png",
+    "transfer checklist": "assets/Términos/Modulo-03/Leccion-08/Vocabulary/transfer-checklist.png",
+    "cargo receipt": "assets/Términos/Modulo-03/Leccion-08/Vocabulary/cargo-receipt.png",
+    "hydraulic power pack": "assets/Términos/Modulo-04/Leccion-01/Vocabulary/hydraulic-power-pack.jpg",
+    "pressure gauge": "assets/Términos/Modulo-04/Leccion-01/Vocabulary/pressure-gauge.png",
+    "relief valve": "assets/Términos/Modulo-04/Leccion-01/Vocabulary/relief-valve.png",
+    "solenoid valve": "assets/Términos/Modulo-04/Leccion-01/Vocabulary/solenoid-valve.png",
+    "linear actuator": "assets/Términos/Modulo-04/Leccion-01/Vocabulary/linear-actuator.png",
+    "seal kit": "assets/Términos/Modulo-04/Leccion-02/Vocabulary/seal-kit.png",
+    "flange gasket": "assets/Términos/Modulo-04/Leccion-02/Vocabulary/flange-gasket.png",
+    "hose coupling": "assets/Términos/Modulo-04/Leccion-02/Vocabulary/hose-coupling.png",
+    "filter element": "assets/Términos/Modulo-04/Leccion-02/Vocabulary/filter-element.png",
+    "bearing housing": "assets/Términos/Modulo-04/Leccion-02/Vocabulary/bearing-housing.png",
+    "drive shaft": "assets/Términos/Modulo-04/Leccion-03/Vocabulary/drive-shaft.png",
+    "pump casing": "assets/Términos/Modulo-04/Leccion-03/Vocabulary/pump-casing.png",
+    "test bench": "assets/Términos/Modulo-04/Leccion-03/Vocabulary/test-bench.png",
+    "calibration certificate": "assets/Términos/Modulo-04/Leccion-03/Vocabulary/calibration-certificate.png",
+    "pressure test": "assets/Términos/Modulo-04/Leccion-03/Vocabulary/pressure-test.png",
+    "isolation tag": "assets/Términos/Modulo-04/Leccion-04/Vocabulary/isolation-tag.jpg",
+    "lockout device": "assets/Términos/Modulo-04/Leccion-04/Vocabulary/lockout-device.png",
+    "technician service report": "assets/Términos/Modulo-04/Leccion-04/Vocabulary/technician-service-report.png",
+    "function test": "assets/Términos/Modulo-04/Leccion-04/Vocabulary/function-test.png",
+    "spare-parts request": "assets/Términos/Modulo-04/Leccion-04/Vocabulary/spare-parts-request.png",
+    "manufacturer's part number": "assets/Términos/Modulo-04/Leccion-05/Vocabulary/manufacturers-part-number.png",
+    "minimum stock quantity": "assets/Términos/Modulo-04/Leccion-05/Vocabulary/minimum-stock-quantity.png",
+    "critical spare": "assets/Términos/Modulo-04/Leccion-05/Vocabulary/critical-spare.png",
+    "delivery lead time": "assets/Términos/Modulo-04/Leccion-05/Vocabulary/delivery-lead-time.png",
+    "technical datasheet": "assets/Términos/Modulo-04/Leccion-05/Vocabulary/technical-datasheet.png",
+    "repair scope": "assets/Términos/Modulo-04/Leccion-06/Vocabulary/repair-scope.png",
+    "work completion certificate": "assets/Términos/Modulo-04/Leccion-06/Vocabulary/work-completion-certificate.png",
+    "component traceability": "assets/Términos/Modulo-04/Leccion-06/Vocabulary/component-traceability.png",
+    "post-repair inspection": "assets/Términos/Modulo-04/Leccion-06/Vocabulary/post-repair-inspection.png",
+    "return-to-service approval": "assets/Términos/Modulo-04/Leccion-06/Vocabulary/return-to-service-approval.png",
+    "pressure decay test": "assets/Términos/Modulo-04/Leccion-07/Vocabulary/pressure-decay-test.png",
+    "actuator stroke test": "assets/Términos/Modulo-04/Leccion-07/Vocabulary/actuator-stroke-test.png",
+    "relief pressure setting": "assets/Términos/Modulo-04/Leccion-07/Vocabulary/relief-pressure-setting.png",
+    "vibration reading": "assets/Términos/Modulo-04/Leccion-07/Vocabulary/vibration-reading.png",
+    "test instrument calibration": "assets/Términos/Modulo-04/Leccion-07/Vocabulary/test-instrument-calibration.png",
+    "piston rod": "assets/Términos/Modulo-04/Leccion-08/Vocabulary/piston-rod.png",
+    "hydraulic accumulator": "assets/Términos/Modulo-04/Leccion-08/Vocabulary/hydraulic-accumulator.jpg",
+    "shaft seal": "assets/Términos/Modulo-04/Leccion-08/Vocabulary/shaft-seal.png",
+    "manifold block": "assets/Términos/Modulo-04/Leccion-08/Vocabulary/manifold-block.png",
+    "burst-protection sleeve": "assets/Términos/Modulo-04/Leccion-08/Vocabulary/burst-protection-sleeve.png",
+    "purchase order": "assets/Términos/Modulo-05/Leccion-01/Vocabulary/purchase-order.jpg",
+    "material requisition": "assets/Términos/Modulo-05/Leccion-01/Vocabulary/material-requisition.png",
+    "delivery note": "assets/Términos/Modulo-05/Leccion-01/Vocabulary/delivery-note.png",
+    "packing list": "assets/Términos/Modulo-05/Leccion-01/Vocabulary/packing-list.png",
+    "supplier invoice": "assets/Términos/Modulo-05/Leccion-01/Vocabulary/supplier-invoice.png",
+    "port agent": "assets/Términos/Modulo-05/Leccion-02/Vocabulary/port-agent.png",
+    "procurement officer": "assets/Términos/Modulo-05/Leccion-02/Vocabulary/procurement-officer.png",
+    "lead time": "assets/Términos/Modulo-05/Leccion-02/Vocabulary/lead-time.png",
+    "stock level": "assets/Términos/Modulo-05/Leccion-02/Vocabulary/stock-level.png",
+    "shipment reference": "assets/Términos/Modulo-05/Leccion-02/Vocabulary/shipment-reference.png",
+    "customs clearance": "assets/Términos/Modulo-05/Leccion-03/Vocabulary/customs-clearance.png",
+    "dispatch advice": "assets/Términos/Modulo-05/Leccion-03/Vocabulary/dispatch-advice.png",
+    "consignment note": "assets/Términos/Modulo-05/Leccion-03/Vocabulary/consignment-note.png",
+    "goods received note (GRN)": "assets/Términos/Modulo-05/Leccion-03/Vocabulary/goods-received-note-grn.png",
+    "delivery schedule": "assets/Términos/Modulo-05/Leccion-03/Vocabulary/delivery-schedule.png",
+    "service quotation": "assets/Términos/Modulo-05/Leccion-04/Vocabulary/service-quotation.png",
+    "technical specification": "assets/Términos/Modulo-05/Leccion-04/Vocabulary/technical-specification.png",
+    "budget approval": "assets/Términos/Modulo-05/Leccion-04/Vocabulary/budget-approval.png",
+    "overdue shipment": "assets/Términos/Modulo-05/Leccion-04/Vocabulary/overdue-shipment.png",
+    "revised ETA": "assets/Términos/Modulo-05/Leccion-04/Vocabulary/revised-eta.png",
+    "warehouse release note": "assets/Términos/Modulo-05/Leccion-05/Vocabulary/warehouse-release-note.png",
+    "vessel delivery window": "assets/Términos/Modulo-05/Leccion-05/Vocabulary/vessel-delivery-window.png",
+    "shore-base inventory": "assets/Términos/Modulo-05/Leccion-05/Vocabulary/shore-base-inventory.png",
+    "goods receipt inspection": "assets/Términos/Modulo-05/Leccion-05/Vocabulary/goods-receipt-inspection.png",
+    "transport arrangement": "assets/Términos/Modulo-05/Leccion-05/Vocabulary/transport-arrangement.png",
+    "meeting agenda": "assets/Términos/Modulo-05/Leccion-06/Vocabulary/meeting-agenda.png",
+    "action owner": "assets/Términos/Modulo-05/Leccion-06/Vocabulary/action-owner.png",
+    "minutes of meeting": "assets/Términos/Modulo-05/Leccion-06/Vocabulary/minutes-of-meeting.png",
+    "decision log": "assets/Términos/Modulo-05/Leccion-06/Vocabulary/decision-log.png",
+    "follow-up deadline": "assets/Términos/Modulo-05/Leccion-06/Vocabulary/follow-up-deadline.png",
+    "formal salutation": "assets/Términos/Modulo-05/Leccion-07/Vocabulary/formal-salutation.png",
+    "email subject line": "assets/Términos/Modulo-05/Leccion-07/Vocabulary/email-subject-line.png",
+    "carbon copy recipient": "assets/Términos/Modulo-05/Leccion-07/Vocabulary/carbon-copy-recipient.png",
+    "acknowledgement of receipt": "assets/Términos/Modulo-05/Leccion-07/Vocabulary/acknowledgement-of-receipt.jpg",
+    "supporting documentation": "assets/Términos/Modulo-05/Leccion-07/Vocabulary/supporting-documentation.png",
+    "freight forwarder": "assets/Términos/Modulo-05/Leccion-08/Vocabulary/freight-forwarder.png",
+    "delivery discrepancy": "assets/Términos/Modulo-05/Leccion-08/Vocabulary/delivery-discrepancy.png",
+    "consignment tracking": "assets/Términos/Modulo-05/Leccion-08/Vocabulary/consignment-tracking.png",
+    "vendor lead time": "assets/Términos/Modulo-05/Leccion-08/Vocabulary/vendor-lead-time.png",
+    "technical submittal": "assets/Términos/Modulo-05/Leccion-08/Vocabulary/technical-submittal.png",
+    "PA system": "assets/Términos/Modulo-06/Leccion-01/Vocabulary/pa-system.png",
+    "deck loudspeaker": "assets/Términos/Modulo-06/Leccion-01/Vocabulary/deck-loudspeaker.png",
+    "general emergency alarm": "assets/Términos/Modulo-06/Leccion-01/Vocabulary/general-emergency-alarm.png",
+    "muster list": "assets/Términos/Modulo-06/Leccion-01/Vocabulary/muster-list.png",
+    "assembly station": "assets/Términos/Modulo-06/Leccion-01/Vocabulary/assembly-station.png",
+    "evacuation route": "assets/Términos/Modulo-06/Leccion-02/Vocabulary/evacuation-route.png",
+    "roll-call sheet": "assets/Términos/Modulo-06/Leccion-02/Vocabulary/roll-call-sheet.png",
+    "station bill": "assets/Términos/Modulo-06/Leccion-02/Vocabulary/station-bill.png",
+    "passenger briefing": "assets/Términos/Modulo-06/Leccion-02/Vocabulary/passenger-briefing.png",
+    "all-stations call": "assets/Términos/Modulo-06/Leccion-02/Vocabulary/all-stations-call.png",
+    "emergency announcement": "assets/Términos/Modulo-06/Leccion-03/Vocabulary/emergency-announcement.png",
+    "abandon-ship signal": "assets/Términos/Modulo-06/Leccion-03/Vocabulary/abandon-ship-signal.png",
+    "lifeboat station": "assets/Términos/Modulo-06/Leccion-03/Vocabulary/lifeboat-station.png",
+    "muster point": "assets/Términos/Modulo-06/Leccion-03/Vocabulary/muster-point.png",
+    "safety announcement": "assets/Términos/Modulo-06/Leccion-03/Vocabulary/safety-announcement.png",
+    "public-address circuit": "assets/Términos/Modulo-06/Leccion-04/Vocabulary/public-address-circuit.png",
+    "alarm panel": "assets/Términos/Modulo-06/Leccion-04/Vocabulary/alarm-panel.png",
+    "announcement script": "assets/Términos/Modulo-06/Leccion-04/Vocabulary/announcement-script.png",
+    "crew accountability": "assets/Términos/Modulo-06/Leccion-04/Vocabulary/crew-accountability.png",
+    "assembly count": "assets/Términos/Modulo-06/Leccion-04/Vocabulary/assembly-count.png",
+    "weather warning": "assets/Términos/Modulo-06/Leccion-05/Vocabulary/weather-warning.png",
+    "restricted deck access": "assets/Términos/Modulo-06/Leccion-05/Vocabulary/restricted-deck-access.png",
+    "heavy-weather precautions": "assets/Términos/Modulo-06/Leccion-05/Vocabulary/heavy-weather-precautions.png",
+    "shelter area": "assets/Términos/Modulo-06/Leccion-05/Vocabulary/shelter-area.png",
+    "weather-related cancellation": "assets/Términos/Modulo-06/Leccion-05/Vocabulary/weather-related-cancellation.png",
+    "fire boundary": "assets/Términos/Modulo-06/Leccion-06/Vocabulary/fire-boundary.png",
+    "smoke-affected space": "assets/Términos/Modulo-06/Leccion-06/Vocabulary/smoke-affected-space.png",
+    "man-overboard alert": "assets/Términos/Modulo-06/Leccion-06/Vocabulary/man-overboard-alert.png",
+    "emergency team leader": "assets/Términos/Modulo-06/Leccion-06/Vocabulary/emergency-team-leader.png",
+    "emergency escape route": "assets/Términos/Modulo-06/Leccion-06/Vocabulary/emergency-escape-route.png",
+    "designated assembly point": "assets/Términos/Modulo-06/Leccion-07/Vocabulary/designated-assembly-point.png",
+    "handrail": "assets/Términos/Modulo-06/Leccion-07/Vocabulary/handrail.png",
+    "restricted passageway": "assets/Términos/Modulo-06/Leccion-07/Vocabulary/restricted-passageway.png",
+    "mobility assistance": "assets/Términos/Modulo-06/Leccion-07/Vocabulary/mobility-assistance.png",
+    "public-address repetition": "assets/Términos/Modulo-06/Leccion-07/Vocabulary/public-address-repetition.png",
+    "announcement log": "assets/Términos/Modulo-06/Leccion-08/Vocabulary/announcement-log.png",
+    "PA amplifier": "assets/Términos/Modulo-06/Leccion-08/Vocabulary/pa-amplifier.png",
+    "PA override switch": "assets/Términos/Modulo-06/Leccion-08/Vocabulary/pa-override-switch.png",
+    "muster report": "assets/Términos/Modulo-06/Leccion-08/Vocabulary/muster-report.png",
+    "emergency broadcast": "assets/Términos/Modulo-06/Leccion-08/Vocabulary/emergency-broadcast.png",
+    "fire main": "assets/Términos/Modulo-07/Leccion-01/Vocabulary/fire-main.png",
+    "hydrant valve": "assets/Términos/Modulo-07/Leccion-01/Vocabulary/hydrant-valve.png",
+    "emergency fire pump": "assets/Términos/Modulo-07/Leccion-01/Vocabulary/emergency-fire-pump.png",
+    "fire hose coupling": "assets/Términos/Modulo-07/Leccion-01/Vocabulary/fire-hose-coupling.png",
+    "branch-pipe nozzle": "assets/Términos/Modulo-07/Leccion-01/Vocabulary/branch-pipe-nozzle.png",
+    "man-overboard marker": "assets/Términos/Modulo-07/Leccion-02/Vocabulary/man-overboard-marker.png",
+    "lifebuoy self-igniting light": "assets/Términos/Modulo-07/Leccion-02/Vocabulary/lifebuoy-self-igniting-light.png",
+    "lifebuoy smoke signal": "assets/Términos/Modulo-07/Leccion-02/Vocabulary/lifebuoy-smoke-signal.png",
+    "lookout bearing": "assets/Términos/Modulo-07/Leccion-02/Vocabulary/lookout-bearing.png",
+    "recovery sling": "assets/Términos/Modulo-07/Leccion-02/Vocabulary/recovery-sling.png",
+    "bilge alarm": "assets/Términos/Modulo-07/Leccion-03/Vocabulary/bilge-alarm.png",
+    "watertight door": "assets/Términos/Modulo-07/Leccion-03/Vocabulary/watertight-door.png",
+    "flooding rate": "assets/Términos/Modulo-07/Leccion-03/Vocabulary/flooding-rate.png",
+    "damage-control team": "assets/Términos/Modulo-07/Leccion-03/Vocabulary/damage-control-team.png",
+    "casualty report": "assets/Términos/Modulo-07/Leccion-03/Vocabulary/casualty-report.png",
+    "medical evacuation": "assets/Términos/Modulo-07/Leccion-04/Vocabulary/medical-evacuation.png",
+    "first-aid kit": "assets/Términos/Modulo-07/Leccion-04/Vocabulary/first-aid-kit.png",
+    "stretcher party": "assets/Términos/Modulo-07/Leccion-04/Vocabulary/stretcher-party.png",
+    "portable submersible pump": "assets/Términos/Modulo-07/Leccion-04/Vocabulary/portable-submersible-pump.png",
+    "absorbent pad": "assets/Términos/Modulo-07/Leccion-04/Vocabulary/absorbent-pad.png",
+    "collision bulkhead": "assets/Términos/Modulo-07/Leccion-05/Vocabulary/collision-bulkhead.png",
+    "contact damage": "assets/Términos/Modulo-07/Leccion-05/Vocabulary/contact-damage.png",
+    "watertight integrity": "assets/Términos/Modulo-07/Leccion-05/Vocabulary/watertight-integrity.png",
+    "impact assessment": "assets/Términos/Modulo-07/Leccion-05/Vocabulary/impact-assessment.png",
+    "collision alarm response": "assets/Términos/Modulo-07/Leccion-05/Vocabulary/collision-alarm-response.png",
+    "casualty assessment": "assets/Términos/Modulo-07/Leccion-06/Vocabulary/casualty-assessment.png",
+    "medical locker": "assets/Términos/Modulo-07/Leccion-06/Vocabulary/medical-locker.png",
+    "telemedical advice": "assets/Términos/Modulo-07/Leccion-06/Vocabulary/telemedical-advice.png",
+    "stretcher securing strap": "assets/Términos/Modulo-07/Leccion-06/Vocabulary/stretcher-securing-strap.png",
+    "medical log entry": "assets/Términos/Modulo-07/Leccion-06/Vocabulary/medical-log-entry.png",
+    "oil containment barrier": "assets/Términos/Modulo-07/Leccion-07/Vocabulary/oil-containment-barrier.png",
+    "spill response kit": "assets/Términos/Modulo-07/Leccion-07/Vocabulary/spill-response-kit.png",
+    "pollution report": "assets/Términos/Modulo-07/Leccion-07/Vocabulary/pollution-report.png",
+    "drain cover": "assets/Términos/Modulo-07/Leccion-07/Vocabulary/drain-cover.png",
+    "shore notification": "assets/Términos/Modulo-07/Leccion-07/Vocabulary/shore-notification.png",
+    "initial incident report": "assets/Términos/Modulo-07/Leccion-08/Vocabulary/initial-incident-report.png",
+    "casualty status": "assets/Términos/Modulo-07/Leccion-08/Vocabulary/casualty-status.png",
+    "initial notification": "assets/Términos/Modulo-07/Leccion-08/Vocabulary/initial-notification.png",
+    "situation update": "assets/Términos/Modulo-07/Leccion-08/Vocabulary/situation-update.png",
+    "assistance request": "assets/Términos/Modulo-07/Leccion-08/Vocabulary/assistance-request.png",
+    "safe working load": "assets/Términos/Modulo-08/Leccion-01/Vocabulary/safe-working-load.png",
+    "lifting plan": "assets/Términos/Modulo-08/Leccion-01/Vocabulary/lifting-plan.png",
+    "sling certificate": "assets/Términos/Modulo-08/Leccion-01/Vocabulary/sling-certificate.png",
+    "shackle pin": "assets/Términos/Modulo-08/Leccion-01/Vocabulary/shackle-pin.png",
+    "hook latch": "assets/Términos/Modulo-08/Leccion-01/Vocabulary/hook-latch.png",
+    "boom angle": "assets/Términos/Modulo-08/Leccion-02/Vocabulary/boom-angle.png",
+    "crane radius": "assets/Términos/Modulo-08/Leccion-02/Vocabulary/crane-radius.png",
+    "tag-line handling": "assets/Términos/Modulo-08/Leccion-02/Vocabulary/tag-line-handling.png",
+    "cargo basket": "assets/Términos/Modulo-08/Leccion-02/Vocabulary/cargo-basket.png",
+    "lifting frame": "assets/Términos/Modulo-08/Leccion-02/Vocabulary/lifting-frame.png",
+    "lashing rod": "assets/Términos/Modulo-08/Leccion-03/Vocabulary/lashing-rod.png",
+    "turnbuckle": "assets/Términos/Modulo-08/Leccion-03/Vocabulary/turnbuckle.png",
+    "dunnage block": "assets/Términos/Modulo-08/Leccion-03/Vocabulary/dunnage-block.png",
+    "cargo net": "assets/Términos/Modulo-08/Leccion-03/Vocabulary/cargo-net.png",
+    "deck strength": "assets/Términos/Modulo-08/Leccion-03/Vocabulary/deck-strength.png",
+    "suspended load": "assets/Términos/Modulo-08/Leccion-04/Vocabulary/suspended-load.png",
+    "exclusion barrier": "assets/Términos/Modulo-08/Leccion-04/Vocabulary/exclusion-barrier.png",
+    "lift supervisor": "assets/Términos/Modulo-08/Leccion-04/Vocabulary/lift-supervisor.png",
+    "load distribution": "assets/Términos/Modulo-08/Leccion-04/Vocabulary/load-distribution.png",
+    "securing arrangement": "assets/Términos/Modulo-08/Leccion-04/Vocabulary/securing-arrangement.png",
+    "dynamic load": "assets/Términos/Modulo-08/Leccion-05/Vocabulary/dynamic-load.png",
+    "load cell": "assets/Términos/Modulo-08/Leccion-05/Vocabulary/load-cell.png",
+    "hoisting speed": "assets/Términos/Modulo-08/Leccion-05/Vocabulary/hoisting-speed.png",
+    "crane operator cab": "assets/Términos/Modulo-08/Leccion-05/Vocabulary/crane-operator-cab.png",
+    "lifting accessory register": "assets/Términos/Modulo-08/Leccion-05/Vocabulary/lifting-accessory-register.png",
+    "chain lashing": "assets/Términos/Modulo-08/Leccion-06/Vocabulary/chain-lashing.png",
+    "tensioning lever": "assets/Términos/Modulo-08/Leccion-06/Vocabulary/tensioning-lever.jpg",
+    "securing point": "assets/Términos/Modulo-08/Leccion-06/Vocabulary/securing-point.jpg",
+    "friction mat": "assets/Términos/Modulo-08/Leccion-06/Vocabulary/friction-mat.png",
+    "lashing plan": "assets/Términos/Modulo-08/Leccion-06/Vocabulary/lashing-plan.png",
+    "work-at-height permit": "assets/Términos/Modulo-08/Leccion-07/Vocabulary/work-at-height-permit.jpg",
+    "lifting permit": "assets/Términos/Modulo-08/Leccion-07/Vocabulary/lifting-permit.jpg",
+    "permit validity period": "assets/Términos/Modulo-08/Leccion-07/Vocabulary/permit-validity-period.jpg",
+    "isolation certificate": "assets/Términos/Modulo-08/Leccion-07/Vocabulary/isolation-certificate.jpg",
+    "simultaneous operations matrix": "assets/Términos/Modulo-08/Leccion-07/Vocabulary/simultaneous-operations-matrix.jpg",
+    "wire-rope sling": "assets/Términos/Modulo-08/Leccion-08/Vocabulary/wire-rope-sling.png",
+    "master link": "assets/Términos/Modulo-08/Leccion-08/Vocabulary/master-link.png",
+    "bow shackle": "assets/Términos/Modulo-08/Leccion-08/Vocabulary/bow-shackle.png",
+    "lifting beam": "assets/Términos/Modulo-08/Leccion-08/Vocabulary/lifting-beam.jpg",
+    "container twistlock": "assets/Términos/Modulo-08/Leccion-08/Vocabulary/container-twistlock.png",
+    "DP console": "assets/Términos/Modulo-09/Leccion-01/Vocabulary/dp-console.png",
+    "position-reference system": "assets/Términos/Modulo-09/Leccion-01/Vocabulary/position-reference-system.jpg",
+    "GNSS input": "assets/Términos/Modulo-09/Leccion-01/Vocabulary/gnss-input.png",
+    "taut-wire reference": "assets/Términos/Modulo-09/Leccion-01/Vocabulary/taut-wire-reference.png",
+    "hydroacoustic reference": "assets/Términos/Modulo-09/Leccion-01/Vocabulary/hydroacoustic-reference.png",
+    "laser reference": "assets/Términos/Modulo-09/Leccion-02/Vocabulary/laser-reference.png",
+    "gyrocompass input": "assets/Términos/Modulo-09/Leccion-02/Vocabulary/gyrocompass-input.png",
+    "motion reference unit": "assets/Términos/Modulo-09/Leccion-02/Vocabulary/motion-reference-unit.png",
+    "thruster allocation": "assets/Términos/Modulo-09/Leccion-02/Vocabulary/thruster-allocation.png",
+    "power-management system": "assets/Términos/Modulo-09/Leccion-02/Vocabulary/power-management-system.png",
+    "bus-tie breaker": "assets/Términos/Modulo-09/Leccion-03/Vocabulary/bus-tie-breaker.jpg",
+    "blackout recovery": "assets/Términos/Modulo-09/Leccion-03/Vocabulary/blackout-recovery.jpg",
+    "redundancy group": "assets/Términos/Modulo-09/Leccion-03/Vocabulary/redundancy-group.png",
+    "consequence analysis": "assets/Términos/Modulo-09/Leccion-03/Vocabulary/consequence-analysis.jpg",
+    "footprint plot": "assets/Términos/Modulo-09/Leccion-03/Vocabulary/footprint-plot.png",
+    "reference rejection": "assets/Términos/Modulo-09/Leccion-04/Vocabulary/reference-rejection.png",
+    "drift-off warning": "assets/Términos/Modulo-09/Leccion-04/Vocabulary/drift-off-warning.png",
+    "drive-off alert": "assets/Términos/Modulo-09/Leccion-04/Vocabulary/drive-off-alert.jpg",
+    "offset limit": "assets/Términos/Modulo-09/Leccion-04/Vocabulary/offset-limit.png",
+    "weather criterion": "assets/Términos/Modulo-09/Leccion-04/Vocabulary/weather-criterion.png",
+    "thruster unavailable alarm": "assets/Términos/Modulo-09/Leccion-05/Vocabulary/thruster-unavailable-alarm.png",
+    "thrust loss": "assets/Términos/Modulo-09/Leccion-05/Vocabulary/thrust-loss.jpg",
+    "propeller pitch demand": "assets/Términos/Modulo-09/Leccion-05/Vocabulary/propeller-pitch-demand.jpg",
+    "motor current spike": "assets/Términos/Modulo-09/Leccion-05/Vocabulary/motor-current-spike.png",
+    "thrust allocation error": "assets/Términos/Modulo-09/Leccion-05/Vocabulary/thrust-allocation-error.png",
+    "environmental force imbalance": "assets/Términos/Modulo-09/Leccion-06/Vocabulary/environmental-force-imbalance.png",
+    "position excursion": "assets/Términos/Modulo-09/Leccion-06/Vocabulary/position-excursion.jpg",
+    "weathervaning mode": "assets/Términos/Modulo-09/Leccion-06/Vocabulary/weathervaning-mode.jpg",
+    "station-keeping margin": "assets/Términos/Modulo-09/Leccion-06/Vocabulary/station-keeping-margin.jpg",
+    "reference offset trend": "assets/Términos/Modulo-09/Leccion-06/Vocabulary/reference-offset-trend.png",
+    "uncommanded thrust": "assets/Términos/Modulo-09/Leccion-07/Vocabulary/uncommanded-thrust.png",
+    "joystick input fault": "assets/Términos/Modulo-09/Leccion-07/Vocabulary/joystick-input-fault.png",
+    "heading excursion": "assets/Términos/Modulo-09/Leccion-07/Vocabulary/heading-excursion.png",
+    "control command mismatch": "assets/Términos/Modulo-09/Leccion-07/Vocabulary/control-command-mismatch.png",
+    "independent joystick": "assets/Términos/Modulo-09/Leccion-07/Vocabulary/independent-joystick.png",
+    "azimuth thruster unit": "assets/Términos/Modulo-09/Leccion-08/Vocabulary/azimuth-thruster-unit.png",
+    "pitch feedback": "assets/Términos/Modulo-09/Leccion-08/Vocabulary/pitch-feedback.png",
+    "thruster overload": "assets/Términos/Modulo-09/Leccion-08/Vocabulary/thruster-overload.png",
+    "motor winding temperature": "assets/Términos/Modulo-09/Leccion-08/Vocabulary/motor-winding-temperature.png",
+    "cooling-water flow": "assets/Términos/Modulo-09/Leccion-08/Vocabulary/cooling-water-flow.png",
+    "course over ground": "assets/Términos/Modulo-10/Leccion-01/Vocabulary/course-over-ground.png",
+    "speed over ground": "assets/Términos/Modulo-10/Leccion-01/Vocabulary/speed-over-ground.png",
+    "set and drift": "assets/Términos/Modulo-10/Leccion-01/Vocabulary/set-and-drift.png",
+    "cross-track error": "assets/Términos/Modulo-10/Leccion-01/Vocabulary/cross-track-error.png",
+    "wheel-over position": "assets/Términos/Modulo-10/Leccion-01/Vocabulary/wheel-over-position.png",
+    "parallel indexing": "assets/Términos/Modulo-10/Leccion-02/Vocabulary/parallel-indexing.png",
+    "radar overlay": "assets/Términos/Modulo-10/Leccion-02/Vocabulary/radar-overlay.png",
+    "AIS target": "assets/Términos/Modulo-10/Leccion-02/Vocabulary/ais-target.png",
+    "ARPA vector": "assets/Términos/Modulo-10/Leccion-02/Vocabulary/arpa-vector.png",
+    "CPA limit": "assets/Términos/Modulo-10/Leccion-02/Vocabulary/cpa-limit.png",
+    "TCPA limit": "assets/Términos/Modulo-10/Leccion-03/Vocabulary/tcpa-limit.png",
+    "safety contour": "assets/Términos/Modulo-10/Leccion-03/Vocabulary/safety-contour.png",
+    "shallow contour": "assets/Términos/Modulo-10/Leccion-03/Vocabulary/shallow-contour.png",
+    "under-keel clearance": "assets/Términos/Modulo-10/Leccion-03/Vocabulary/under-keel-clearance.png",
+    "squat effect": "assets/Términos/Modulo-10/Leccion-03/Vocabulary/squat-effect.png",
+    "VTS reporting point": "assets/Términos/Modulo-10/Leccion-04/Vocabulary/vts-reporting-point.png",
+    "traffic separation zone": "assets/Términos/Modulo-10/Leccion-04/Vocabulary/traffic-separation-zone.png",
+    "fairway speed": "assets/Términos/Modulo-10/Leccion-04/Vocabulary/fairway-speed.png",
+    "pilot boarding speed": "assets/Términos/Modulo-10/Leccion-04/Vocabulary/pilot-boarding-speed.png",
+    "wheel order": "assets/Términos/Modulo-10/Leccion-04/Vocabulary/wheel-order.png",
+    "sound signal interval": "assets/Términos/Modulo-10/Leccion-05/Vocabulary/sound-signal-interval.png",
+    "fog lookout sector": "assets/Términos/Modulo-10/Leccion-05/Vocabulary/fog-lookout-sector.png",
+    "radar range scale": "assets/Términos/Modulo-10/Leccion-05/Vocabulary/radar-range-scale.png",
+    "blind pilotage": "assets/Términos/Modulo-10/Leccion-05/Vocabulary/blind-pilotage.png",
+    "engine readiness status": "assets/Términos/Modulo-10/Leccion-05/Vocabulary/engine-readiness-status.png",
+    "barometric tendency": "assets/Términos/Modulo-10/Leccion-06/Vocabulary/barometric-tendency.png",
+    "apparent wind": "assets/Términos/Modulo-10/Leccion-06/Vocabulary/apparent-wind.jpg",
+    "swell direction": "assets/Términos/Modulo-10/Leccion-06/Vocabulary/swell-direction.png",
+    "visibility range": "assets/Términos/Modulo-10/Leccion-06/Vocabulary/visibility-range.png",
+    "weather routing advice": "assets/Términos/Modulo-10/Leccion-06/Vocabulary/weather-routing-advice.png",
+    "master-pilot exchange": "assets/Términos/Modulo-10/Leccion-07/Vocabulary/master-pilot-exchange.png",
+    "bridge resource allocation": "assets/Términos/Modulo-10/Leccion-07/Vocabulary/bridge-resource-allocation.png",
+    "challenge-response protocol": "assets/Términos/Modulo-10/Leccion-07/Vocabulary/challenge-response-protocol.png",
+    "navigational warning update": "assets/Términos/Modulo-10/Leccion-07/Vocabulary/navigational-warning-update.png",
+    "position cross-check": "assets/Términos/Modulo-10/Leccion-07/Vocabulary/position-cross-check.png",
+    "fog signal": "assets/Términos/Modulo-10/Leccion-08/Vocabulary/fog-signal.png",
+    "echo-sounder trace": "assets/Términos/Modulo-10/Leccion-08/Vocabulary/echo-sounder-trace.png",
+    "gyro error": "assets/Términos/Modulo-10/Leccion-08/Vocabulary/gyro-error.png",
+    "compass deviation card": "assets/Términos/Modulo-10/Leccion-08/Vocabulary/compass-deviation-card.jpg",
+    "parallel index line": "assets/Términos/Modulo-10/Leccion-08/Vocabulary/parallel-index-line.png",
+    "deck cargo manifest": "assets/Términos/Modulo-11/Leccion-01/Vocabulary/deck-cargo-manifest.png",
+    "backload list": "assets/Términos/Modulo-11/Leccion-01/Vocabulary/backload-list.png",
+    "bulk transfer": "assets/Términos/Modulo-11/Leccion-01/Vocabulary/bulk-transfer.png",
+    "dry bulk": "assets/Términos/Modulo-11/Leccion-01/Vocabulary/dry-bulk.png",
+    "liquid mud": "assets/Términos/Modulo-11/Leccion-01/Vocabulary/liquid-mud.png",
+    "brine supply": "assets/Términos/Modulo-11/Leccion-02/Vocabulary/brine-supply.png",
+    "potable-water transfer": "assets/Términos/Modulo-11/Leccion-02/Vocabulary/potable-water-transfer.png",
+    "base-oil tank": "assets/Términos/Modulo-11/Leccion-02/Vocabulary/base-oil-tank.png",
+    "cement discharge": "assets/Términos/Modulo-11/Leccion-02/Vocabulary/cement-discharge.png",
+    "bulk hose coupling": "assets/Términos/Modulo-11/Leccion-02/Vocabulary/bulk-hose-coupling.png",
+    "pumping capacity": "assets/Términos/Modulo-11/Leccion-03/Vocabulary/pumping-capacity.png",
+    "cargo rail": "assets/Términos/Modulo-11/Leccion-03/Vocabulary/cargo-rail.png",
+    "offshore container": "assets/Términos/Modulo-11/Leccion-03/Vocabulary/offshore-container.png",
+    "deck-load arrangement": "assets/Términos/Modulo-11/Leccion-03/Vocabulary/deck-load-arrangement.png",
+    "cargo securing plan": "assets/Términos/Modulo-11/Leccion-03/Vocabulary/cargo-securing-plan.png",
+    "loading rate": "assets/Términos/Modulo-11/Leccion-04/Vocabulary/loading-rate.png",
+    "offloading rate": "assets/Términos/Modulo-11/Leccion-04/Vocabulary/offloading-rate.png",
+    "tank sounding": "assets/Términos/Modulo-11/Leccion-04/Vocabulary/tank-sounding.png",
+    "cargo quantity record": "assets/Términos/Modulo-11/Leccion-04/Vocabulary/cargo-quantity-record.png",
+    "backload inspection": "assets/Términos/Modulo-11/Leccion-04/Vocabulary/backload-inspection.png",
+    "returned equipment list": "assets/Términos/Modulo-11/Leccion-05/Vocabulary/returned-equipment-list.png",
+    "backload acceptance": "assets/Términos/Modulo-11/Leccion-05/Vocabulary/backload-acceptance.png",
+    "damaged cargo report": "assets/Términos/Modulo-11/Leccion-05/Vocabulary/damaged-cargo-report.png",
+    "return manifest": "assets/Términos/Modulo-11/Leccion-05/Vocabulary/return-manifest.png",
+    "cargo rejection notice": "assets/Términos/Modulo-11/Leccion-05/Vocabulary/cargo-rejection-notice.png",
+    "deck cargo sequence": "assets/Términos/Modulo-11/Leccion-06/Vocabulary/deck-cargo-sequence.png",
+    "hose watch": "assets/Términos/Modulo-11/Leccion-06/Vocabulary/hose-watch.png",
+    "transfer manifold valve": "assets/Términos/Modulo-11/Leccion-06/Vocabulary/transfer-manifold-valve.png",
+    "cargo watchkeeper": "assets/Términos/Modulo-11/Leccion-06/Vocabulary/cargo-watchkeeper.png",
+    "suspended transfer": "assets/Términos/Modulo-11/Leccion-06/Vocabulary/suspended-transfer.png",
+    "client representative": "assets/Términos/Modulo-11/Leccion-07/Vocabulary/client-representative.png",
+    "service completion notice": "assets/Términos/Modulo-11/Leccion-07/Vocabulary/service-completion-notice.png",
+    "operational performance report": "assets/Términos/Modulo-11/Leccion-07/Vocabulary/operational-performance-report.png",
+    "service request reference": "assets/Términos/Modulo-11/Leccion-07/Vocabulary/service-request-reference.png",
+    "client acceptance signature": "assets/Términos/Modulo-11/Leccion-07/Vocabulary/client-acceptance-signature.png",
+    "tank vent head": "assets/Términos/Modulo-11/Leccion-08/Vocabulary/tank-vent-head.png",
+    "cargo sample bottle": "assets/Términos/Modulo-11/Leccion-08/Vocabulary/cargo-sample-bottle.png",
+    "bulk tank valve": "assets/Términos/Modulo-11/Leccion-08/Vocabulary/bulk-tank-valve.png",
+    "hose pressure certificate": "assets/Términos/Modulo-11/Leccion-08/Vocabulary/hose-pressure-certificate.png",
+    "cargo segregation plan": "assets/Términos/Modulo-11/Leccion-08/Vocabulary/cargo-segregation-plan.png",
+    "passenger manifest": "assets/Términos/Modulo-12/Leccion-01/Vocabulary/passenger-manifest.png",
+    "boarding arrangement": "assets/Términos/Modulo-12/Leccion-01/Vocabulary/boarding-arrangement.png",
+    "embarkation ladder": "assets/Términos/Modulo-12/Leccion-01/Vocabulary/embarkation-ladder.png",
+    "transfer basket": "assets/Términos/Modulo-12/Leccion-01/Vocabulary/transfer-basket.png",
+    "step-over point": "assets/Términos/Modulo-12/Leccion-01/Vocabulary/step-over-point.png",
+    "handhold position": "assets/Términos/Modulo-12/Leccion-02/Vocabulary/handhold-position.png",
+    "seat-belt check": "assets/Términos/Modulo-12/Leccion-02/Vocabulary/seat-belt-check.png",
+    "lifejacket inspection": "assets/Términos/Modulo-12/Leccion-02/Vocabulary/lifejacket-inspection.png",
+    "passenger count": "assets/Términos/Modulo-12/Leccion-02/Vocabulary/passenger-count.png",
+    "coxswain": "assets/Términos/Modulo-12/Leccion-02/Vocabulary/coxswain.png",
+    "significant wave height": "assets/Términos/Modulo-12/Leccion-03/Vocabulary/significant-wave-height.png",
+    "transfer weather window": "assets/Términos/Modulo-12/Leccion-03/Vocabulary/transfer-weather-window.png",
+    "abort point": "assets/Términos/Modulo-12/Leccion-03/Vocabulary/abort-point.png",
+    "speed restriction": "assets/Términos/Modulo-12/Leccion-03/Vocabulary/speed-restriction.png",
+    "transfer limit": "assets/Términos/Modulo-12/Leccion-03/Vocabulary/transfer-limit.png",
+    "boarding platform": "assets/Términos/Modulo-12/Leccion-04/Vocabulary/boarding-platform.png",
+    "embarkation brief": "assets/Términos/Modulo-12/Leccion-04/Vocabulary/embarkation-brief.png",
+    "disembarkation point": "assets/Términos/Modulo-12/Leccion-04/Vocabulary/disembarkation-point.png",
+    "passenger accountability": "assets/Términos/Modulo-12/Leccion-04/Vocabulary/passenger-accountability.png",
+    "safe transfer zone": "assets/Términos/Modulo-12/Leccion-04/Vocabulary/safe-transfer-zone.png",
+    "crew-transfer manifest": "assets/Términos/Modulo-12/Leccion-05/Vocabulary/crew-transfer-manifest.png",
+    "transfer coordinator": "assets/Términos/Modulo-12/Leccion-05/Vocabulary/transfer-coordinator.png",
+    "receiving vessel": "assets/Términos/Modulo-12/Leccion-05/Vocabulary/receiving-vessel.png",
+    "transfer suspension signal": "assets/Términos/Modulo-12/Leccion-05/Vocabulary/transfer-suspension-signal.png",
+    "personnel handover": "assets/Términos/Modulo-12/Leccion-05/Vocabulary/personnel-handover.png",
+    "maximum operating sea state": "assets/Términos/Modulo-12/Leccion-06/Vocabulary/maximum-operating-sea-state.png",
+    "bow approach angle": "assets/Términos/Modulo-12/Leccion-06/Vocabulary/bow-approach-angle.png",
+    "relative vessel movement": "assets/Términos/Modulo-12/Leccion-06/Vocabulary/relative-vessel-movement.png",
+    "weather standby threshold": "assets/Términos/Modulo-12/Leccion-06/Vocabulary/weather-standby-threshold.png",
+    "transfer cancellation criterion": "assets/Términos/Modulo-12/Leccion-06/Vocabulary/transfer-cancellation-criterion.png",
+    "passenger safety announcement": "assets/Términos/Modulo-12/Leccion-07/Vocabulary/passenger-safety-announcement.png",
+    "boarding sequence": "assets/Términos/Modulo-12/Leccion-07/Vocabulary/boarding-sequence.png",
+    "arrival notification": "assets/Términos/Modulo-12/Leccion-07/Vocabulary/arrival-notification.png",
+    "departure confirmation": "assets/Términos/Modulo-12/Leccion-07/Vocabulary/departure-confirmation.png",
+    "passenger assistance request": "assets/Términos/Modulo-12/Leccion-07/Vocabulary/passenger-assistance-request.png",
+    "transfer fender": "assets/Términos/Modulo-12/Leccion-08/Vocabulary/transfer-fender.png",
+    "embarkation gate": "assets/Términos/Modulo-12/Leccion-08/Vocabulary/embarkation-gate.png",
+    "passenger restraint": "assets/Términos/Modulo-12/Leccion-08/Vocabulary/passenger-restraint.png",
+    "non-slip step": "assets/Términos/Modulo-12/Leccion-08/Vocabulary/non-slip-step.png",
+    "crew-transfer log": "assets/Términos/Modulo-12/Leccion-08/Vocabulary/crew-transfer-log.png",
+    "extinguisher service tag": "assets/Términos/Modulo-13/Leccion-01/Vocabulary/extinguisher-service-tag.png",
+    "hydrostatic test": "assets/Términos/Modulo-13/Leccion-01/Vocabulary/hydrostatic-test.png",
+    "liferaft painter": "assets/Términos/Modulo-13/Leccion-01/Vocabulary/liferaft-painter.png",
+    "hydrostatic release unit": "assets/Términos/Modulo-13/Leccion-01/Vocabulary/hydrostatic-release-unit.png",
+    "extinguisher pressure indicator": "assets/Términos/Modulo-13/Leccion-01/Vocabulary/extinguisher-pressure-indicator.png",
+    "EPIRB battery": "assets/Términos/Modulo-13/Leccion-02/Vocabulary/epirb-battery.png",
+    "SART battery": "assets/Términos/Modulo-13/Leccion-02/Vocabulary/sart-battery.png",
+    "lifeboat engine": "assets/Términos/Modulo-13/Leccion-02/Vocabulary/lifeboat-engine.png",
+    "release hook": "assets/Términos/Modulo-13/Leccion-02/Vocabulary/release-hook.png",
+    "rescue boat": "assets/Términos/Modulo-13/Leccion-02/Vocabulary/rescue-boat.png",
+    "emergency lighting": "assets/Términos/Modulo-13/Leccion-03/Vocabulary/emergency-lighting.png",
+    "escape-route marking": "assets/Términos/Modulo-13/Leccion-03/Vocabulary/escape-route-marking.png",
+    "muster-station sign": "assets/Términos/Modulo-13/Leccion-03/Vocabulary/muster-station-sign.png",
+    "breathing-air cylinder": "assets/Términos/Modulo-13/Leccion-03/Vocabulary/breathing-air-cylinder.png",
+    "fire-door seal": "assets/Términos/Modulo-13/Leccion-03/Vocabulary/fire-door-seal.png",
+    "equipment service interval": "assets/Términos/Modulo-13/Leccion-04/Vocabulary/equipment-service-interval.png",
+    "inspection finding": "assets/Términos/Modulo-13/Leccion-04/Vocabulary/inspection-finding.png",
+    "defect register": "assets/Términos/Modulo-13/Leccion-04/Vocabulary/defect-register.png",
+    "replacement record": "assets/Términos/Modulo-13/Leccion-04/Vocabulary/replacement-record.png",
+    "operational readiness": "assets/Términos/Modulo-13/Leccion-04/Vocabulary/operational-readiness.png",
+    "planned maintenance system": "assets/Términos/Modulo-13/Leccion-05/Vocabulary/planned-maintenance-system.png",
+    "work order number": "assets/Términos/Modulo-13/Leccion-05/Vocabulary/work-order-number.png",
+    "overdue task": "assets/Términos/Modulo-13/Leccion-05/Vocabulary/overdue-task.png",
+    "maintenance history": "assets/Términos/Modulo-13/Leccion-05/Vocabulary/maintenance-history.png",
+    "service due date": "assets/Términos/Modulo-13/Leccion-05/Vocabulary/service-due-date.png",
+    "risk matrix": "assets/Términos/Modulo-13/Leccion-06/Vocabulary/risk-matrix.png",
+    "likelihood rating": "assets/Términos/Modulo-13/Leccion-06/Vocabulary/likelihood-rating.png",
+    "severity rating": "assets/Términos/Modulo-13/Leccion-06/Vocabulary/severity-rating.png",
+    "risk tolerance": "assets/Términos/Modulo-13/Leccion-06/Vocabulary/risk-tolerance.png",
+    "additional safeguard": "assets/Términos/Modulo-13/Leccion-06/Vocabulary/additional-safeguard.png",
+    "safety committee minutes": "assets/Términos/Modulo-13/Leccion-07/Vocabulary/safety-committee-minutes.png",
+    "corrective action owner": "assets/Términos/Modulo-13/Leccion-07/Vocabulary/corrective-action-owner.png",
+    "close-out evidence": "assets/Términos/Modulo-13/Leccion-07/Vocabulary/close-out-evidence.png",
+    "lesson learned bulletin": "assets/Términos/Modulo-13/Leccion-07/Vocabulary/lesson-learned-bulletin.png",
+    "safety observation card": "assets/Términos/Modulo-13/Leccion-07/Vocabulary/safety-observation-card.png",
+    "fire-extinguisher seal": "assets/Términos/Modulo-13/Leccion-08/Vocabulary/fire-extinguisher-seal.png",
+    "fire damper test": "assets/Términos/Modulo-13/Leccion-08/Vocabulary/fire-damper-test.png",
+    "lifeboat inventory sheet": "assets/Términos/Modulo-13/Leccion-08/Vocabulary/lifeboat-inventory-sheet.png",
+    "breathing-apparatus facepiece": "assets/Términos/Modulo-13/Leccion-08/Vocabulary/breathing-apparatus-facepiece.png",
+    "emergency-light battery": "assets/Términos/Modulo-13/Leccion-08/Vocabulary/emergency-light-battery.png",
+    "watch rotation": "assets/Términos/Modulo-14/Leccion-01/Vocabulary/watch-rotation.png",
+    "day room": "assets/Términos/Modulo-14/Leccion-01/Vocabulary/day-room.png",
+    "laundry room": "assets/Términos/Modulo-14/Leccion-01/Vocabulary/laundry-room.png",
+    "cabin assignment": "assets/Términos/Modulo-14/Leccion-01/Vocabulary/cabin-assignment.png",
+    "weekly roster": "assets/Términos/Modulo-14/Leccion-01/Vocabulary/weekly-roster.png",
+    "crew accommodation": "assets/Términos/Modulo-14/Leccion-02/Vocabulary/crew-accommodation.png",
+    "mess-room notice": "assets/Términos/Modulo-14/Leccion-02/Vocabulary/mess-room-notice.png",
+    "rest-hour record": "assets/Términos/Modulo-14/Leccion-02/Vocabulary/rest-hour-record.png",
+    "meal schedule": "assets/Términos/Modulo-14/Leccion-02/Vocabulary/meal-schedule.png",
+    "off-duty period": "assets/Términos/Modulo-14/Leccion-02/Vocabulary/off-duty-period.png",
+    "crew change": "assets/Términos/Modulo-14/Leccion-03/Vocabulary/crew-change.png",
+    "shore leave": "assets/Términos/Modulo-14/Leccion-03/Vocabulary/shore-leave.png",
+    "rest hours": "assets/Términos/Modulo-14/Leccion-03/Vocabulary/rest-hours.png",
+    "meal break": "assets/Términos/Modulo-14/Leccion-03/Vocabulary/meal-break.png",
+    "overtime record": "assets/Términos/Modulo-14/Leccion-03/Vocabulary/overtime-record.png",
+    "sick bay": "assets/Términos/Modulo-14/Leccion-04/Vocabulary/sick-bay.png",
+    "cabin key": "assets/Términos/Modulo-14/Leccion-04/Vocabulary/cabin-key.png",
+    "personal effects": "assets/Términos/Modulo-14/Leccion-04/Vocabulary/personal-effects.png",
+    "recreation room": "assets/Términos/Modulo-14/Leccion-04/Vocabulary/recreation-room.png",
+    "shore-pass request": "assets/Términos/Modulo-14/Leccion-04/Vocabulary/shore-pass-request.png",
+    "meal service": "assets/Términos/Modulo-14/Leccion-05/Vocabulary/meal-service.png",
+    "watch relief": "assets/Términos/Modulo-14/Leccion-05/Vocabulary/watch-relief.png",
+    "shore leave arrangement": "assets/Términos/Modulo-14/Leccion-05/Vocabulary/shore-leave-arrangement.png",
+    "recreation facilities": "assets/Términos/Modulo-14/Leccion-05/Vocabulary/recreation-facilities.png",
+    "personal appointment": "assets/Términos/Modulo-14/Leccion-05/Vocabulary/personal-appointment.png",
+    "well-rested": "assets/Términos/Modulo-14/Leccion-06/Vocabulary/well-rested.png",
+    "short-staffed": "assets/Términos/Modulo-14/Leccion-06/Vocabulary/short-staffed.png",
+    "catch up on sleep": "assets/Términos/Modulo-14/Leccion-06/Vocabulary/catch-up-on-sleep.png",
+    "missed meal": "assets/Términos/Modulo-14/Leccion-06/Vocabulary/missed-meal.png",
+    "off-duty activities": "assets/Términos/Modulo-14/Leccion-06/Vocabulary/off-duty-activities.png",
+    "Could you speak more slowly?": "assets/Términos/Modulo-14/Leccion-07/Vocabulary/could-you-speak-more-slowly.png",
+    "I didn't catch the last part.": "assets/Términos/Modulo-14/Leccion-07/Vocabulary/i-didn-t-catch-the-last-part.png",
+    "What do you mean by...?": "assets/Términos/Modulo-14/Leccion-07/Vocabulary/what-do-you-mean-by.png",
+    "Let me check I understood.": "assets/Términos/Modulo-14/Leccion-07/Vocabulary/let-me-check-i-understood.png",
+    "That's a good point.": "assets/Términos/Modulo-14/Leccion-07/Vocabulary/that-s-a-good-point.png",
+    "leave pass": "assets/Términos/Modulo-14/Leccion-08/Vocabulary/leave-pass.png",
+    "cabin inspection": "assets/Términos/Modulo-14/Leccion-08/Vocabulary/cabin-inspection.png",
+    "laundry token": "assets/Términos/Modulo-14/Leccion-08/Vocabulary/laundry-token.png",
+    "mess-room duty rota": "assets/Términos/Modulo-14/Leccion-08/Vocabulary/mess-room-duty-rota.png",
+    "rest-hour exception report": "assets/Términos/Modulo-14/Leccion-08/Vocabulary/rest-hour-exception-report.png",
+    "certificate of competency": "assets/Términos/Modulo-15/Leccion-01/Vocabulary/certificate-of-competency.png",
+    "STCW endorsement": "assets/Términos/Modulo-15/Leccion-01/Vocabulary/stcw-endorsement.png",
+    "sea-service letter": "assets/Términos/Modulo-15/Leccion-01/Vocabulary/sea-service-letter.png",
+    "DP certificate": "assets/Términos/Modulo-15/Leccion-01/Vocabulary/dp-certificate.png",
+    "command experience": "assets/Términos/Modulo-15/Leccion-01/Vocabulary/command-experience.png",
+    "safety leadership": "assets/Términos/Modulo-15/Leccion-02/Vocabulary/safety-leadership.png",
+    "audit finding": "assets/Términos/Modulo-15/Leccion-02/Vocabulary/audit-finding.png",
+    "incident investigation": "assets/Términos/Modulo-15/Leccion-02/Vocabulary/incident-investigation.png",
+    "root-cause analysis": "assets/Términos/Modulo-15/Leccion-02/Vocabulary/root-cause-analysis.png",
+    "near-miss report": "assets/Términos/Modulo-15/Leccion-02/Vocabulary/near-miss-report.png",
+    "corrective-action plan": "assets/Términos/Modulo-15/Leccion-03/Vocabulary/corrective-action-plan.png",
+    "risk assessment matrix": "assets/Términos/Modulo-15/Leccion-03/Vocabulary/risk-assessment-matrix.png",
+    "management of change": "assets/Términos/Modulo-15/Leccion-03/Vocabulary/management-of-change.png",
+    "performance review": "assets/Términos/Modulo-15/Leccion-03/Vocabulary/performance-review.png",
+    "bridge resource management": "assets/Términos/Modulo-15/Leccion-03/Vocabulary/bridge-resource-management.png",
+    "command assessment": "assets/Términos/Modulo-15/Leccion-04/Vocabulary/command-assessment.png",
+    "competency interview": "assets/Términos/Modulo-15/Leccion-04/Vocabulary/competency-interview.png",
+    "operational decision": "assets/Términos/Modulo-15/Leccion-04/Vocabulary/operational-decision.png",
+    "emergency leadership": "assets/Términos/Modulo-15/Leccion-04/Vocabulary/emergency-leadership.png",
+    "crew development plan": "assets/Términos/Modulo-15/Leccion-04/Vocabulary/crew-development-plan.png",
+    "delegation": "assets/Términos/Modulo-15/Leccion-05/Vocabulary/delegation.png",
+    "situational awareness": "assets/Términos/Modulo-15/Leccion-05/Vocabulary/situational-awareness.png",
+    "decision-making": "assets/Términos/Modulo-15/Leccion-05/Vocabulary/decision-making.png",
+    "crew motivation": "assets/Términos/Modulo-15/Leccion-05/Vocabulary/crew-motivation.png",
+    "accountability": "assets/Términos/Modulo-15/Leccion-05/Vocabulary/accountability.png",
+    "unsafe condition": "assets/Términos/Modulo-15/Leccion-06/Vocabulary/unsafe-condition.png",
+    "immediate action": "assets/Términos/Modulo-15/Leccion-06/Vocabulary/immediate-action.png",
+    "near-miss investigation": "assets/Términos/Modulo-15/Leccion-06/Vocabulary/near-miss-investigation.png",
+    "corrective measure": "assets/Términos/Modulo-15/Leccion-06/Vocabulary/corrective-measure.png",
+    "lessons learned": "assets/Términos/Modulo-15/Leccion-06/Vocabulary/lessons-learned.png",
+    "professional setback": "assets/Términos/Modulo-15/Leccion-07/Vocabulary/professional-setback.png",
+    "conflicting priorities": "assets/Términos/Modulo-15/Leccion-07/Vocabulary/conflicting-priorities.png",
+    "performance gap": "assets/Términos/Modulo-15/Leccion-07/Vocabulary/performance-gap.png",
+    "career progression": "assets/Términos/Modulo-15/Leccion-07/Vocabulary/career-progression.jpg",
+    "professional development": "assets/Términos/Modulo-15/Leccion-07/Vocabulary/professional-development.png",
+    "command endorsement": "assets/Términos/Modulo-15/Leccion-08/Vocabulary/command-endorsement.png",
+    "sea-time calculation": "assets/Términos/Modulo-15/Leccion-08/Vocabulary/sea-time-calculation.png",
+    "appraisal record": "assets/Términos/Modulo-15/Leccion-08/Vocabulary/appraisal-record.png",
+    "competency matrix": "assets/Términos/Modulo-15/Leccion-08/Vocabulary/competency-matrix.png",
+    "interview panel": "assets/Términos/Modulo-15/Leccion-08/Vocabulary/interview-panel.png",
+    "distress call": "assets/Términos/Modulo-16/Leccion-01/Vocabulary/distress-call.png",
+    "urgency message": "assets/Términos/Modulo-16/Leccion-01/Vocabulary/urgency-message.png",
+    "safety message": "assets/Términos/Modulo-16/Leccion-01/Vocabulary/safety-message.png",
+    "MAYDAY signal": "assets/Términos/Modulo-16/Leccion-01/Vocabulary/mayday-signal.png",
+    "PAN-PAN signal": "assets/Términos/Modulo-16/Leccion-01/Vocabulary/pan-pan-signal.png",
+    "SECURITE message": "assets/Términos/Modulo-16/Leccion-02/Vocabulary/securite-message.png",
+    "signal strength": "assets/Términos/Modulo-16/Leccion-02/Vocabulary/signal-strength.png",
+    "phonetic alphabet": "assets/Términos/Modulo-16/Leccion-02/Vocabulary/phonetic-alphabet.jpg",
+    "repeat request": "assets/Términos/Modulo-16/Leccion-02/Vocabulary/repeat-request.jpg",
+    "message correction": "assets/Términos/Modulo-16/Leccion-02/Vocabulary/message-correction.jpg",
+    "loss of communications": "assets/Términos/Modulo-16/Leccion-03/Vocabulary/loss-of-communications.png",
+    "standby instruction": "assets/Términos/Modulo-16/Leccion-03/Vocabulary/standby-instruction.png",
+    "general broadcast": "assets/Términos/Modulo-16/Leccion-03/Vocabulary/general-broadcast.png",
+    "radio silence": "assets/Términos/Modulo-16/Leccion-03/Vocabulary/radio-silence.png",
+    "position report": "assets/Términos/Modulo-16/Leccion-03/Vocabulary/position-report.jpg",
+    "urgency priority": "assets/Términos/Modulo-16/Leccion-04/Vocabulary/urgency-priority.jpg",
+    "incident timeline": "assets/Términos/Modulo-16/Leccion-04/Vocabulary/incident-timeline.jpg",
+    "command decision": "assets/Términos/Modulo-16/Leccion-04/Vocabulary/command-decision.png",
+    "escalation report": "assets/Términos/Modulo-16/Leccion-04/Vocabulary/escalation-report.png",
+    "final status update": "assets/Términos/Modulo-16/Leccion-04/Vocabulary/final-status-update.png",
+    "conflicting instruction": "assets/Términos/Modulo-16/Leccion-05/Vocabulary/conflicting-instruction.jpg",
+    "communication breakdown": "assets/Términos/Modulo-16/Leccion-05/Vocabulary/communication-breakdown.png",
+    "escalation trigger": "assets/Términos/Modulo-16/Leccion-05/Vocabulary/escalation-trigger.png",
+    "assertive challenge": "assets/Términos/Modulo-16/Leccion-05/Vocabulary/assertive-challenge.png",
+    "acknowledgement protocol": "assets/Términos/Modulo-16/Leccion-05/Vocabulary/acknowledgement-protocol.jpg",
+    "decision threshold": "assets/Términos/Modulo-16/Leccion-06/Vocabulary/decision-threshold.png",
+    "contingency option": "assets/Términos/Modulo-16/Leccion-06/Vocabulary/contingency-option.png",
+    "risk trade-off": "assets/Términos/Modulo-16/Leccion-06/Vocabulary/risk-trade-off.png",
+    "command intent": "assets/Términos/Modulo-16/Leccion-06/Vocabulary/command-intent.jpg",
+    "decision log entry": "assets/Términos/Modulo-16/Leccion-06/Vocabulary/decision-log-entry.png",
+    "multi-agency coordination": "assets/Términos/Modulo-16/Leccion-07/Vocabulary/multi-agency-coordination.png",
+    "communication fallback": "assets/Términos/Modulo-16/Leccion-07/Vocabulary/communication-fallback.jpg",
+    "status update interval": "assets/Términos/Modulo-16/Leccion-07/Vocabulary/status-update-interval.png",
+    "contingency command": "assets/Términos/Modulo-16/Leccion-07/Vocabulary/contingency-command.jpg",
+    "operational pause": "assets/Términos/Modulo-16/Leccion-07/Vocabulary/operational-pause.png",
+    "closed-loop communication": "assets/Términos/Modulo-16/Leccion-08/Vocabulary/closed-loop-communication.jpg",
+    "message priority": "assets/Términos/Modulo-16/Leccion-08/Vocabulary/message-priority.png",
+    "read-back error": "assets/Términos/Modulo-16/Leccion-08/Vocabulary/read-back-error.png",
+    "correction procedure": "assets/Términos/Modulo-16/Leccion-08/Vocabulary/correction-procedure.png",
+    "bridge emergency checklist": "assets/Términos/Modulo-16/Leccion-08/Vocabulary/bridge-emergency-checklist.jpg"
+  });
+  const NORMALIZED_COURSE_TERM_IMAGES = Object.freeze(Object.fromEntries(
+    Object.entries(COURSE_TERM_IMAGES).map(([term, path]) => [normalize(term), path])
+  ));
+
   const NORMALIZED_TERM_IMAGES = Object.freeze(Object.fromEntries(
     Object.entries(TERM_IMAGES).map(([term, path]) => [normalize(term), path])
   ));
 
-  function sceneFor(value) {
+  function instructorFor(value) {
     const text = normalize(value);
-    const lessonImage = LESSON_IMAGES.find(item => item.match.test(text));
-    if (lessonImage) return lessonImage.path;
-    // Specific shipboard locations take priority over broad terms such as "operation" or "communication".
-    if (/chart table|chartroom|nautical chart|passage plan|chart correction|bearing|route planning|navigation|bridge watch|watchkeeping/.test(text)) return 'assets/assistant/instructores/01_mesa_de_cartas.jpg';
-    if (/bow control|forecastle control|foredeck station|bow station|anchor handling|windlass|forward mooring|bow thruster control/.test(text)) return 'assets/assistant/instructores/02_controles_de_proa.jpg';
-    if (/dynamic positioning|\\bdp\\b|dp console|thruster allocation|position reference|consequence analysis|joystick|station keeping/.test(text)) return 'assets/assistant/instructores/03_consola_dp.jpg';
-    if (/socaire|mooring station|mooring operation|mooring line|bollard|fairlead|capstan|winch|heaving line|tugger/.test(text)) return 'assets/assistant/instructores/04_socaire.jpg';
-    if (/deck operation|deck inspection|cargo|loading|discharg|crane|lifting|hose handling|lashing|rigging|worksite|permit to work/.test(text)) return 'assets/assistant/instructores/05_cubierta.jpg';
-    if (/engine|machinery|pump|generator|valve|maintenance|hydraulic|electrical|pressure|actuator|shaft|compressor|fuel|lubricat|cooling/.test(text)) return 'assets/assistant/instructores/06_departamento_de_maquinas.jpg';
+    if (/dynamic positioning|\\bdp\\b|dp console|thruster allocation|position reference|consequence analysis|joystick|station keeping|dp capability/.test(text)) return 'assets/assistant/instructores/03_consola_dp.jpg';
+    if (/bow control|forecastle|foredeck|bow station|anchor handling|windlass|forward mooring|bow thruster/.test(text)) return 'assets/assistant/instructores/02_controles_de_proa.jpg';
+    if (/mooring|socaire|bollard|fairlead|capstan|winch|heaving line|tugger|mooring line/.test(text)) return 'assets/assistant/instructores/04_socaire.jpg';
+    if (/engine|machinery|generator|pump|compressor|valve|maintenance|lubricat|cooling|fuel|electrical|hydraulic|workshop|pressure transducer/.test(text)) return 'assets/assistant/instructores/06_departamento_de_maquinas.jpg';
     if (/galley|kitchen|cook|catering|food hygiene|food preparation|cold room|provision|meal service/.test(text)) return 'assets/assistant/instructores/07_cocina.jpg';
-    if (/general communication|general instruction|general briefing|course objective|learning objective|grammar|vocabulary|pronunciation|interview|leadership|crew communication/.test(text)) return 'assets/assistant/instructores/08_instruccion_general_monitor.jpg';
-    if (/platform|offshore|rig|installation|personnel transfer|wellhead|subsea|weather|wind|wave|current|sea state|swell|visibility/.test(text)) return 'assets/assistant/instructores/08_instruccion_general_monitor.jpg';
-    if (/radio|vhf|gmdss|communication|call sign|pa system|public address|announcement/.test(text)) return 'assets/assistant/instructores/08_instruccion_general_monitor.jpg';
-    if (/safety|fire|emergency|muster|lifeboat|risk|hazard|medical|injury|spill|evacuation|man overboard/.test(text)) return 'assets/assistant/instructores/05_cubierta.jpg';
-    if (/crew|personnel|team|officer|department|rank|supervisor|meeting|handover|document|report|checklist|permit|certificate|manifest|invoice|record|email|quotation|purchase order/.test(text)) return 'assets/assistant/instructores/08_instruccion_general_monitor.jpg';
+    if (/deck operation|deck inspection|cargo|loading|discharg|crane|lifting|hose handling|lashing|rigging|worksite|permit to work|safety|fire|emergency|muster|lifeboat|risk|hazard|medical|injury|spill|evacuation|man overboard|platform|offshore|rig|installation|personnel transfer|wellhead|subsea|weather|wind|wave|current|sea state|swell|visibility/.test(text)) return 'assets/assistant/instructores/05_cubierta.jpg';
+    if (/chart table|chartroom|nautical chart|passage plan|chart correction|bearing|route planning|navigation|bridge watch|watchkeeping|helm|radar|ecdis|compass|gyro|course alteration|vessel position/.test(text)) return 'assets/assistant/instructores/01_mesa_de_cartas.jpg';
     return 'assets/assistant/instructores/08_instruccion_general_monitor.jpg';
   }
   function termImage(value) {
     const key = normalize(value);
-    return NORMALIZED_TERM_IMAGES[key] || '';
+    return NORMALIZED_COURSE_TERM_IMAGES[key] || (APPROVED_VISUAL_TERMS.has(key) ? (NORMALIZED_TERM_IMAGES[key] || '') : '');
   }
   function activeContext(button, spoken) {
-    const isTerm = !!button.closest('.term-audio');
-    if (isTerm) {
-      const lessonArea = (document.getElementById('lessonTitle')?.textContent || '') + ' ' + (document.getElementById('lessonObjective')?.textContent || '');
-      return { kind:'term', term:spoken, src:termImage(spoken) };
-    }
-    const grammar = !!button.closest('#c-grammar');
-    const instruction = grammar || /^(instruction|in this grammar|grammar focus|remember:)/i.test(spoken.trim());
-    const lessonArea = (document.getElementById('lessonTitle')?.textContent || '') + ' ' + (document.getElementById('lessonObjective')?.textContent || '');
-    const sceneSrc = sceneFor(spoken) || sceneFor(lessonArea) || 'assets/assistant/instructores/bridge-navigation.jpg';
-    return instruction ? { kind:'instructor', sceneSrc } : { kind:'scene', sceneSrc };
+    if (button.closest('.term-audio')) return { kind:'term', term:spoken, src:termImage(spoken) };
+    const lessonArea = [
+      document.getElementById('lessonModule')?.textContent || '',
+      document.getElementById('lessonTitle')?.textContent || '',
+      document.getElementById('lessonObjective')?.textContent || '',
+      button.closest('.content')?.id || ''
+    ].join(' ');
+    return { kind:'instructor', sceneSrc:instructorFor(spoken + ' ' + lessonArea) };
   }
 
   document.addEventListener('click', event => {
-    const word = event.target.closest('[data-word]');
-    if (word) window.oeaLastMeaningTerm = word.dataset.word || '';
     const button = event.target.closest('[data-speak]');
     if (!button) return;
     let spoken = '';
@@ -1203,155 +1829,6 @@
     window.oeaVisualContext = context;
     window.oeaTermPlayback = context.kind === 'term';
   }, true);
-
-  function addImage(node, term) {
-    if (!node) return;
-    const src = termImage(term);
-    let img = node.querySelector('.oea-term-image');
-    if (!src) { if (img) img.remove(); return; }
-    if (!img) {
-      img = document.createElement('img');
-      img.className = 'oea-term-image';
-      img.loading = 'lazy';
-      img.decoding = 'async';
-      img.onerror = () => { img.remove(); };
-      img.style.cssText = 'display:block;width:100%;max-width:360px;max-height:180px;object-fit:contain;object-position:left center;margin:8px 0 2px;border-radius:8px;background:#e7eef1;';
-      node.appendChild(img);
-    }
-    if (img.dataset.term !== normalize(term) || img.getAttribute('src') !== src) {
-      img.dataset.term = normalize(term);
-      img.alt = 'Maritime vocabulary: ' + term;
-      img.src = src;
-    }
-  }
-  const meaningObserver = new MutationObserver(() => {
-    const mainMeaning = document.getElementById('wordMeaning');
-    const mainTerm = mainMeaning?.dataset?.term || window.oeaLastMeaningTerm || '';
-    if (mainMeaning && !mainMeaning.classList.contains('hidden')) addImage(mainMeaning, mainTerm);
-    document.querySelectorAll('.module-word-meaning').forEach(node => {
-      const term = node.dataset.term || node.closest('.word')?.querySelector('[data-word]')?.dataset.word || '';
-      addImage(node, term);
-    
-    });
-    
-  });
-  meaningObserver.observe(document.documentElement, { childList:true, subtree:true, characterData:true });
-  // A tapped vocabulary meaning is a temporary preview, not a sticky panel.
-  // Close it automatically after the translation and matching image have been visible.
-  let meaningHideTimer = 0;
-  let activeMeaningBox = null;
-  document.addEventListener('click', event => {
-    const word = event.target.closest('[data-word]');
-    if (!word) return;
-    window.clearTimeout(meaningHideTimer);
-    window.setTimeout(() => {
-      const moduleCard = word.closest('#moduleVocab .word');
-      const box = moduleCard?.querySelector('.module-word-meaning') || document.getElementById('wordMeaning');
-      if (!box) return;
-      if (activeMeaningBox && activeMeaningBox !== box) {
-        activeMeaningBox.classList.add('hidden');
-        activeMeaningBox.querySelectorAll('.oea-term-image').forEach(image => image.remove());
-      }
-      activeMeaningBox = box;
-      meaningHideTimer = window.setTimeout(() => {
-        box.classList.add('hidden');
-        box.querySelectorAll('.oea-term-image').forEach(image => image.remove());
-        if (activeMeaningBox === box) activeMeaningBox = null;
-      }, 5500);
-    }, 0);
-  }, true);
-
-
-  // Inline teaching illustrations: show the relevant visual inside the lesson content,
-  // not only in the audio overlay. Exact term artwork wins; otherwise use the lesson area.
-  (() => {
-    const STYLE_ID = 'oea-inline-illustration-style';
-    if (!document.getElementById(STYLE_ID)) {
-      const style = document.createElement('style');
-      style.id = STYLE_ID;
-      style.textContent = `
-        .oea-inline-illustration{display:block;width:100%;max-width:430px;margin:10px 0 12px;padding:8px;background:#e8f0f4;border:1px solid #c7d6df;border-radius:10px}
-        .oea-inline-illustration img{display:block;width:100%;max-height:210px;object-fit:contain;object-position:center;background:#fff;border-radius:7px}
-        .oea-inline-illustration figcaption{margin-top:5px;color:#526879;font-size:11px;line-height:1.35}
-        #lesson .dialogue .oea-inline-illustration,#lesson .exam-question .oea-inline-illustration{max-width:300px}
-        @media(max-width:520px){.oea-inline-illustration{max-width:100%}.oea-inline-illustration img{max-height:190px}}
-      `;
-      document.head.appendChild(style);
-    }
-
-    function candidates() {
-      const selectors = [
-        '#lesson .content .word',
-        '#lesson .content .listen-row',
-        '#lesson .content .dialogue',
-        '#lesson .content .exam-question',
-        '#lesson .content > .notice',
-        '#lesson .content > .mastery-note',
-        '#lesson .content > p',
-        '#moduleVocab .word'
-      ];
-      return [...document.querySelectorAll(selectors.join(','))].filter(node => {
-        if (node.closest('.oea-inline-illustration')) return false;
-        if (node.querySelector('.oea-inline-illustration')) return false;
-        const textValue = (node.innerText || node.textContent || '').trim();
-        return textValue.length >= 28;
-      });
-    }
-
-    function lessonContext() {
-      return [
-        document.getElementById('lessonModule')?.textContent || '',
-        document.getElementById('lessonTitle')?.textContent || '',
-        document.getElementById('lessonObjective')?.textContent || ''
-      ].join(' ');
-    }
-
-    function addInlineIllustration(node) {
-      if (!node || node.querySelector(':scope > .oea-inline-illustration')) return;
-      const textValue = (node.innerText || node.textContent || '').trim();
-      const termNode = node.querySelector('[data-word]');
-      const term = termNode?.dataset?.word || '';
-      const exact = term ? termImage(term) : '';
-      const src = exact || sceneFor(textValue + ' ' + lessonContext());
-      if (!src) return;
-
-      const figure = document.createElement('figure');
-      figure.className = 'oea-inline-illustration';
-      figure.dataset.oeaIllustration = '1';
-      const img = document.createElement('img');
-      img.loading = 'lazy';
-      img.decoding = 'async';
-      img.alt = exact ? ('Illustration of maritime term: ' + term) : 'Illustration of the shipboard area related to this lesson information';
-      img.src = src;
-      img.onerror = () => { figure.remove(); };
-      const caption = document.createElement('figcaption');
-      caption.textContent = exact ? (APPROVED_VISUAL_TERMS.has(normalize(term)) ? ('Illustrative training visual · verify against approved vessel documentation: ' + term) : ('Technical term: ' + term)) : 'Shipboard visual context';
-      figure.append(img, caption);
-      node.appendChild(figure);
-    }
-
-    function refreshInlineIllustrations() {
-      if (document.getElementById('lesson')?.classList.contains('hidden')) return;
-      candidates().forEach(addInlineIllustration);
-    }
-
-    const inlineObserver = new MutationObserver(() => {
-      if (inlineObserver._queued) return;
-      inlineObserver._queued = true;
-      requestAnimationFrame(() => {
-        inlineObserver._queued = false;
-        refreshInlineIllustrations();
-      });
-    });
-    inlineObserver.observe(document.getElementById('lesson') || document.body, { childList:true, subtree:true });
-    document.addEventListener('click', event => {
-      if (event.target.closest('[data-l],[data-m],[data-tab]')) setTimeout(refreshInlineIllustrations, 80);
-
-  });
-    window.addEventListener('pageshow', refreshInlineIllustrations);
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', refreshInlineIllustrations, {once:true});
-    else refreshInlineIllustrations();
-  })();
 
   window.oeaTermImageFor = termImage;
 })();
