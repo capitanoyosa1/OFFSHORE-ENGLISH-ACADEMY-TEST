@@ -25,7 +25,7 @@ The item-level CSV has been rebuilt from the current course-data rows, effective
 | Mapped route not approved / on HOLD / REWORK | **0** |
 | **Total unique records** | **731** |
 
-The prior CSV reported 496 approved assignments and 231 terms without a key. Reconciliation found **83 existing map declarations missing from that CSV**. After excluding six routes that were not eligible for use, the current verified approved assignment count is 577.
+The prior CSV reported 496 approved assignments and 231 terms without a key. Review of the JavaScript source found **184 mapping lines (143 unique normalized keys) misplaced inside the `meaningObserver` callback instead of the `TERM_IMAGES` object**, making the file syntactically invalid and those mappings inactive. They were restored to `TERM_IMAGES`; 83 of the restored keys correspond to current course terms and 60 are legacy aliases. After excluding six ineligible routes, the current verified approved assignment count is 577.
 
 ## Six routes removed from course mapping
 
