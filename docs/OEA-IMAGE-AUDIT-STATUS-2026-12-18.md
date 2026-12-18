@@ -338,3 +338,10 @@ Both remain candidates pending exact binary ingestion and repository-side re-ope
 ## Readiness Declaration candidate quality gate
 
 Three further generated attempts were visually checked and rejected: two standalone designs displayed completed checklists and READY stamps/signatures, and one was a combined triptych ending in READY FOR SAFE OPERATIONS. None is suitable for a didactic image because it could be mistaken for an operational readiness authorization and/or violates the single-term image requirement. The valid replacement specification now requires a standalone SAMPLE — NOT FOR OPERATIONAL USE form, blank/unchecked or UNDER REVIEW fields, and no signatures or READY/clearance wording. Detailed disposition: `docs/OEA-20-UNAPPROVED-CANDIDATES-VISUAL-REVIEW-2026-12-18.md` (commit `9f287a364368ca62da2da7ff490799a8cf355967`).
+
+
+## Batch 36 — Readiness Declaration candidate now prepared
+
+A standalone `READINESS DECLARATION` candidate has been generated: an officer reviews a five-item checklist (Safety Equipment, Crew Readiness, Systems Status, Weather Conditions, Operational Plan) with every checkbox empty, a clear `UNDER REVIEW` status, and a prominent `SAMPLE — NOT FOR OPERATIONAL USE` warning. It contains no signature, READY stamp, or operational clearance claim. Candidate path in working session: `/mnt/data/wide_crisp_anime_style_illustration_of_a_ship_bri.png` (1536 × 1024).
+
+This candidate has not yet been uploaded to the repository or integrated. All batch 36 source files remain unchanged and REWORK_PENDING. Detailed visual review recorded in the candidate report (commit `3368bd635b83d3a90f1f59ca93b5115071bcfcdc`).
