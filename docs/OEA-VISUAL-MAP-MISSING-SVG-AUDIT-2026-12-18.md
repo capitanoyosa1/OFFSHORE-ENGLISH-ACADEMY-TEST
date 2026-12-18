@@ -209,3 +209,27 @@ Each was opened and visually checked. The images were already approved in the ma
 - Cache: `oea-course-v4-full-image-audit-r15-20261218`.
 
 The 44 unresolved paths are 24 terms without a suitable approved equivalent and 20 unapproved/REWORK candidates. Static path verification only; browser and offline reopen tests remain outstanding.
+
+
+
+## Five more approved English-first routes recovered — r16
+
+Five additional missing terms now use existing approved illustrations that were individually opened and checked for visual relevance and absence of Spanish overlays:
+
+- `report` → `assets/generated_batches/recovered-batches-35-38/35-position-report.jpg` (position report as a shipboard report example).
+- `status` → `assets/approved_terms/engine-readiness-status.png` (engine readiness status panel).
+- `ppe` → `assets/generated_batches/OEA_batch32_25_separadas/wear-required-ppe.png` (crew member with required PPE).
+- `check` → `assets/approved_terms/position-cross-check.png` (navigation position cross-check).
+- `understand` → `assets/approved_terms/let-me-check-i-understood.png` (clear confirmation-of-understanding phrase).
+
+The latter three assets were already in CORE; the position report and PPE image were added to CORE. The mapping uses these as contextual examples of the broader vocabulary terms.
+
+### r16 static verification
+
+- 823 map entries checked; **39** missing map paths remain.
+- 257 CORE image references; **0** missing CORE paths.
+- **0** missing service-worker image references.
+- **0** duplicate exact map keys.
+- Cache: `oea-course-v4-full-image-audit-r16-20261218`.
+
+The 39 unresolved paths comprise 19 terms without a suitable approved equivalent and 20 unapproved/REWORK candidates. Browser render and offline reopen testing are still outstanding.
