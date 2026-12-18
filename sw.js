@@ -2,26 +2,26 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-full-image-audit-r44-20261218";
+const CACHE = "oea-course-v4-full-image-audit-r45-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
   "./assets/module-photos/01_bridge-communication.jpg",
-  "./assets/module-photos/02_navigation-watch.jpg",
-  "./assets/module-photos/03_safety-briefing.jpg",
-  "./assets/module-photos/04_deck-inspection.jpg",
-  "./assets/module-photos/05_cargo-operations.jpg",
-  "./assets/module-photos/06_firefighting.jpg",
-  "./assets/module-photos/07_engine-room.jpg",
-  "./assets/module-photos/08_medical-emergency.jpg",
-  "./assets/module-photos/09_offshore-vessel.jpg",
-  "./assets/module-photos/10_radar-ecdis.jpg",
-  "./assets/module-photos/11_deck-securing.jpg",
-  "./assets/module-photos/12_platform-operations.jpg",
   "./assets/module-photos/13_team-leadership.jpg",
+  "./assets/module-photos/12_platform-operations.jpg",
+  "./assets/module-photos/07_engine-room.jpg",
+  "./assets/technical-explanation.jpg",
+  "./assets/module-photos/03_safety-briefing.jpg",
+  "./assets/module-photos/06_firefighting.jpg",
+  "./assets/module-photos/11_deck-securing.jpg",
+  "./assets/dp-operations.jpg",
+  "./assets/module-photos/10_radar-ecdis.jpg",
+  "./assets/module-photos/05_cargo-operations.jpg",
   "./assets/module-photos/14_lifesaving-equipment.jpg",
-  "./assets/module-photos/15_engine-department.jpg",
-  "./assets/module-photos/16_master-interview.jpg"
+  "./assets/module-photos/04_deck-inspection.jpg",
+  "./assets/module-photos/09_offshore-vessel.jpg",
+  "./assets/module-photos/16_master-interview.jpg",
+  "./assets/radio-vhf.jpg",
 ];
 const CORE = [
   // r44: two exact approved lesson illustrations.
@@ -33,7 +33,7 @@ const CORE = [
 
   // r41: approved distinct lesson-level illustrations.
   "./assets/generated_batches/OEA_batch31_25_separadas/daily-vessel-report.png",
-  "./assets/generated_batches/OEA_batch36_25_separadas/transfer-postponement.png",
+  "./assets/generated_batches/transfer-postponement.png",
 
   // r40: three existing approved assets assigned to previously unmapped terms.
   "./assets/generated_batches/wind-gust.png",
