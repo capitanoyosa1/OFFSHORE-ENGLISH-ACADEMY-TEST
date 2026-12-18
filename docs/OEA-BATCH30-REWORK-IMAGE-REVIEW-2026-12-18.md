@@ -36,3 +36,14 @@ The earlier Command Philosophy variations are not selected as final. Keep its or
 - All original batch 30 files remain unchanged.
 - Do not add drafts to `assets/approved_terms/`, the visual map, or service-worker CORE.
 - Leadership Style can proceed to repository ingestion review only after binary upload and re-open verification.
+
+
+## New standalone candidate: Crew Appraisal
+
+A dedicated `CREW APPRAISAL` illustration was generated, not a triptych. It shows a senior officer conducting an appraisal conversation with a crew member and a complete five-criteria board: Safety, Teamwork, Competence, Reliability, and Development. Full heading and all criteria are visible; English-only; merchant-marine shipboard office with ocean view.
+
+Working file: `/mnt/data/a_crisp_clean_brightly_lit_anime_style_illustra.png` (1536 × 1024).
+
+Visual caution: the progress bars are generic visual indicators, not a completed appraisal record or real rating. The illustration must be presented as a teaching example only if integrated.
+
+This remains a candidate, not an approval. It has not been uploaded to the repository, added to `assets/approved_terms/`, visual map, or service-worker CORE. Original `crew-appraisal.png` remains unchanged and `REWORK_PENDING`.
