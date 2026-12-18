@@ -120,3 +120,17 @@ Generar un inventario físico recursivo de `assets/` en el repositorio y cruzarl
 4. los recursos precargados o descargados dinámicamente por el service worker.
 
 Solo después de ese cruce se podrá informar cuántas de las 880 están presentes, integradas, aprobadas, duplicadas, faltantes o pendientes. No se modificaron imágenes, rutas, el curso ni la rama principal en esta auditoría.
+
+
+## Addendum de conciliación posterior — 17 dic 2026
+
+Las cifras de 417 candidatas aprobadas del cuadro histórico son una captura anterior y no deben usarse como total vigente. La conciliación más reciente queda documentada en `docs/OEA-880-IMAGE-COMPLETENESS-AUDIT-2026-12-17.md`.
+
+- El registro maestro de recursos aprobados contiene ahora **611 rutas únicas**; todas existen físicamente en GitHub.
+- **235** de esas rutas están en `assets/approved_terms/`; **376** permanecen en carpetas de tanda como fuentes aprobadas.
+- Se añadieron 13 PNG ya integrados en mapa y service worker que faltaban en el CSV maestro. Su estado runtime sigue pendiente.
+- En el ledger de 194 registros, la conciliación actual es: **149 aprobados visualmente** (143 con ruta registrada + 6 aceptables pero aún sin término único), **13 integrados en código/precache con runtime pendiente** y **32 REWORK_PENDING**. Los 13 son los que se resolvieron desde la antigua cola de 45 reworks; por eso el saldo de rework baja a 32.
+- Los 6 visualmente aceptables sin término exacto no se fuerzan a una asociación. Los HOLD no se convierten en REWORK salvo decisión explícita.
+- El inventario físico actual registra 959 archivos (739 contenidos binarios únicos); no equivale a 880 ilustraciones didácticas únicas.
+
+**La meta 880/880 sigue abierta:** faltan las fuentes originales de tandas 1–12 y el manifiesto histórico disponible contiene 876 IDs, no 880. Tampoco se han completado pruebas reales de navegador/Android/iOS/offline. No se modifica `main` ni se eliminan originales.
