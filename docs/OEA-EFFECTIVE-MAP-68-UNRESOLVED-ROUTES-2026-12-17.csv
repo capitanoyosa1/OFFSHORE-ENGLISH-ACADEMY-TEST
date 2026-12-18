@@ -28,7 +28,7 @@ missing_effective_path,term_keys,same_basename_candidates,disposition
 "assets/terms/deck-work-team.svg","team","","HOLD_NO_EXACT_ASSET"
 "assets/terms/safe-working-condition.svg","safe","","HOLD_NO_EXACT_ASSET"
 "assets/terms/stop-work-authority.svg","stop work","","HOLD_NO_EXACT_ASSET"
-"assets/terms/offshore-platform.svg","platform","assets/offshore-platform.jpg","HOLD_EXACT_SOURCE_EXISTS_NOT_APPROVED"
+"assets/terms/offshore-platform.svg","platform","assets/offshore-platform.jpg","RESOLVED_APPROVED_REGISTERED_SOURCE"
 "assets/terms/vessel-approach.svg","approach","","HOLD_NO_EXACT_ASSET"
 "assets/terms/standby-vessel.svg","standby","","HOLD_NO_EXACT_ASSET"
 "assets/terms/operational-clearance.svg","clearance","","HOLD_NO_EXACT_ASSET"
