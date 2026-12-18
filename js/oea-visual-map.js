@@ -12,7 +12,6 @@
   const TERM_IMAGES = Object.freeze({
     'gust threshold': 'assets/generated_batches/wind-gust.png',
     'pilot card amendment': 'assets/generated_batches/OEA_batch34_25_separadas/pilot-card.png',
-    'deck loading sequence': 'assets/generated_batches/OEA_batch20_25_separadas/deck-cargo-sequence.png',
     'watch handover checklist': 'assets/generated_batches/OEA_batch34_25_separadas/bridge-watch-handover-checklist.png',
     'crew appraisal': 'assets/generated_batches/OEA_batch30_25_separadas/crew-appraisal.png',
     'squat effect': 'assets/approved_terms/squat-effect.png',
