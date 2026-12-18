@@ -11,7 +11,7 @@ Method: visual contact-sheet inspection reconciled against the current master ap
 - 4 existing REWORK targets now have a visually acceptable replacement candidate.
 - 6 concepts already have an approved master asset; their new candidate variants are not needed and must not create duplicate mappings.
 - 3 alternate versions are superseded.
-- No binary has been uploaded by this record. The four replacements remain visually approved but pending binary integration and master-register update.
+- All four selected replacement binaries are now present in `assets/approved_terms/` on the audit branch and have been added to the master approval register. Their Git blob IDs are unique within the 239-file `approved_terms` directory.
 
 ## Four REWORK targets — replacement candidates selected
 
@@ -42,4 +42,4 @@ These candidate files are not additional assets to integrate. Preserve the exist
 - `OEA_BATCH36_REWORK_CANDIDATES_2026-12-18.zip` — 3 candidates.
 
 ## Integration status
-The four APPROVE_REPLACEMENT decisions are not counted as integrated or as course coverage until the exact binary files are placed in the repository, the master approval register is updated, target-term mapping is verified against the active course matrix, and the Service Worker cache is updated. Do not add duplicate routes for the six already-approved concepts. The three superseded alternates remain excluded.
+The four APPROVE_REPLACEMENT assets are now integrated into the repository asset library and master approval register. They are not counted as course coverage: the four concepts are outside the active 640-term course matrix. No `TERM_IMAGES` routes were added, and no Service Worker precache entries were added, because these assets are not currently used by course lessons. If a future course term uses one, verify exact-term fit first, then add its unique route and offline cache entry. Do not add duplicate routes for the six already-approved concepts. The three superseded alternates remain excluded.
