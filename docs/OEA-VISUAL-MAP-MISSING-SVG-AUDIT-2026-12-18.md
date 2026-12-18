@@ -102,3 +102,29 @@ A full Git tree comparison found **75 visual-map entries pointing to absent SVG 
 4. Re-run the complete path audit, browser rendering checks, and offline reopen tests before claiming image coverage.
 
 This is a broken-reference audit, not an approval of any candidate artwork and not a certification of the 880-image target.
+
+
+## Reconciliation update — 2026-12-18
+
+The 42 same-basename candidates were checked against the master approved-asset register. **22** had an explicit `APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION` register row and were routed to their existing PNG files:
+
+- Batch 24: EPIRB battery, SART battery.
+- Batch 27: Could you speak more slowly?; What do you mean by...?
+- Batch 28: How was your watch?; No rush.; I appreciate your help.; Could you do me a favour?; That works for me.; Would you mind...?; Let me get back to you.; As far as I know...; I see what you mean.; Have a safe watch.
+- Batch 30: VHF.
+- Batch 31: ETA, ETD.
+- Batch 35: MAYDAY signal, PAN-PAN signal, SECURITE message.
+- Batch 38: GNSS input, DP console.
+
+These 22 existing approved PNGs are now used by the visual map and added to the service-worker CORE precache. The cache name was advanced to `oea-course-v4-full-image-audit-r12-20261218`.
+
+The other **20** same-basename candidates were deliberately not routed: they have no approved row in the master register and correspond to unresolved/unreviewed source artwork. This includes candidates from batches 26 and 30–34, and selected batch 36 items. Their previous SVG routes remain unresolved until approved replacement derivatives are produced and reviewed.
+
+## Post-repair verification
+
+- Missing visual-map image paths reduced from **75 to 53**.
+- All **22 repaired paths exist** in the Git tree and are in CORE precache.
+- Service-worker image references: **260**, with **zero missing paths**.
+- Conflicting duplicate term keys: **zero**.
+- The remaining 53 broken SVG references consist of 33 with no same-basename candidate plus 20 whose same-basename candidate is not approved.
+- No claim is made that the full 880-image target, browser rendering, or offline reopen behavior has been certified.
