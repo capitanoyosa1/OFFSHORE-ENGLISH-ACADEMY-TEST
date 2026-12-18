@@ -46,3 +46,12 @@ La búsqueda posterior en Biblioteca localizó archivos que no aparecían en la 
 - Tandas 7–12: siguen sin una colección individualizada y autoritativa recuperada. No se inventan filas ni se les asigna cantidad.
 - Los archivos de cuatro collages de la auditoría de 158 PNG son otro paquete de candidatos; no se confunden con las seis fuentes T01–T06.
 - No se cambió el mapa visual, no se agregaron imágenes a CORE y no se aprobaron automáticamente paneles.
+
+## Superseding global reconciliation — 18 Dec 2026
+The early-batch recovery count remains 67 exact-hash-unique source panels across the 27-panel T01–T06 archive plus the separate 20-panel batch01 and 20-panel batch05 archives. These are unreviewed candidates, not 67 approved course images.
+
+The current active course image demand is now verified directly from all 16 course data files: 640 unique vocabulary terms plus 128 lesson images = 768 slots. Of these, 144 term slots have unique approved image routes; 496 term slots and all 128 lesson image slots remain unresolved (624 total).
+
+The 643-image batches 13–38 are a separate candidate archive (488 REWORK, 155 subject-matter checks, zero production integration in their QA ledger). Do not add 643 + 67 + 33 + other ZIP counts as a total image target.
+
+See `docs/OEA-MASTER-IMAGE-RECONCILIATION-2026-12-18.md` for the single reconciled three-audit result and `docs/OEA-COURSE-IMAGE-GAPS-624-2026-12-18.csv` for all remaining course slots.
