@@ -359,7 +359,7 @@ The three PNGs inside the handoff ZIP were reopened individually. Emergency Cont
 
 ## Current course-term reconciliation — 2026-12-18 (r27)
 
-The latest item-level reconciliation covers all 731 unique terms in the 16 current course-data files (640 lesson terms plus 91 glossary terms): **593 approved working routes**, **138 terms without a current approved map key**, **0 broken paths**, and **0 mapped routes using an unapproved/HOLD/REWORK image**. All 593 assigned paths exist and are included in service-worker CORE. The itemized record is `docs/OEA-TERM-IMAGE-RECONCILIATION-2026-12-18.csv` and its summary is `docs/OEA-TERM-IMAGE-RECONCILIATION-2026-12-18.md`.
+The latest item-level reconciliation covers all 731 unique terms in the 16 current course-data files (640 lesson terms plus 91 glossary terms): **602 approved working routes**, **129 terms without a current approved map key**, **0 broken paths**, and **0 mapped routes using an unapproved/HOLD/REWORK image**. All 602 assigned paths exist and are included in service-worker CORE. The itemized record is `docs/OEA-TERM-IMAGE-RECONCILIATION-2026-12-18.csv` and its summary is `docs/OEA-TERM-IMAGE-RECONCILIATION-2026-12-18.md`.
 
 The prior item-level CSV reported 496 approved assignments and 231 missing keys. Source inspection found 184 mapping lines (143 unique normalized keys) misplaced inside the `meaningObserver` callback rather than the `TERM_IMAGES` object, causing JavaScript validation to fail and leaving those mappings inactive. The 143 keys were restored to `TERM_IMAGES`; 83 correspond to current course terms and 60 are legacy aliases. Six ineligible routes were removed: four assets not listed in the approval register and the two reopened REWORK images (`service-due-date.png`, `rest-hour-record.png`). No image binary was deleted or overwritten. The 138 unresolved terms remain the next assignment queue. Static verification only; browser rendering and real offline reopening remain pending.
 
@@ -369,3 +369,8 @@ The prior item-level CSV reported 496 approved assignments and 231 missing keys.
 Sixteen new terms were mapped to unused approved illustrations, and `appraisal record` was reassigned to the unused `performance-evidence.png` asset. The 17 selected files were already present in CORE, so no cache-list expansion was needed. The reconciled course ledger now reports **593 approved mapped terms, 138 without an approved key, 0 broken paths and 0 active unapproved routes**. The 593 mappings use 501 unique image paths (92 repeated uses across 80 groups); the pass did not add repeated paths.
 
 The JavaScript map now passes the workflow's JavaScript validation step. The subsequent GitHub Pages publication step failed; therefore no successful preview deployment is claimed. Browser rendering and offline reopening remain pending.
+
+
+## Second assignment pass r27 — 2026-12-18
+
+Nine additional course terms were mapped to distinct unused approved illustrations: cargo acceptance, transfer authorisation, connection integrity, offshore installation, document revision, emergency communication failure, conning command, watch alarm and hand signal. All nine paths exist, are approved and are included in CORE. The updated course ledger now records **602 approved mapped terms, 129 without an approved key, 0 broken paths and 0 active unapproved routes**. These assignments did not increase image reuse.
