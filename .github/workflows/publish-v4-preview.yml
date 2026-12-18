@@ -60,21 +60,21 @@ jobs:
           html = (root / "index.html").read_text(encoding="utf-8")
 
           def array_body(name, source):
-              match = re.search(r"const\\s+" + re.escape(name) + r"\\s*=\\s*\\[([\\s\\S]*?)\\n\\];", source)
+              match = re.search(r"const\s+" + re.escape(name) + r"\s*=\s*\[([\s\S]*?)\n\];", source)
               if not match:
                   raise SystemExit(f"ERROR: no se encontró {name}")
               return match.group(1)
 
           def quoted_paths(body):
-              return re.findall(r'["\\'](\\./[^"\\']+)["\\']', body)
+              return re.findall(r"""["'](\./[^"']+)["']""", body)
 
           core = quoted_paths(array_body("CORE", sw))
           optional = quoted_paths(array_body("OPTIONAL_SCENES", sw))
           module_images = quoted_paths(array_body("MODULE_IMAGES", sw))
-          photo_match = re.search(r"const\\s+MODULE_PHOTOS\\s*=\\s*\\[([^\\]]+)\\]", html)
+          photo_match = re.search(r"const\s+MODULE_PHOTOS\s*=\s*\[([^\]]+)\]", html)
           if not photo_match:
               raise SystemExit("ERROR: no se encontró MODULE_PHOTOS en index.html")
-          module_photos = ["./" + p for p in re.findall(r'["\\']([^"\\']+)["\\']', photo_match.group(1))]
+          module_photos = ["./" + p for p in re.findall(r"""["']([^"']+)["']""", photo_match.group(1))]
           if len(module_photos) != 16:
               raise SystemExit(f"ERROR: se esperaban 16 fotos de módulos; encontradas {len(module_photos)}")
           if set(module_images) != set(module_photos) or len(module_images) != len(module_photos):
@@ -85,7 +85,7 @@ jobs:
           paths = sorted(set(core + optional + module_images + module_data))
           missing = [p for p in paths if p not in ("./", "./index.html") and not (root / p.removeprefix("./")).is_file()]
           if missing:
-              raise SystemExit("ERROR: rutas offline inexistentes:\\n" + "\\n".join(missing))
+              raise SystemExit("ERROR: rutas offline inexistentes:\n" + "\n".join(missing))
           if "OEA_batch36_25_separadas/transfer-postponement.png" in sw:
               raise SystemExit("ERROR: permanece la ruta incorrecta de transfer-postponement")
           if "assets/generated_batches/transfer-postponement.png" not in sw:
