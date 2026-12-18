@@ -10,6 +10,8 @@
   // Exact vocabulary visuals: original offline diagrams, not generic scene substitutes.
   // Add mappings only when the visual directly teaches the named term.
   const TERM_IMAGES = Object.freeze({
+    'watch handover checklist': 'assets/generated_batches/OEA_batch34_25_separadas/bridge-watch-handover-checklist.png',
+    'crew appraisal': 'assets/generated_batches/OEA_batch30_25_separadas/crew-appraisal.png',
     'squat effect': 'assets/approved_terms/squat-effect.png',
     'service due date': 'assets/approved_terms/service-due-date.png',
     'rest-hour record': 'assets/approved_terms/rest-hour-record.png',
