@@ -267,3 +267,10 @@ The source remains unchanged and `REWORK_PENDING`. The corrected derivative is c
 A second full-size visual pass confirmed the previously recorded REWORK decisions for the remaining candidates in batches 31–34. It specifically confirmed clipped report/checklist/card content, a stray graphic fragment, clipped headings, and visible `SAAVEDRA TIDE` vessel markings on several samples. Batch 36 examples continue to require fictionalized identifiers/contact data and `SAMPLE / NOT FOR OPERATIONAL USE` safeguards. Detailed item-by-item findings are recorded in `docs/OEA-20-UNAPPROVED-CANDIDATES-VISUAL-REVIEW-2026-12-18.md` (commit `5d6417938d08ca007c02c8e6b05c74ef4127aad6`).
 
 No source image was changed or promoted. The corrected crane-slew derivative is still not committed as a repository asset; its status remains pending binary ingestion. Counts remain unchanged: 621 approved, 23 rework, and 1 owner-confirmation hold in the 645-row master register. This work does not certify 880/880 completion or browser/offline runtime behavior.
+
+
+## Corrected derivative prepared — inspection close-out
+
+The batch 26 `inspection-close-out.png` source has a permanent Spanish subtitle, a neighboring-card fragment at the top, and clipped lower close-out content. A new English-only semi-realistic merchant-marine anime derivative was generated and visually checked at full size. It shows the complete heading, all three checklist lines, and a clear CLOSED state. Review record: `docs/OEA-INSPECTION-CLOSE-OUT-REWORK-REVIEW-2026-12-18.md`.
+
+The original remains unchanged and `REWORK_PENDING`. The new derivative remains outside the repository pending binary ingestion and repository-side verification; it has not been promoted, mapped, or cached. Approved/rework/hold totals remain unchanged.
