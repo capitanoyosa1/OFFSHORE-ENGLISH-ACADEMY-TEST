@@ -45,7 +45,6 @@ const CORE = [
   "./assets/Términos/_PENDIENTE_DE_ASIGNAR/generated_batches/OEA_batch30_25_separadas/crew-appraisal.png",
 
   // r35: ensure bridge fallback is precached for first offline lesson render.
-  "./assets/assistant/instructores/bridge-navigation.jpg",
   // r33: resolve the three previously pending vocabulary illustrations.
   "./assets/Términos/Modulo-10/Leccion-03/Vocabulary/squat-effect.png",
   "./assets/Términos/Modulo-13/Leccion-05/Vocabulary/service-due-date.png",
@@ -93,7 +92,6 @@ const CORE = [
   // Newly approved 13-term image batch — included in install precache for offline lessons.
   // Existing approved visual recovered for the exact legacy term route.
   // Legacy offshore platform visual approved for vocabulary association.
-  "./assets/assistant/instructores/offshore-platform.jpg",
   // Additional visual-only approvals from batch 32–34.
   "./assets/Términos/_PENDIENTE_DE_ASIGNAR/generated_batches/OEA_batch32_25_separadas/repeat-instruction.png",
   "./assets/Términos/_PENDIENTE_DE_ASIGNAR/generated_batches/OEA_batch33_25_separadas/rigging-arrangement-drawing.png",
