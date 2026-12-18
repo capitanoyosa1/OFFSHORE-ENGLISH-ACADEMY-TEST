@@ -1822,7 +1822,7 @@
     if (/engine|machinery|generator|pump|compressor|valve|maintenance|lubricat|cooling|fuel|electrical|hydraulic|workshop|pressure transducer/.test(text)) return 'assets/assistant/instructores/06_departamento_de_maquinas.jpg';
     if (/galley|kitchen|cook|catering|food hygiene|food preparation|cold room|provision|meal service/.test(text)) return 'assets/assistant/instructores/07_cocina.jpg';
     if (/deck operation|deck inspection|cargo|loading|discharg|crane|lifting|hose handling|lashing|rigging|worksite|permit to work|safety|fire|emergency|muster|lifeboat|risk|hazard|medical|injury|spill|evacuation|man overboard|platform|offshore|rig|installation|personnel transfer|wellhead|subsea|weather|wind|wave|current|sea state|swell|visibility/.test(text)) return 'assets/assistant/instructores/05_cubierta.jpg';
-    if (/chart table|chartroom|nautical chart|passage plan|chart correction|bearing|route planning|navigation|bridge watch|watchkeeping|\\bwatch\\b|handover|takeover|watch relief|logbook|standing order|standing instruction|conning|wheelhouse|bridge wing|helm|radar|ecdis|compass|gyro|course alteration|vessel position/.test(text)) return 'assets/assistant/instructores/01_mesa_de_cartas.jpg';
+    if (/chart table|chartroom|nautical chart|passage plan|chart correction|bearing|route planning|navigation|bridge watch|watchkeeping|\bwatch\b|handover|takeover|watch relief|logbook|standing order|standing instruction|conning|wheelhouse|bridge wing|helm|radar|ecdis|compass|gyro|course alteration|vessel position/.test(text)) return 'assets/assistant/instructores/01_mesa_de_cartas.jpg';
     return 'assets/assistant/instructores/08_instruccion_general_monitor.jpg';
   }
   function termImage(value) {
