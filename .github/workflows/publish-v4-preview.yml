@@ -97,7 +97,7 @@ jobs:
               raise SystemExit("ERROR: COURSE_TERM_IMAGES no tiene cierre válido")
           term_routes = []
           for line in visual_map[map_start:map_end].splitlines():
-              if "assets/Términos/Modulo-" not in line:
+              if "assets/Términos/" not in line:
                   continue
               term, path = line.strip().rstrip(",").split(":", 1)
               term_routes.append((term.strip().strip('"'), path.strip().strip('"')))
