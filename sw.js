@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-full-image-audit-r38-20261218";
+const CACHE = "oea-course-v4-full-image-audit-r39-20261218";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -24,6 +24,10 @@ const MODULE_IMAGES = [
   "./assets/module-photos/16_master-interview.jpg"
 ];
 const CORE = [
+  // r39: reuse two already-approved visuals assigned to previously unmapped course terms.
+  "./assets/generated_batches/OEA_batch34_25_separadas/bridge-watch-handover-checklist.png",
+  "./assets/generated_batches/OEA_batch30_25_separadas/crew-appraisal.png",
+
   // r35: ensure bridge fallback is precached for first offline lesson render.
   "./assets/bridge-navigation.jpg",
   // r33: resolve the three previously pending vocabulary illustrations.
