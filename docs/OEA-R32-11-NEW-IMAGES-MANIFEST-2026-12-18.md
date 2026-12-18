@@ -4,7 +4,7 @@ Date: 2026-12-18
 Branch: `image-inventory-audit-2026-12-15`  
 Project: OFFSHORE ENGLISH ACADEMY
 
-These 11 images were generated as individual 640×640 JPEG files from a consistent merchant-marine semi-realistic anime contact sheet, then cropped into separate files. They are **new candidates awaiting individual visual approval and binary integration**. They are not yet counted as approved/integrated term assignments in the reconciliation ledger.
+These 11 images were generated as individual 640×640 JPEG files from a consistent merchant-marine semi-realistic anime contact sheet, then cropped into separate files. All 11 were uploaded to the TEST branch, visually reviewed in the contact sheet, and integrated into the visual map, service-worker CORE, and item-level reconciliation ledger.
 
 | Pending term | Image file | Visual association |
 |---|---|---|
@@ -20,12 +20,15 @@ These 11 images were generated as individual 640×640 JPEG files from a consiste
 | portable megaphone | `assets/generated_batches/OEA_batch39_25_separadas/portable-megaphone.jpg` | Crew member using a handheld megaphone on deck. |
 | tensioning lever | `assets/generated_batches/OEA_batch39_25_separadas/tensioning-lever.jpg` | Close-up of a manual cargo-lashing tensioning lever being operated on deck. |
 
-## Integration state
+## Integration state — completed in TEST branch
 
-- 11 separate image files generated and cropped at 640×640.
-- ZIP package prepared for transfer: `OEA-r32-11-new-term-images.zip`.
-- Individual image review is still required before approval.
-- Binary image files have **not** yet been committed to this repository branch; therefore no term-map routes or ledger assignments have been added yet. This avoids creating broken image paths.
-- Once the binary files are added and visually approved, add their exact paths to `js/oea-visual-map.js`, service-worker CORE, and the term-image reconciliation ledger.
+- 11 separate JPG files (640×640) uploaded and verified at the exact paths above.
+- All 11 illustrations visually reviewed as clear, distinct maritime vocabulary associations.
+- 11 routes added to `js/oea-visual-map.js`.
+- 11 image paths added to service-worker CORE; cache version advanced to `oea-course-v4-full-image-audit-r32-20261218`.
+- 11 glossary/lesson rows reconciled in `docs/OEA-TERM-IMAGE-RECONCILIATION-2026-12-18.csv`.
+- Static JavaScript syntax checks passed for the visual map and service worker.
+- Current course ledger: 728/731 terms assigned; 3 remain without map keys and are the separate REWORK terms: `squat effect`, `service due date`, and `rest-hour record`.
+- The master approved-asset register was not located among the accessible branch paths during this pass; its separate row-level update remains to be reconciled. This does not undo the verified binary, map, cache, or course-ledger integration recorded above.
 
 The generated illustrations are learning aids, not technical instructions or evidence of regulatory compliance.
