@@ -138,3 +138,24 @@ Detailed item-by-item findings: `docs/OEA-20-UNAPPROVED-CANDIDATES-VISUAL-REVIEW
 
 The remaining 33 no-same-basename terms were also compared semantically against approved assets. Some related illustrations exist (for example watch relief/rotation for “watch”, personnel/command handover for “handover”, and passenger briefing for “briefing”), but these are narrower or different concepts, not reliable substitutes for the missing exact term illustrations. They remain unmapped pending a specific visual review or new artwork. No generic scene was promoted to an exact term image.
 
+
+
+## Additional six approved phrase routes recovered — 2026-12-18
+
+A follow-up source scan found six more absent SVG references that were not included in the initial 75-item candidate table. All six exact phrase illustrations already had explicit approved rows in the master register and were individually opened for visual confirmation:
+
+- Batch 27: `I didn't catch the last part.`, `That's a good point.`
+- Batch 28: `I'm just heading to the mess.`, `I'll be back shortly.`, `I'll take care of it.`, `I'm not sure I follow.`
+
+The six map entries now point to their exact approved PNGs, and all six PNGs are in service-worker CORE. Cache version advanced to `oea-course-v4-full-image-audit-r13-20261218`.
+
+## Current exact path verification after follow-up
+
+- Visual-map entries checked: **823**.
+- Missing map paths: **53** (the 33 no-same-basename terms plus 20 unapproved same-basename candidates).
+- Service-worker CORE image references: **246**; missing CORE paths: **0**.
+- All six additional approved phrase routes exist and are cached.
+- Exact duplicate map keys: **0**.
+- Missing service-worker image references: **0**.
+
+The six additional routes reduce the actual missing-map total from 59 to 53. This explains the earlier discrepancy between the first report summary and the complete map scan. Browser render and offline reopen tests are still outstanding.
