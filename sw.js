@@ -25,6 +25,8 @@ const MODULE_IMAGES = [
 ];
 const CORE = [
   // Newly approved 13-term image batch — included in install precache for offline lessons.
+  // Existing approved visual recovered for the exact legacy term route.
+  "./assets/generated_batches/OEA_batch31_25_separadas/shore-based-operations-office.png",
   "./assets/approved_terms/navigation-light-configuration.png",
   "./assets/approved_terms/service-due-date.png",
   "./assets/approved_terms/rest-hour-record.png",
