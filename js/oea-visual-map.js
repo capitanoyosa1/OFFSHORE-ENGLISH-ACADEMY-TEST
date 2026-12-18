@@ -60,7 +60,7 @@
     'team': 'assets/terms/deck-work-team.svg',
     'safe': 'assets/terms/safe-working-condition.svg',
     'stop work': 'assets/terms/stop-work-authority.svg',
-    'platform': 'assets/terms/offshore-platform.svg',
+    'platform': 'assets/offshore-platform.jpg',
     'approach': 'assets/terms/vessel-approach.svg',
     'standby': 'assets/terms/standby-vessel.svg',
     'clearance': 'assets/terms/operational-clearance.svg',
