@@ -119,3 +119,14 @@ Candidate file: `/mnt/data/a_clean_crisp_anime_style_maritime_training_illu.png`
 Visual review: the subject is now correctly Emergency Call Sign (not Critical Message Format), the vessel identity is generic, the complete panel is visible, and no real contact details or precise coordinates appear. The panel teaches the required call-sign element but does not invent a specific call-sign value. Suitable to retain as a candidate pending binary ingestion and final repository-side inspection; not yet approved or integrated.
 
 Original batch 36 `emergency-call-sign.png` remains unchanged and `REWORK_PENDING`.
+
+
+## Batch 36 — Emergency Contact List replacement candidate
+
+A standalone `EMERGENCY CONTACT LIST` candidate was generated and reviewed. It shows Coast Guard, Port Control, Offshore Platform, Medical/Medevac, Company DPA, and MRCC categories. Every contact value is replaced by `NOT FOR USE` or `SAMPLE ONLY`; no phone numbers are shown. The lower warning reads `TRAINING EXAMPLE — NOT FOR OPERATIONAL USE`.
+
+Candidate file: `/mnt/data/a_bright_clean_colorful_anime_style_instructiona.png` (1536 × 1024).
+
+The subject is correctly Emergency Contact List, the six categories are readable, and the warning is prominent. This candidate is suitable to proceed to repository-ingestion review only after exact binary upload and re-open verification. It is not approved or integrated yet.
+
+Original batch 36 `emergency-contact-list.png` remains unchanged and `REWORK_PENDING`.
