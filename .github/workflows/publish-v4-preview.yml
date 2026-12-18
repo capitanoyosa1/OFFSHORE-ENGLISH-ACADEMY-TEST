@@ -90,7 +90,7 @@ jobs:
           term_block = re.search(r"const\\s+COURSE_TERM_IMAGES\\s*=\\s*Object\\.freeze\\(\\{([\\s\\S]*?)\\n\\s*\\}\\);", visual_map)
           if not term_block:
               raise SystemExit("ERROR: no se encontró COURSE_TERM_IMAGES")
-          term_routes = re.findall(r''' "([^"]+)"\\s*:\\s*"(assets/Términos/Modulo-\\d+/Leccion-\\d+/Vocabulary/[^"]+)" '''.strip(), term_block.group(1))
+          term_routes = re.findall(r'''"([^"]+)"\s*:\s*"(assets/Términos/Modulo-\d+/Leccion-\d+/Vocabulary/[^"]+)"''', term_block.group(1))
           if len(term_routes) != 640:
               raise SystemExit(f"ERROR: se esperaban 640 rutas de vocabulario; encontradas {len(term_routes)}")
           terms = [term for term, _ in term_routes]
