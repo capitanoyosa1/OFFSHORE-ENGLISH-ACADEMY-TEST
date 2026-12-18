@@ -35,7 +35,6 @@ jobs:
           node --check site/oea-update.js
           node --check site/js/oea-scene-enhancer.js
           node --check site/js/oea-visual-map.js
-          node --check site/js/oea-visual-map.js
           node --check site/sw.js
           node --check site/assessment-engine.js
           for file in site/course-data*.js; do node --check "$file"; done
