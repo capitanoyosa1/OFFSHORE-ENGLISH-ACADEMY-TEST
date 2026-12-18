@@ -158,3 +158,19 @@ Post-change static verification:
 - Cache: `oea-course-v4-full-image-audit-r15-20261218`.
 
 Browser rendering and offline reopen tests are still outstanding.
+
+
+
+## Five additional semantic routes recovered — r16
+
+Five approved, visually checked English-first illustrations were mapped: position report → report; engine readiness status → status; wear-required-PPE → PPE; position cross-check → check; “Let me check I understood” → understand. Two new images were added to CORE; three were already cached.
+
+Post-change static verification:
+- 823 visual-map entries; **39** missing paths remain.
+- The 39 consist of **19** terms without a suitable approved equivalent and **20** unapproved/REWORK candidates.
+- 257 CORE image references; **0** missing CORE paths.
+- **0** missing service-worker image references.
+- **0** duplicate exact map keys.
+- Cache: `oea-course-v4-full-image-audit-r16-20261218`.
+
+Browser rendering and offline reopen tests remain outstanding.
