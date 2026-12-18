@@ -6,9 +6,9 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 1,1,lesson,reporting line,,,,,,,NO_MAP_KEY
 1,2,lesson,outgoing officer,,,,,,,NO_MAP_KEY
 1,2,lesson,relieving officer,,,,,,,NO_MAP_KEY
-1,2,lesson,standing orders,,,,,,,NO_MAP_KEY
+1,2,lesson,standing orders,standing orders,assets/approved_terms/coxswains-standing-order.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/approved_terms/coxswains-standing-order.png,ASSIGNED_APPROVED_CACHED
 1,2,lesson,night order book,,,,,,,NO_MAP_KEY
-1,2,lesson,bridge logbook,,,,,,,NO_MAP_KEY
+1,2,lesson,bridge logbook,bridge logbook,assets/generated_batches/recovered-batches-35-38/36-communication-log.jpg,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/recovered-batches-35-38/36-communication-log.jpg,ASSIGNED_APPROVED_CACHED
 1,3,lesson,operational status,,,,,,,NO_MAP_KEY
 1,3,lesson,outstanding item,,,,,,,NO_MAP_KEY
 1,3,lesson,readiness report,readiness report,assets/approved_terms/engine-readiness-status.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/approved_terms/engine-readiness-status.png,ASSIGNED_APPROVED_CACHED
@@ -34,10 +34,10 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 1,7,lesson,course alteration,,,,,,,NO_MAP_KEY
 1,7,lesson,speed reduction request,,,,,,,NO_MAP_KEY
 1,7,lesson,order execution,,,,,,,NO_MAP_KEY
-1,8,lesson,crew familiarization,,,,,,,NO_MAP_KEY
+1,8,lesson,crew familiarization,crew familiarization,assets/generated_batches/OEA_batch26_25_separadas/equipment-familiarisation.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/OEA_batch26_25_separadas/equipment-familiarisation.png,ASSIGNED_APPROVED_CACHED
 1,8,lesson,rank insignia,,,,,,,NO_MAP_KEY
 1,8,lesson,personnel directory,,,,,,,NO_MAP_KEY
-1,8,lesson,chain of command,,,,,,,NO_MAP_KEY
+1,8,lesson,chain of command,chain of command,assets/generated_batches/recovered-batches-35-38/36-communications-hierarchy.jpg,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/recovered-batches-35-38/36-communications-hierarchy.jpg,ASSIGNED_APPROVED_CACHED
 1,8,lesson,sign-on record,,,,,,,NO_MAP_KEY
 1,glossary,glossary,master's standing instruction,,,,,,,NO_MAP_KEY
 1,glossary,glossary,watchkeeping arrangement,,,,,,,NO_MAP_KEY
@@ -49,7 +49,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 1,glossary,glossary,engine-room call,,,,,,,NO_MAP_KEY
 1,glossary,glossary,conning command,,,,,,,NO_MAP_KEY
 1,glossary,glossary,position fixing interval,position fixing interval,assets/generated_batches/OEA_batch33_25_separadas/position-fixing-method.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/OEA_batch33_25_separadas/position-fixing-method.png,ASSIGNED_APPROVED_CACHED
-1,glossary,glossary,course monitoring,,,,,,,NO_MAP_KEY
+1,glossary,glossary,course monitoring,course monitoring,assets/generated_batches/OEA_batch34_25_separadas/route-validation.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/OEA_batch34_25_separadas/route-validation.png,ASSIGNED_APPROVED_CACHED
 1,glossary,glossary,watch alarm,,,,,,,NO_MAP_KEY
 1,glossary,glossary,bridge-to-bridge communication,,,,,,,NO_MAP_KEY
 1,glossary,glossary,manoeuvring status,,,,,,,NO_MAP_KEY
@@ -140,7 +140,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 3,6,lesson,current direction,,,,,,,NO_MAP_KEY
 3,6,lesson,visibility restriction,visibility restriction,assets/generated_batches/OEA_batch19_25_separadas/visibility-range.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/OEA_batch19_25_separadas/visibility-range.png,ASSIGNED_APPROVED_CACHED
 3,6,lesson,weather observation,,,,,,,NO_MAP_KEY
-3,7,lesson,holding position,,,,,,,NO_MAP_KEY
+3,7,lesson,holding position,holding position,assets/generated_batches/OEA_batch18_25_separadas/position-keeping-capability.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/OEA_batch18_25_separadas/position-keeping-capability.png,ASSIGNED_APPROVED_CACHED
 3,7,lesson,approach suspension,,,,,,,NO_MAP_KEY
 3,7,lesson,stand-off distance,,,,,,,NO_MAP_KEY
 3,7,lesson,manoeuvring clearance,,,,,,,NO_MAP_KEY
@@ -158,7 +158,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 3,glossary,glossary,hose handling team,,,,,,,NO_MAP_KEY
 3,glossary,glossary,cargo securing arrangement,cargo securing arrangement,assets/approved_terms/deck-cargo-securing-inspection.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/approved_terms/deck-cargo-securing-inspection.png,ASSIGNED_APPROVED_CACHED
 3,glossary,glossary,deck loading plan,,,,,,,NO_MAP_KEY
-3,glossary,glossary,transfer communications,,,,,,,NO_MAP_KEY
+3,glossary,glossary,transfer communications,transfer communications,assets/approved_terms/transfer-communication-channel.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/approved_terms/transfer-communication-channel.png,ASSIGNED_APPROVED_CACHED
 3,glossary,glossary,weather assessment,,,,,,,NO_MAP_KEY
 3,glossary,glossary,approach abort criteria,,,,,,,NO_MAP_KEY
 3,glossary,glossary,connection integrity,,,,,,,NO_MAP_KEY
@@ -178,7 +178,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 4,3,lesson,drive shaft,,,,,,,NO_MAP_KEY
 4,3,lesson,pump casing,,,,,,,NO_MAP_KEY
 4,3,lesson,test bench,,,,,,,NO_MAP_KEY
-4,3,lesson,calibration certificate,,,,,,,NO_MAP_KEY
+4,3,lesson,calibration certificate,calibration certificate,assets/approved_terms/equipment-certificate.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/approved_terms/equipment-certificate.png,ASSIGNED_APPROVED_CACHED
 4,3,lesson,pressure test,pressure test,assets/generated_batches/OEA_batch24_25_separadas/hydrostatic-test.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/OEA_batch24_25_separadas/hydrostatic-test.png,ASSIGNED_APPROVED_CACHED
 4,4,lesson,isolation tag,,,,,,,NO_MAP_KEY
 4,4,lesson,lockout device,,,,,,,NO_MAP_KEY
@@ -193,7 +193,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 4,6,lesson,repair scope,,,,,,,NO_MAP_KEY
 4,6,lesson,work completion certificate,,,,,,,NO_MAP_KEY
 4,6,lesson,component traceability,,,,,,,NO_MAP_KEY
-4,6,lesson,post-repair inspection,,,,,,,NO_MAP_KEY
+4,6,lesson,post-repair inspection,post-repair inspection,assets/generated_batches/OEA_batch26_25_separadas/preventive-inspection.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/OEA_batch26_25_separadas/preventive-inspection.png,ASSIGNED_APPROVED_CACHED
 4,6,lesson,return-to-service approval,,,,,,,NO_MAP_KEY
 4,7,lesson,pressure decay test,,,,,,,NO_MAP_KEY
 4,7,lesson,actuator stroke test,,,,,,,NO_MAP_KEY
@@ -206,11 +206,11 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 4,8,lesson,manifold block,,,,,,,NO_MAP_KEY
 4,8,lesson,burst-protection sleeve,,,,,,,NO_MAP_KEY
 4,glossary,glossary,hydraulic schematic,,,,,,,NO_MAP_KEY
-4,glossary,glossary,working pressure range,,,,,,,NO_MAP_KEY
+4,glossary,glossary,working pressure range,working pressure range,assets/generated_batches/OEA_batch21_25_separadas/cargo-hose-pressure-rating.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/OEA_batch21_25_separadas/cargo-hose-pressure-rating.png,ASSIGNED_APPROVED_CACHED
 4,glossary,glossary,component identification plate,,,,,,,NO_MAP_KEY
 4,glossary,glossary,contamination control,,,,,,,NO_MAP_KEY
 4,glossary,glossary,hose assembly certificate,,,,,,,NO_MAP_KEY
-4,glossary,glossary,flushing procedure,,,,,,,NO_MAP_KEY
+4,glossary,glossary,flushing procedure,flushing procedure,assets/approved_terms/hose-drain-procedure.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/approved_terms/hose-drain-procedure.png,ASSIGNED_APPROVED_CACHED
 4,glossary,glossary,mechanical alignment,,,,,,,NO_MAP_KEY
 4,glossary,glossary,seal contact surface,,,,,,,NO_MAP_KEY
 4,glossary,glossary,hydraulic reservoir,,,,,,,NO_MAP_KEY
@@ -219,7 +219,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 4,glossary,glossary,component serial number,,,,,,,NO_MAP_KEY
 4,glossary,glossary,preventive maintenance interval,,,,,,,NO_MAP_KEY
 4,glossary,glossary,manufacturer's service bulletin,manufacturer's service bulletin,assets/generated_batches/OEA_batch26_25_separadas/manufacturers-maintenance-instruction.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/OEA_batch26_25_separadas/manufacturers-maintenance-instruction.png,ASSIGNED_APPROVED_CACHED
-4,glossary,glossary,commissioning record,,,,,,,NO_MAP_KEY
+4,glossary,glossary,commissioning record,commissioning record,assets/generated_batches/OEA_batch18_25_separadas/dp-annual-trials.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/OEA_batch18_25_separadas/dp-annual-trials.png,ASSIGNED_APPROVED_CACHED
 5,1,lesson,purchase order,,,,,,,NO_MAP_KEY
 5,1,lesson,material requisition,,,,,,,NO_MAP_KEY
 5,1,lesson,delivery note,,,,,,,NO_MAP_KEY
@@ -234,7 +234,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 5,3,lesson,dispatch advice,,,,,,,NO_MAP_KEY
 5,3,lesson,consignment note,,,,,,,NO_MAP_KEY
 5,3,lesson,goods received note (GRN),,,,,,,NO_MAP_KEY
-5,3,lesson,delivery schedule,,,,,,,NO_MAP_KEY
+5,3,lesson,delivery schedule,delivery schedule,assets/generated_batches/OEA_batch31_25_separadas/maintenance-delivery-schedule.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/OEA_batch31_25_separadas/maintenance-delivery-schedule.png,ASSIGNED_APPROVED_CACHED
 5,4,lesson,service quotation,,,,,,,NO_MAP_KEY
 5,4,lesson,technical specification,,,,,,,NO_MAP_KEY
 5,4,lesson,budget approval,,,,,,,NO_MAP_KEY
@@ -249,7 +249,7 @@ module,lesson,kind,term,map_key,image_path,path_exists,register_status,service_w
 5,6,lesson,action owner,action owner,assets/generated_batches/OEA_batch25_25_separadas/corrective-action-owner.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/OEA_batch25_25_separadas/corrective-action-owner.png,ASSIGNED_APPROVED_CACHED
 5,6,lesson,minutes of meeting,minutes of meeting,assets/generated_batches/OEA_batch25_25_separadas/safety-committee-minutes.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/OEA_batch25_25_separadas/safety-committee-minutes.png,ASSIGNED_APPROVED_CACHED
 5,6,lesson,decision log,decision log,assets/generated_batches/OEA_batch36_25_separadas/decision-log-entry.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/OEA_batch36_25_separadas/decision-log-entry.png,ASSIGNED_APPROVED_CACHED
-5,6,lesson,follow-up deadline,,,,,,,NO_MAP_KEY
+5,6,lesson,follow-up deadline,follow-up deadline,assets/generated_batches/OEA_batch31_25_separadas/supplier-follow-up.png,true,APPROVED_VISUAL_FOR_DIDACTIC_INTEGRATION,true,assets/generated_batches/OEA_batch31_25_separadas/supplier-follow-up.png,ASSIGNED_APPROVED_CACHED
 5,7,lesson,formal salutation,,,,,,,NO_MAP_KEY
 5,7,lesson,email subject line,,,,,,,NO_MAP_KEY
 5,7,lesson,carbon copy recipient,,,,,,,NO_MAP_KEY
