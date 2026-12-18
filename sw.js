@@ -978,11 +978,7 @@ const CORE = [
   // They are intentionally cached on first successful online request by the fetch handler below,
   // rather than bulk-precached, to avoid a large all-or-nothing PWA install.
 const OPTIONAL_SCENES = [
-  "./assets/assistant/instructores/bridge-navigation.jpg", "./assets/assistant/instructores/radio-vhf.jpg",
-  "./assets/assistant/instructores/engine-room.jpg", "./assets/assistant/instructores/dp-operations.jpg",
-  "./assets/assistant/instructores/deck-cargo.jpg", "./assets/assistant/instructores/safety-emergency.jpg",
-  "./assets/assistant/instructores/offshore-platform.jpg", "./assets/assistant/instructores/listening-questions.jpg",
-  "./assets/assistant/instructores/technical-explanation.jpg", "./assets/assistant/felicitaciones/encouragement.jpg"
+  "./assets/assistant/felicitaciones/encouragement.jpg"
 ];
 self.addEventListener("install", event => {
   event.waitUntil((async () => {
