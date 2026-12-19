@@ -102,3 +102,26 @@ Se abrieron e inspeccionaron los archivos de imagen del repositorio, no solo sus
 - No se modificaron asignaciones del curso ni se borraron archivos. No se ha probado aún el evento Listen en navegador. Esta muestra no representa una aprobación global de los 880 términos.
 
 **Criterio de aprobación:** correspondencia visual explícita, estilo profesional de marina mercante/offshore, encuadre completo, legibilidad y calidad suficiente, ausencia de duplicación indebida y trazabilidad de fecha/lote. Una ruta existente o un nombre de archivo coincidente no basta.
+
+
+## Continuación de inspección visual — Módulo 1, lecciones 3 a 8 (19-12-2026)
+
+Se inspeccionaron visualmente los archivos de imagen que actualmente aparecen en los registros de estas lecciones. También se consultó el historial de Git de tres archivos de la muestra (lecciones 3, 4 y 5): sus primeras incorporaciones visibles en la rama corresponden al 18-12-2026. Esa fecha reciente de commit no elimina la necesidad de evaluar si el diseño se ve actual ni demuestra por sí sola la fecha de creación original.
+
+### Hallazgos
+- **L3 — defect notification / `defect-notification.png`:** muestra un formulario “Deficiency Notice” con aviso de daño en pasamanos. La idea se relaciona con notificación de deficiencia, pero el texto principal usa “Deficiency Notice”, no “Defect Notification”. Además, el diseño lleva marco de ficha numerada y rótulos bilingües tipo lámina didáctica que no cumplen el estándar visual moderno requerido. **No aprobar por ahora.**
+- **L4 — standby position / `standby-position.png`:** la imagen dice “Transfer Station Keeping” y “DP Position Keeping”. No representa inequívocamente la instrucción o ubicación de “standby position”; confunde el término con station keeping. **No aprobar.** También utiliza el marco gráfico numerado antiguo.
+- **L5 — steering gear alarm / `steering-gear-alarm.png`:** pantalla moderna de alarma que muestra “STEERING GEAR ALARM” y un ángulo de timón. La correspondencia semántica es directa y el diseño es más actual que las fichas ilustradas anteriores. **Candidata fuerte**, pero falta comprobar su procedencia/lote y probarla en la interfaz antes de aprobarla.
+- **L6 — defective repeater / `defective-repeater.png`:** la imagen muestra un aviso genérico “Equipment Fault”, no un repetidor defectuoso. **No aprobar**; además, vuelve a usar la plantilla antigua con número y banda superior.
+- **L7 — read-back / `read-back.png`:** muestra a un oficial comunicándose con otro en el puente, con gesto de confirmación. La escena representa razonablemente la repetición/confirmación de una orden, sin texto superpuesto y con estilo anime semirrealista profesional. **Candidata fuerte**, pendiente de prueba funcional y trazabilidad de origen/lote.
+- **L8 — personnel directory / `personnel-directory.png`:** muestra a una tripulante consultando un directorio de personal. Correspondencia visual adecuada; texto pequeño no legible, pero no es esencial para identificar el concepto. **Candidata**, pendiente de comprobar que la escena corresponda al contexto de directorio de tripulación y no de personal de oficina genérico.
+- **L8 — sign-on record / `sign-on-record.png`:** muestra una hoja titulada “CREW LIST”, con nombre, rango, fecha de incorporación y firma. Es compatible con un registro de incorporación/embarque, aunque el título visible es “Crew List”. **Candidata**, pendiente de validar la definición pedagógica exacta y el lote.
+
+### Resultado acumulado de esta continuación
+- Se inspeccionaron 7 archivos de las lecciones 3–8.
+- Candidatas con correspondencia visual prometedora: steering gear alarm, read-back, personnel directory y sign-on record (4; ninguna aprobada todavía).
+- No aprobadas: defect notification, standby position y defective repeater (3).
+- Los diseños con cabecera numerada, bandas azules, traducciones incrustadas y composición de tarjeta repetida se consideran visualmente anticuados para el estándar solicitado, aunque su commit sea reciente. No se aceptan por el mero hecho de haber sido incorporados a Git en diciembre de 2026.
+- No se modificaron asignaciones, no se borraron imágenes y no se ejecutó todavía una prueba de Listen en navegador.
+
+**Regla reforzada:** fecha reciente de incorporación al repositorio y apariencia moderna son dos controles distintos. Para aprobar una imagen deben cumplirse ambos, además de la correspondencia semántica y la calidad técnica. Si no se puede demostrar su lote/antigüedad original, queda pendiente.
