@@ -37,3 +37,14 @@ Hallazgos adicionales:
 - No se hicieron cambios automáticos a las asignaciones de imágenes porque el cotejo textual no demuestra que una imagen sea semánticamente correcta.
 
 **Alcance pendiente:** completar el cotejo de los módulos 7 a 16, verificar en el árbol la existencia de todas las rutas de imagen, detectar reutilización/duplicados y realizar la inspección visual de cada ilustración antes de modificar asignaciones.
+
+
+## Ampliación de auditoría: módulos 7 a 10 (19-12-2026)
+
+Se revisaron los 32 registros de lecciones de los módulos 7, 8, 9 y 10 y se cotejaron sus términos con los arreglos de vocabulario de cada lección en los archivos de curso. Los términos observados coinciden con los listados de `course-data7.js` a `course-data10.js`, cinco por lección y en el mismo orden.
+
+- Módulos 7 y 8: los registros contienen rutas para 79 imágenes en total. No se detectaron rutas ausentes en la revisión de existencia del árbol del repositorio. Los estados se distribuyen entre asignaciones y candidatos; el estado `CANDIDATE_FILENAME` no equivale a aprobación visual.
+- Módulos 9 y 10: los registros también contienen rutas de imagen en las 32 lecciones, con combinación de `ASSIGNED_MAP` y `CANDIDATE_FILENAME`. Hay términos cuyo nombre técnico exige especial atención visual (por ejemplo, referencias DP, límites de CPA/TCPA y conceptos de navegación); no se puede aprobar solo por coincidencia del nombre del archivo.
+- En el módulo 10, “apparent wind” continúa sin ruta y marcado `HOLD_AMBIGUOUS`.
+
+**Alcance acumulado:** cotejo textual realizado hasta el módulo 10 (80 de 128 registros de lección). Aún faltan los módulos 11 a 16. La existencia de una ruta no certifica que la ilustración sea correcta, única, legible o conforme al estilo merchant marine/offshore; esa inspección visual permanece pendiente.
