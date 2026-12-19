@@ -76,3 +76,29 @@ Se revisaron los 32 registros de lecciones que faltaban para completar la compro
 Con las comprobaciones documentadas anteriormente para los módulos 7–8 y 11–16, todas las rutas no vacías que se han comprobado en esos grupos existen en el árbol GitHub. La conclusión de este control es únicamente que no se detectaron rutas rotas en los conjuntos comprobados; no certifica el contenido visual ni descarta imágenes repetidas entre archivos distintos.
 
 **Estado global:** cotejo textual de 128 registros completado; control de existencia de rutas completado para los módulos 5–16 en esta ampliación y para módulos 7–8 y 11–16 según comprobaciones previas. La auditoría visual, el análisis integral de duplicados y la verificación del comportamiento de despliegue en la aplicación siguen pendientes.
+
+
+## Primera inspección visual real — Módulo 1, lecciones 1 y 2 (19-12-2026)
+
+Se abrieron e inspeccionaron los archivos de imagen del repositorio, no solo sus nombres. Hallazgos confirmados:
+
+### Lección 1
+- `department-assignment.png`: la ilustración muestra a un tripulante frente a un tablero con los departamentos Deck, Engine y Catering. La semántica corresponde a “department assignment”. Tiene estilo ilustrado/anime y texto inglés legible. **Candidato visualmente válido**, pendiente de verificar fecha/lote frente a cualquier sustituto y de probar el despliegue en la app.
+- `reporting-line.png`: el contenido representa una jerarquía de mando (Master, Chief Officer, 2nd Officer y DP Operator). Corresponde a “reporting line” en contexto marítimo. **Candidato visualmente válido**, pendiente de prueba funcional y trazabilidad de lote.
+- `vessel-call-sign.png`: muestra una radio/consola con “CALL SIGN” y un identificador alfanumérico. **Correspondencia semántica válida** para “vessel call sign”; pendiente de prueba funcional y trazabilidad de lote.
+- `crew-complement.jpg`: muestra cinco personas de diferentes funciones/uniformes bajo el rótulo “Crew Complement”. El concepto general es compatible, pero mezcla perfiles de cubierta, ingeniería y catering; requiere revisión del término exacto que enseña el curso y de la coherencia visual merchant marine antes de aprobarse. Se mantiene sin aprobación.
+
+### Lección 2
+- `bridge-logbook.png`: muestra un “Communication log”, no un bridge logbook identificable como diario/cuaderno de navegación del puente. **No aprobar para “bridge logbook”** con la evidencia actual.
+- `night-order-book.png`: tiene exactamente el mismo contenido binario que `bridge-logbook.png` (mismo SHA de Git: `6f823ba761ac2e43fae7a1a283f2b282c5c4d1d7`). Por tanto, ambas asignaciones no pueden considerarse imágenes distintas. **No aprobar para “night order book”**.
+- `outgoing-officer.png`: ilustra “Watch Rotation / Watch Handover”, no identifica claramente al outgoing officer. **No aprobar todavía** para el término exacto.
+- `relieving-officer.png`: ilustra “Watch relief” y el relevo entre oficiales en el puente. Es conceptualmente cercano a “relieving officer”, pero el texto se refiere al proceso de relevo, no inequívocamente al oficial. **Mantener como candidato, no aprobado**, hasta verificar el contenido pedagógico exacto.
+
+### Resultado de esta muestra
+- 7 archivos inspeccionados visualmente.
+- 3 correspondencias semánticas válidas como candidatas: department assignment, reporting line y vessel call sign.
+- 2 imágenes no aprobadas por discrepancia/duplicación: bridge logbook y night order book.
+- 2 pendientes de confirmación semántica: crew complement y relieving officer; outgoing officer también queda sin aprobación.
+- No se modificaron asignaciones del curso ni se borraron archivos. No se ha probado aún el evento Listen en navegador. Esta muestra no representa una aprobación global de los 880 términos.
+
+**Criterio de aprobación:** correspondencia visual explícita, estilo profesional de marina mercante/offshore, encuadre completo, legibilidad y calidad suficiente, ausencia de duplicación indebida y trazabilidad de fecha/lote. Una ruta existente o un nombre de archivo coincidente no basta.
