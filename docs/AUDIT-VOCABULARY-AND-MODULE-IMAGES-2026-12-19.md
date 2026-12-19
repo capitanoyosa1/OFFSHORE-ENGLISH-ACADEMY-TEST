@@ -244,3 +244,21 @@ Los registros de M4 L5, L7 y L8 no contienen rutas de imagen. M4 L8 incluye “h
 - Candidatas condicionadas: budget approval y supporting documentation.
 - No aprobadas: shore-base inventory, delivery discrepancy y technical submittal, debido a discrepancia de alcance o incumplimiento del estándar visual moderno.
 - No se cambiaron asignaciones ni se eliminaron archivos. La fecha del commit de incorporación no acredita por sí sola la fecha original de creación. Todas las candidatas siguen pendientes de trazabilidad de lote y prueba funcional en Listen.
+
+
+## Inspección visual completa — Módulo 6, lecciones 1–8 (19-12-2026)
+
+Se abrieron los 40 archivos referenciados en los ocho registros del módulo 6. Los 40 existen y representan en general el concepto nombrado con distintos grados de precisión; sin embargo, todos comparten una plantilla visual repetida: banda superior azul, número grande de ficha, término y traducción española incrustados, y encuadres de lámina didáctica. Esta estética es precisamente la presentación antigua que el usuario pidió retirar. La fecha de incorporación reciente a Git no corrige ese incumplimiento visual.
+
+### Observaciones semánticas destacadas
+- Correspondencia clara: PA system, deck loudspeaker, general emergency alarm, muster list, assembly station, evacuation route, roll-call sheet, station bill, passenger briefing, all-stations call, emergency announcement, abandon-ship signal, lifeboat station, muster point, safety announcement, public-address circuit, alarm panel, announcement script, crew accountability, assembly count, weather warning, restricted deck access, heavy-weather precautions, shelter area, weather-related cancellation, fire boundary, smoke-affected space, man-overboard alert, emergency team leader, emergency escape route, designated assembly point, handrail, restricted passageway, mobility assistance, public-address repetition, announcement log, PA amplifier, PA override switch, muster report y emergency broadcast.
+- No se observó en esta muestra una discrepancia conceptual evidente tan grave como las de módulos anteriores. Aun así, “fire boundary” se representa como una puerta cortafuego, una interpretación plausible pero que debe contrastarse con el uso pedagógico exacto del término.
+- El problema transversal de los 40 archivos es el mismo: diseño de tarjeta numerada repetido, traducción embebida y dependencia de rótulos, que no cumple el estilo moderno requerido. Algunos encuadres también están muy ajustados a la banda superior y pueden verse cortados en miniatura.
+
+### Dictamen de M6
+- 40/40 imágenes abiertas e inspeccionadas.
+- 40/40 no se aprueban para la versión visual moderna actual por incumplimiento de la plantilla/estética solicitada, aunque muchas tengan contenido semántico correcto.
+- No se borran ni sustituyen todavía: antes hay que localizar en los activos existentes del proyecto imágenes más recientes, modernas y semánticamente equivalentes, y verificar que cada sustitución sea posterior a la actual.
+- No se modificaron los registros de asignación ni el código de la aplicación. La prueba de despliegue al tocar Listen sigue pendiente.
+
+**Conclusión:** el estado ASSIGNED_MAP de M6 no equivale a aprobación de calidad. Las 40 asignaciones deben considerarse visualmente rechazadas para la renovación moderna hasta que se encuentre un reemplazo válido más reciente. No se reutilizará una imagen anterior para sustituirlas.
