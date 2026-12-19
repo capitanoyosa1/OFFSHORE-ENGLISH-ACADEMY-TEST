@@ -125,3 +125,26 @@ Se inspeccionaron visualmente los archivos de imagen que actualmente aparecen en
 - No se modificaron asignaciones, no se borraron imágenes y no se ejecutó todavía una prueba de Listen en navegador.
 
 **Regla reforzada:** fecha reciente de incorporación al repositorio y apariencia moderna son dos controles distintos. Para aprobar una imagen deben cumplirse ambos, además de la correspondencia semántica y la calidad técnica. Si no se puede demostrar su lote/antigüedad original, queda pendiente.
+
+
+## Inspección visual — Módulo 2, lecciones 1 a 6 (19-12-2026)
+
+Se abrieron los ocho archivos que tienen ruta en los registros de las lecciones 1–6 y se evaluaron por contenido, correspondencia, estilo y actualidad visual. La mayoría de estos archivos pertenece a una estética anime semirrealista offshore más moderna, pero eso no convierte automáticamente su correspondencia en correcta.
+
+- **L1 — task briefing:** escena de un supervisor explicando una tarea a un grupo de tripulantes en cubierta. Correspondencia clara. **Candidata fuerte**, falta trazabilidad del lote y prueba funcional.
+- **L3 — stop-work authority:** tripulante con mano levantada para detener una operación de izado. Correspondencia clara y contexto offshore. **Candidata fuerte**, pendiente trazabilidad y prueba funcional.
+- **L3 — manual handling:** dos tripulantes levantando una caja con EPP. Correspondencia directa. **Candidata fuerte**, pendiente trazabilidad y prueba funcional.
+- **L4 — worksite handover:** dos trabajadores offshore intercambiando documentación en el área de trabajo. Correspondencia adecuada. **Candidata fuerte**, pendiente trazabilidad y prueba funcional.
+- **L5 — designated work leader:** muestra a un supervisor frente a un grupo, pero la cabecera incrustada dice “DP Console” y el contexto no deja claro que sea un líder designado de trabajo. **No aprobar**: rótulo incorrecto y ambigüedad semántica.
+- **L5 — pre-job briefing:** supervisor presenta una hoja de seguridad a un grupo antes del trabajo. Correspondencia adecuada. **Candidata fuerte**, pendiente trazabilidad y prueba funcional.
+- **L6 — oil-contaminated deck:** muestra claramente una mancha de aceite en cubierta con personal inspeccionándola y conos de seguridad. Correspondencia directa. **Candidata fuerte**, pendiente trazabilidad y prueba funcional.
+- **L6 — deficient lighting:** la imagen dice “Emergency Lighting” y muestra luminarias de emergencia encendidas. No representa iluminación deficiente; es prácticamente el concepto opuesto. **No aprobar**.
+
+### Estado de la muestra
+- 8 archivos inspeccionados visualmente.
+- 6 candidatas fuertes por contenido: task briefing, stop-work authority, manual handling, worksite handover, pre-job briefing y oil-contaminated deck.
+- 2 no aprobadas: designated work leader (rótulo/semántica incorrectos) y deficient lighting (concepto contrario).
+- No se aprobaron formalmente ni se modificaron registros, porque falta acreditar la fecha/lote de origen y comprobar el comportamiento de Listen.
+
+### Control de antigüedad
+Los commits de incorporación observados para parte del inventario de módulos 1–8 datan del 18-12-2026. Esto acredita cuándo se añadió el archivo a esa rama, no necesariamente cuándo se creó la ilustración. Por ello, se mantiene el requisito de verificar manifiesto/lote de origen. Las imágenes con marco numerado, encabezados tipo ficha o traducciones incrustadas no se aceptan como modernas solo por tener un commit reciente.
