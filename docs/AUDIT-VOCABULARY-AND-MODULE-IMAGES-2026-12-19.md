@@ -217,3 +217,30 @@ Los registros de M4 L5, L7 y L8 no contienen rutas de imagen. M4 L8 incluye “h
 - No se modificaron asignaciones ni se borraron activos. No se han comprobado aún fecha/lote original ni comportamiento en Listen.
 
 **Observación de estilo:** el marco de ficha numerada, banda azul superior y texto bilingüe incrustado sigue apareciendo en activos que tienen commit reciente. Se excluyen del estándar moderno por apariencia, no se consideran aceptables solo por la fecha del commit.
+
+
+## Inspección visual — Módulo 5, lecciones 1–8 (19-12-2026)
+
+### Archivos inspeccionados
+- **L4 — budget approval:** muestra a un ejecutivo sellando un documento “APPROVED”. La acción representa una aprobación presupuestaria de forma general, aunque no se ve claramente un presupuesto ni un contexto marítimo. **Candidata condicionada**, no aprobada; revisar si existe alternativa más específica y moderna.
+- **L5 — shore-base inventory:** muestra un inventario de equipos de seguridad (chalecos, extintores, botiquines) con rótulo “Safety Equipment Inventory”. No corresponde al inventario general de la base en tierra. Además, utiliza marco numerado y traducción incrustada. **No aprobar**.
+- **L5 — goods receipt inspection:** muestra a una inspectora revisando una pieza recibida en almacén con lista de comprobación. **Candidata fuerte** por correspondencia; pendiente trazabilidad de lote y prueba Listen.
+- **L5 — transport arrangement:** muestra coordinación de transporte con ruta, calendario, vehículo y buque de suministro. **Candidata fuerte**, pendiente trazabilidad y prueba funcional.
+- **L7 — supporting documentation:** muestra un paquete de documentación de carga (manifest, certificates, reports, approvals). Es un ejemplo específico de documentación de carga, no documentación de soporte genérica. **Candidata condicionada**, requiere verificar el contexto de la lección y buscar alternativa sin plantilla antigua.
+- **L8 — delivery discrepancy:** muestra comparación entre lo pedido y lo entregado con discrepancia señalada. **Correspondencia semántica fuerte**, pero el archivo utiliza marco numerado, rótulo bilingüe y plantilla visual antigua. **No aprobar bajo el estándar visual actual**.
+- **L8 — technical submittal:** muestra un paquete técnico con dibujos, datasheets, certificados y manuales. **Correspondencia semántica fuerte**, pero también presenta la plantilla antigua numerada y texto bilingüe incrustado. **No aprobar bajo el estándar visual actual**.
+
+### Cobertura observada del módulo 5
+- L1–L3: 15 términos, todos sin ruta de imagen.
+- L4: 1 ruta (budget approval), inspeccionada arriba; otros 4 términos sin ruta.
+- L5: 3 rutas inspeccionadas; 2 términos sin ruta.
+- L6: 5 términos sin ruta.
+- L7: 1 ruta inspeccionada; 4 términos sin ruta.
+- L8: 2 rutas inspeccionadas; 3 términos sin ruta.
+
+### Resultado de esta fase
+- 7 archivos inspeccionados visualmente.
+- Candidatas fuertes: goods receipt inspection y transport arrangement.
+- Candidatas condicionadas: budget approval y supporting documentation.
+- No aprobadas: shore-base inventory, delivery discrepancy y technical submittal, debido a discrepancia de alcance o incumplimiento del estándar visual moderno.
+- No se cambiaron asignaciones ni se eliminaron archivos. La fecha del commit de incorporación no acredita por sí sola la fecha original de creación. Todas las candidatas siguen pendientes de trazabilidad de lote y prueba funcional en Listen.
