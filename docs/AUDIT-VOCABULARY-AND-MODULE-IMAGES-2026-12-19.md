@@ -148,3 +148,26 @@ Se abrieron los ocho archivos que tienen ruta en los registros de las lecciones 
 
 ### Control de antigüedad
 Los commits de incorporación observados para parte del inventario de módulos 1–8 datan del 18-12-2026. Esto acredita cuándo se añadió el archivo a esa rama, no necesariamente cuándo se creó la ilustración. Por ello, se mantiene el requisito de verificar manifiesto/lote de origen. Las imágenes con marco numerado, encabezados tipo ficha o traducciones incrustadas no se aceptan como modernas solo por tener un commit reciente.
+
+
+## Continuación visual — Módulo 2, lecciones 7–8 y módulo 3, lecciones 1–4 (19-12-2026)
+
+### Módulo 2, lecciones 7–8
+Los dos registros contienen diez términos y no tienen rutas de imagen asignadas. Por tanto, no hay archivos enlazados que se puedan aprobar visualmente en estas lecciones. Se mantienen los diez términos como pendientes de búsqueda entre los activos existentes del proyecto; no se crearán ni se asignarán imágenes por suposición.
+
+### Módulo 3, lecciones 1–2: cinco archivos inspeccionados
+- **installation manager:** el archivo muestra “Management Responsibility” y una escena de gestión, no identifica a un installation manager. **No aprobar** por discrepancia semántica y cabecera incorrecta.
+- **approach corridor:** vista desde la proa de un buque hacia una instalación offshore, con corredor de aproximación delimitado. **Candidata fuerte** por correspondencia visual y contexto offshore; pendiente de trazabilidad del lote y prueba funcional.
+- **standby area:** buque de suministro esperando cerca de una instalación offshore y una boya. **Candidata fuerte**; pendiente de validar que la zona de espera esté representada de forma inequívoca y de comprobar lote/prueba funcional.
+- **platform radio identifier:** la imagen muestra “Urgency traffic / PAN-PAN” en un equipo GMDSS, no el identificador de radio de una plataforma. **No aprobar**.
+- **manifold connection:** dos tripulantes conectan una línea a un manifold con bridas y tuberías visibles. **Candidata fuerte**; pendiente de trazabilidad y prueba funcional.
+
+### Módulo 3, lecciones 3–4
+Los registros de estas lecciones contienen diez términos y ninguna ruta de imagen. No se ha encontrado una asignación visual que pueda inspeccionarse desde estos registros. Se mantienen como pendientes, sin inferir que una imagen con nombre parecido sea correcta.
+
+### Balance de esta continuación
+- 5 archivos inspeccionados visualmente en M3 L1–L2.
+- 3 candidatas fuertes: approach corridor, standby area y manifold connection.
+- 2 no aprobadas: installation manager y platform radio identifier.
+- 20 términos sin ruta en M2 L7–L8 y M3 L3–L4.
+- No se modificaron asignaciones ni se borraron activos. Ninguna candidata se convierte en aprobada hasta verificar fecha/lote original y funcionamiento en Listen.
