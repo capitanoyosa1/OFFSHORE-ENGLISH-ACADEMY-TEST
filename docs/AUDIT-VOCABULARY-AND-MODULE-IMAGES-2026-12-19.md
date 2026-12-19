@@ -24,3 +24,16 @@ assets/modulos/Modulo-01 … Modulo-16 siguen conteniendo las 16 imágenes anter
 1. Auditar términos, rutas, estado y correspondencia visual de los otros 112 inventarios de lección.
 2. Localizar los archivos originales de las ilustraciones recreadas aprobadas y confirmar cuáles son ilustraciones de portada, no de vocabulario.
 3. Solo entonces sustituir las portadas antiguas, actualizar MODULE_PHOTOS en index.html y MODULE_IMAGES en sw.js, y probar carga online/offline.
+
+
+## Ampliación de auditoría de inventarios de lecciones (19-12-2026)
+
+Se cotejaron los 40 registros de las lecciones de los módulos 1 a 6 con sus respectivos arreglos `lessons[].content.vocabulary[].en` en `course-data1.js` a `course-data6.js`. En los registros inspeccionados de los módulos 3 a 6, los cinco términos por lección coinciden exactamente con el orden del código fuente; no se detectaron términos desplazados ni inventarios con términos antiguos.
+
+Hallazgos adicionales:
+- Módulos 3 y 4: las rutas de imagen no vacías de los registros examinados existen en el árbol GitHub de esta rama. Esto valida existencia de archivo, no correspondencia visual.
+- Módulo 5: los registros contienen 40 filas; la mayoría siguen en `MISSING`. Hay algunas rutas candidatas o asignadas que requieren inspección visual antes de aprobarse.
+- Módulo 6: los 40 términos de lecciones aparecen como `ASSIGNED_MAP` con rutas. No se debe interpretar esto como aprobación visual: todavía hace falta abrir cada archivo y comprobar que la ilustración representa el término, que no está duplicada y que cumple el estilo del proyecto.
+- No se hicieron cambios automáticos a las asignaciones de imágenes porque el cotejo textual no demuestra que una imagen sea semánticamente correcta.
+
+**Alcance pendiente:** completar el cotejo de los módulos 7 a 16, verificar en el árbol la existencia de todas las rutas de imagen, detectar reutilización/duplicados y realizar la inspección visual de cada ilustración antes de modificar asignaciones.
