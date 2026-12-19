@@ -1,16 +1,16 @@
 "term","image_path","status"
-"hydraulic schematic","","MISSING"
-"working pressure range","","MISSING"
-"component identification plate","","MISSING"
-"contamination control","","MISSING"
-"hose assembly certificate","assets/Términos/Modulo-04/Vocabulary-principal/hose-assembly-certificate.png","ASSIGNED_MAP"
-"flushing procedure","","MISSING"
-"mechanical alignment","","MISSING"
-"seal contact surface","","MISSING"
-"hydraulic reservoir","","MISSING"
-"return-line filter","","MISSING"
-"system depressurisation","","MISSING"
-"component serial number","","MISSING"
-"preventive maintenance interval","","MISSING"
-"manufacturer's service bulletin","","MISSING"
-"commissioning record","","MISSING"
+"technician","","MISSING
+"defect","","MISSING
+"fault","","MISSING
+"hydraulic","","MISSING
+"pressure","","MISSING
+"leak","","MISSING
+"spare part","","MISSING
+"repair","","MISSING
+"test","","MISSING
+"isolate","","MISSING
+"valve","","MISSING
+"pump","","MISSING
+"pressure transducer","","MISSING
+"workshop","","MISSING
+"service report","","MISSING
