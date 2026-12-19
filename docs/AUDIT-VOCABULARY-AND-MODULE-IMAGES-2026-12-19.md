@@ -48,3 +48,20 @@ Se revisaron los 32 registros de lecciones de los módulos 7, 8, 9 y 10 y se cot
 - En el módulo 10, “apparent wind” continúa sin ruta y marcado `HOLD_AMBIGUOUS`.
 
 **Alcance acumulado:** cotejo textual realizado hasta el módulo 10 (80 de 128 registros de lección). Aún faltan los módulos 11 a 16. La existencia de una ruta no certifica que la ilustración sea correcta, única, legible o conforme al estilo merchant marine/offshore; esa inspección visual permanece pendiente.
+
+
+## Cierre del cotejo textual de los 128 registros (19-12-2026)
+
+Se completó el cotejo de los módulos 11 a 16 contra `course-data11.js` a `course-data16.js`. Los 48 registros de esas lecciones contienen cinco términos cada uno y coinciden con el vocabulario del código, manteniendo el orden. Con los cotejos anteriores, el control textual cubre los 16 módulos y las 128 lecciones (640 términos).
+
+Comprobaciones de rutas realizadas en esta ampliación:
+- Módulos 11–12: 80 rutas no vacías comprobadas; ninguna apunta a un archivo ausente.
+- Módulos 13–14: 78 rutas no vacías comprobadas; ninguna apunta a un archivo ausente.
+- Módulos 15–16: 77 rutas no vacías comprobadas; ninguna apunta a un archivo ausente.
+
+Estados detectados en los registros 11–16:
+- Módulos 11–12: 16 `ASSIGNED_MAP` y 64 `CANDIDATE_FILENAME`.
+- Módulos 13–14: 31 `ASSIGNED_MAP` y 47 `CANDIDATE_FILENAME`; dos frases de la lección 7 del módulo 14 están `MISSING`.
+- Módulos 15–16: 29 `ASSIGNED_MAP` y 48 `CANDIDATE_FILENAME`; “career progression” y “command endorsement” del módulo 15, y “status update interval” del módulo 16, permanecen `HOLD_AMBIGUOUS`.
+
+**Importante:** este cierre es del cotejo textual, no de la auditoría visual. Los estados `ASSIGNED_MAP` y `CANDIDATE_FILENAME` no certifican que la imagen represente correctamente el término, que sea distinta de las demás, que respete el estilo de marina mercante/offshore o que tenga encuadre y calidad aceptables. También falta una verificación exhaustiva de existencia de rutas para los módulos 5, 6, 9 y 10, y la inspección visual individual de todas las imágenes.
