@@ -171,3 +171,27 @@ Los registros de estas lecciones contienen diez términos y ninguna ruta de imag
 - 2 no aprobadas: installation manager y platform radio identifier.
 - 20 términos sin ruta en M2 L7–L8 y M3 L3–L4.
 - No se modificaron asignaciones ni se borraron activos. Ninguna candidata se convierte en aprobada hasta verificar fecha/lote original y funcionamiento en Listen.
+
+
+## Inspección visual — Módulo 3, lecciones 5–8 y módulo 4, lecciones 1–2 (19-12-2026)
+
+### Módulo 3, lecciones 5–7: cinco archivos inspeccionados
+- **operational delay:** pantalla moderna con “OPERATION DELAYED”, ETA y estado waiting. Correspondencia directa. **Candidata fuerte**, pendiente trazabilidad del lote y prueba Listen.
+- **transfer postponement:** oficial comunica por radio mientras una pizarra indica “Transfer / Postponed”. Correspondencia directa y contexto de puente. **Candidata fuerte**, pendiente trazabilidad y prueba funcional.
+- **wave period:** la imagen lleva el rótulo “Sea State” y muestra olas, sin representar ni medir el periodo entre crestas. **No aprobar** para “wave period”.
+- **weather observation:** oficial registra viento, visibilidad, estado de mar y nubes. **Candidata fuerte**, pendiente trazabilidad y prueba funcional.
+- **stand-off distance:** pantalla de navegación muestra buque, instalación y distancia de 1.5 nm. **Candidata fuerte**, pendiente de verificar que la distancia represente el concepto requerido y de probarla en app.
+
+### Módulo 3, lecciones 7–8 y módulo 4, lección 2
+- M3 L8: los cinco términos no tienen ruta de imagen asignada.
+- M4 L2: los cinco términos no tienen ruta de imagen asignada.
+- M3 L7: el registro solo tiene una ruta (stand-off distance), inspeccionada arriba; los otros cuatro términos carecen de imagen.
+- No se asignan imágenes por semejanza del nombre ni se inventan rutas para los términos faltantes.
+
+### Módulo 4, lección 1: un archivo inspeccionado
+- **hydraulic power pack:** imagen de una unidad hidráulica con motor eléctrico, manómetro, depósito y panel de control; el rótulo coincide con el término. **Candidata semántica fuerte**, pero el estilo de ficha con título incrustado y composición tipo catálogo se ve menos actual que el estándar visual preferido. No aprobar todavía; requiere confirmar lote/origen y comparar con alternativas más recientes y modernas existentes.
+
+### Balance de esta continuación
+- 6 archivos inspeccionados: 4 candidatas fuertes (operational delay, transfer postponement, weather observation, stand-off distance), 1 no aprobada (wave period) y 1 candidata semántica condicionada (hydraulic power pack).
+- 14 términos sin ruta en M3 L7–L8 y M4 L2, más cuatro términos sin ruta en M3 L5–L6; en total 18 términos sin ruta en los registros mencionados.
+- Ninguna imagen se ha aprobado formalmente, asignado o borrado en esta fase. La antigüedad original/lote y la prueba real de Listen siguen siendo condiciones de aprobación.
