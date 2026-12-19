@@ -65,3 +65,14 @@ Estados detectados en los registros 11–16:
 - Módulos 15–16: 29 `ASSIGNED_MAP` y 48 `CANDIDATE_FILENAME`; “career progression” y “command endorsement” del módulo 15, y “status update interval” del módulo 16, permanecen `HOLD_AMBIGUOUS`.
 
 **Importante:** este cierre es del cotejo textual, no de la auditoría visual. Los estados `ASSIGNED_MAP` y `CANDIDATE_FILENAME` no certifican que la imagen represente correctamente el término, que sea distinta de las demás, que respete el estilo de marina mercante/offshore o que tenga encuadre y calidad aceptables. También falta una verificación exhaustiva de existencia de rutas para los módulos 5, 6, 9 y 10, y la inspección visual individual de todas las imágenes.
+
+
+## Verificación final de existencia de rutas: módulos 5, 6, 9 y 10 (19-12-2026)
+
+Se revisaron los 32 registros de lecciones que faltaban para completar la comprobación de existencia de rutas de imagen en los 128 registros. Resultado:
+- Módulos 5–6: 47 rutas no vacías comprobadas; cero archivos ausentes.
+- Módulos 9–10: 79 rutas no vacías comprobadas; cero archivos ausentes.
+
+Con las comprobaciones documentadas anteriormente para los módulos 7–8 y 11–16, todas las rutas no vacías que se han comprobado en esos grupos existen en el árbol GitHub. La conclusión de este control es únicamente que no se detectaron rutas rotas en los conjuntos comprobados; no certifica el contenido visual ni descarta imágenes repetidas entre archivos distintos.
+
+**Estado global:** cotejo textual de 128 registros completado; control de existencia de rutas completado para los módulos 5–16 en esta ampliación y para módulos 7–8 y 11–16 según comprobaciones previas. La auditoría visual, el análisis integral de duplicados y la verificación del comportamiento de despliegue en la aplicación siguen pendientes.
