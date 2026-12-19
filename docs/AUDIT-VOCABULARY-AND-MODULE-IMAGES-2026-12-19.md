@@ -195,3 +195,25 @@ Los registros de estas lecciones contienen diez términos y ninguna ruta de imag
 - 6 archivos inspeccionados: 4 candidatas fuertes (operational delay, transfer postponement, weather observation, stand-off distance), 1 no aprobada (wave period) y 1 candidata semántica condicionada (hydraulic power pack).
 - 14 términos sin ruta en M3 L7–L8 y M4 L2, más cuatro términos sin ruta en M3 L5–L6; en total 18 términos sin ruta en los registros mencionados.
 - Ninguna imagen se ha aprobado formalmente, asignado o borrado en esta fase. La antigüedad original/lote y la prueba real de Listen siguen siendo condiciones de aprobación.
+
+
+## Inspección visual — Módulo 4, lecciones 3–8 (19-12-2026)
+
+### Lecciones 3–6: cinco archivos inspeccionados
+- **test bench:** el archivo muestra un taller marino general (“Marine Workshop”), no un banco de pruebas con equipo bajo ensayo. **No aprobar**.
+- **lockout device:** muestra un dispositivo de aislamiento con candado y etiqueta “Do Not Operate”. La correspondencia con lockout device es clara, pero el marco numerado y el título bilingüe incrustado son del formato de tarjetas antiguas. **No aprobar bajo el estándar visual actual**, aunque el objeto sea correcto.
+- **technician service report:** muestra a dos personas y un documento de proveedor de servicio; el rótulo es “Service Provider Report”, no un informe técnico de servicio del técnico. **No aprobar** por ambigüedad y plantilla antigua.
+- **spare-parts request:** escena de entrega de documentación entre dos personas en una oficina, pero el documento no permite identificar una solicitud de repuestos. **No aprobar** por falta de evidencia visual específica.
+- **return-to-service approval:** dos oficiales revisan una lista de comprobación con marcas de aprobación en un entorno de maquinaria. Correspondencia razonable. **Candidata semántica**, pendiente de lote/origen y prueba funcional; no se aprueba todavía.
+
+### Lecciones 5, 7 y 8
+Los registros de M4 L5, L7 y L8 no contienen rutas de imagen. M4 L8 incluye “hydraulic accumulator” en estado HOLD_AMBIGUOUS. No se asignan imágenes por inferencia; los 15 términos quedan pendientes de localizar activos existentes que representen cada componente o concepto de forma inequívoca.
+
+### Balance de esta continuación
+- 5 archivos inspeccionados.
+- 1 candidata semántica condicionada: return-to-service approval.
+- 4 no aprobadas: test bench, lockout device, technician service report y spare-parts request.
+- 15 términos sin ruta en M4 L5, L7 y L8.
+- No se modificaron asignaciones ni se borraron activos. No se han comprobado aún fecha/lote original ni comportamiento en Listen.
+
+**Observación de estilo:** el marco de ficha numerada, banda azul superior y texto bilingüe incrustado sigue apareciendo en activos que tienen commit reciente. Se excluyen del estándar moderno por apariencia, no se consideran aceptables solo por la fecha del commit.
