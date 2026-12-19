@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v4-term-listen-640-module-vocabulary-routing-r52-m1-vocabulary-images-20261218-image-display-3s-m1-glossary-fix-inline-translation-2s-preload-20261218-corrected-vocabulary-translations-v2-20261218-semantic-term-image-replacements-20261218-revert-unverified-image-alternatives-20261218-inspection-closeout-approved-replacement-20261218-approved-fallback-route-reconciliation-20261218-final-no-exact-fallback-routes-20261218-hold-all-unapproved-rework-routes-20261218-reopen-bilingual-inspection-checklist-20261218";
+const CACHE = "oea-course-v4-term-listen-640-module-vocabulary-routing-r52-m1-vocabulary-images-20261218-image-display-3s-m1-glossary-fix-inline-translation-2s-preload-20261218-corrected-vocabulary-translations-v2-20261218-semantic-term-image-replacements-20261218-revert-unverified-image-alternatives-20261218-inspection-closeout-approved-replacement-20261218-approved-fallback-route-reconciliation-20261218-final-no-exact-fallback-routes-20261218-hold-all-unapproved-rework-routes-20261218-reopen-bilingual-inspection-checklist-20261218-four-replacements-glossary-20261219";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -25,6 +25,8 @@ const MODULE_IMAGES = [
 ];
 const CORE = [
   "./assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-aprobadas/inspection-close-out-corrected.jpg", // approved newer inspection close-out glossary visual
+  "./assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-aprobadas/crane-slew-limit-corrected.jpg", // approved exact Module 8 glossary term
+  "./assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-aprobadas/emergency-contact-list-candidate.png", // approved illustrative Module 16 glossary term
   // Exact-name maritime vocabulary illustrations restored in the December 18 correction.
   "./assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-lotes/OEA_batch34_25_separadas/navigation-light-configuration.png",
   "./assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-lotes/OEA_batch34_25_separadas/echo-sounder-alarm-setting.png",

@@ -419,6 +419,8 @@
     'equipment familiarisation': "assets/Términos/Modulo-02/Vocabulary-principal/tool-control.png",
     'safety critical equipment': "assets/Términos/Modulo-02/Leccion-02/Vocabulary/safety-harness.png",
     "maintenance deferral": "assets/Términos/Modulo-04/Vocabulary-principal/preventive-maintenance-interval.png",
+    "crane slew limit": "assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-aprobadas/crane-slew-limit-corrected.jpg",
+    "emergency contact list": "assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-aprobadas/emergency-contact-list-candidate.png",
     'inspection close-out': "assets/Términos/_ALTERNATIVAS/NO-ASIGNADAS/coleccion-aprobadas/inspection-close-out-corrected.jpg",
     'watch rotation': "assets/Términos/Modulo-01/Leccion-02/Vocabulary/outgoing-officer.png",
     'day room': "assets/Términos/Modulo-14/Leccion-01/Vocabulary/day-room.png",

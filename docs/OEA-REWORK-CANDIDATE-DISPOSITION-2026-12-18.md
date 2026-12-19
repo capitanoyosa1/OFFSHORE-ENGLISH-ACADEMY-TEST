@@ -11,7 +11,7 @@ Method: visual contact-sheet inspection reconciled against the current master ap
 - 4 existing REWORK targets now have a visually acceptable replacement candidate.
 - 6 concepts already have an approved master asset; their new candidate variants are not needed and must not create duplicate mappings.
 - 3 alternate versions are superseded.
-- All four selected replacement binaries are now present in `assets/approved_terms/` on the audit branch and have been added to the master approval register. Their Git blob IDs are unique within the 239-file `approved_terms` directory.
+- Three selected replacement binaries are present on the audit branch under the existing approved alternatives path and are registered in the master approval register: crane slew limit, inspection close-out and emergency contact list. The inspection due list binary is included in the handoff ZIP but is still absent from the branch; it remains pending binary integration.
 
 ## Four REWORK targets — replacement candidates selected
 
@@ -42,4 +42,4 @@ These candidate files are not additional assets to integrate. Preserve the exist
 - `OEA_BATCH36_REWORK_CANDIDATES_2026-12-18.zip` — 3 candidates.
 
 ## Integration status
-The four APPROVE_REPLACEMENT assets are now integrated into the repository asset library and master approval register. They are not counted as course coverage: the four concepts are outside the active 640-term course matrix. No `TERM_IMAGES` routes were added, and no Service Worker precache entries were added, because these assets are not currently used by course lessons. If a future course term uses one, verify exact-term fit first, then add its unique route and offline cache entry. Do not add duplicate routes for the six already-approved concepts. The three superseded alternates remain excluded.
+Three APPROVE_REPLACEMENT binaries are already in the repository at their verified alternatives paths. Exact-term glossary routes were added for `crane slew limit` (Module 8) and `emergency contact list` (Module 16); the existing `inspection close-out` route was retained. Their three exact paths are included in the Service Worker CORE precache. `inspection due list` (Module 13) remains pending because its approved binary is not yet committed; no broken route or cache entry was added. These are module-glossary associations, not additions to the 640 lesson-term coverage count. The emergency contact list is illustrative only, not an operational directory. Do not add duplicate routes for the six already-approved concepts. The three superseded alternates remain excluded.
