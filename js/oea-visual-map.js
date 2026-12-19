@@ -1770,7 +1770,14 @@
     "message priority": "assets/Términos/Modulo-16/Leccion-08/Vocabulary/message-priority.png",
     "read-back error": "assets/Términos/Modulo-16/Leccion-08/Vocabulary/read-back-error.png",
     "correction procedure": "assets/Términos/Modulo-16/Leccion-08/Vocabulary/correction-procedure.png",
-    "bridge emergency checklist": "assets/Términos/Modulo-16/Leccion-08/Vocabulary/bridge-emergency-checklist.jpg"
+    "bridge emergency checklist": "assets/Términos/Modulo-16/Leccion-08/Vocabulary/bridge-emergency-checklist.jpg",
+    "sign-on record": "assets/Términos/Modulo-01/Leccion-08/Vocabulary/sign-on-record.png",
+    "designated work leader": "assets/Términos/Modulo-02/Leccion-05/Vocabulary/designated-work-leader.png",
+    "sound signal interval": "assets/Términos/Modulo-10/Leccion-05/Vocabulary/sound-signal-interval.png",
+    "career progression": "assets/Términos/Modulo-15/Leccion-07/Vocabulary/career-progression.jpg",
+    "command endorsement": "assets/Términos/Modulo-15/Leccion-08/Vocabulary/command-endorsement.png",
+    "appraisal record": "assets/Términos/Modulo-15/Leccion-08/Vocabulary/appraisal-record.png",
+    "urgency message": "assets/Términos/Modulo-16/Leccion-01/Vocabulary/urgency-message.png"
   });
   const NORMALIZED_COURSE_TERM_IMAGES = Object.freeze(Object.fromEntries(
     Object.entries(COURSE_TERM_IMAGES).map(([term, path]) => [normalize(term), path])
