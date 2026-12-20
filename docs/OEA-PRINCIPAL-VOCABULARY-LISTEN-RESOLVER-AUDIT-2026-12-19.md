@@ -35,3 +35,7 @@ The resolver was changed conservatively: module glossary Listen now calls module
 3. Confirm the image is not displayed by default before Listen.
 4. Build and run a full 240-row route/visual audit after candidate dispositions are approved.
 5. Reconcile IMAGE-REGISTER.csv statuses with real assignments and actual test results.
+## Follow-up correction — 2026-12-19
+A second inspection found that the first guard still returned a generic override before checking its module path. This allowed a shared key such as `briefing` to resolve to a lesson asset in another module. The resolver has now been tightened: an explicit override is accepted only when its path begins with the current module's own `Vocabulary-principal/` folder. Otherwise it returns an empty path. This is a conservative safety guard, not proof of full coverage.
+
+The change does not validate the visual content of any image and does not guarantee that every principal glossary term has a usable image. The module glossary is populated from each module's top-level `vocabulary` data; the runtime uses that module index when resolving Listen. A browser-level check is still required to verify actual image display, no default reveal, stable repeated playback, and absence of console/network errors.
