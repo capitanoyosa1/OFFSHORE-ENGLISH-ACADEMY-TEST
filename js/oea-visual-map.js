@@ -1811,8 +1811,11 @@
     const key = normalize(value);
     const folder = 'assets/Términos/Modulo-' + String(moduleIndex).padStart(2, '0') + '/Vocabulary-principal/';
     // Principal-vocabulary assignments must resolve within their own module unless an explicit module override is reviewed.
-    const assigned = MODULE_VOCABULARY_OVERRIDES[key];
-    if (assigned) return assigned;
+    const assigned = MODULE_VOCABULARY_OVERRIDES[key] || '';
+    // An explicit override is still rejected when it points outside this module's
+    // principal-vocabulary folder. Lesson and alternative assets must never leak
+    // into the module glossary through a shared generic term key.
+    if (assigned) return assigned.startsWith(folder) ? assigned : '';
     const path = NORMALIZED_TERM_IMAGES[key] || MODULE_GLOSSARY_OVERRIDES[key] || '';
     if (!path.startsWith(folder)) return '';
     const filename = path.split('/').pop().replace(/\.(png|jpe?g|webp)$/i, '');
