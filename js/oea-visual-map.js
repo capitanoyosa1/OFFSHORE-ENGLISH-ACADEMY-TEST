@@ -1810,7 +1810,7 @@
   function moduleGlossaryImage(moduleIndex, value) {
     const key = normalize(value);
     const folder = 'assets/Términos/Modulo-' + String(moduleIndex).padStart(2, '0') + '/Vocabulary-principal/';
-    // Explicit principal-vocabulary assignments may reuse any approved image in the repository.
+    // Principal-vocabulary assignments must resolve within their own module unless an explicit module override is reviewed.
     const assigned = MODULE_VOCABULARY_OVERRIDES[key];
     if (assigned) return assigned;
     const path = NORMALIZED_TERM_IMAGES[key] || MODULE_GLOSSARY_OVERRIDES[key] || '';
@@ -1869,7 +1869,7 @@
   function activeContext(button, spoken) {
     if (button.closest('.module-term-audio')) {
       const moduleIndex = Number(button.closest('#moduleVocab')?.dataset.moduleIndex || 0);
-      return { kind:'term', term:spoken, src:moduleIndex >= 1 && moduleIndex <= 6 ? moduleGlossaryImage(moduleIndex, spoken) : termImage(spoken) };
+      return { kind:'term', term:spoken, src:moduleGlossaryImage(moduleIndex, spoken) };
     }
     if (button.closest('.term-audio')) return { kind:'term', term:spoken, src:termImage(spoken) };
     const moduleIndex = typeof mi === 'number' ? mi : 0;
