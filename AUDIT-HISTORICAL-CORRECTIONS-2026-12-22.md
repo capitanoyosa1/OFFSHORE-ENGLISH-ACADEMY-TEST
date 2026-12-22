@@ -107,3 +107,31 @@ No se han movido ni reemplazado estos términos en esta tanda. Reasignarlos sin 
 5. volver a verificar 640 términos únicos, 5 por lección y ejemplos naturales.
 
 Por tanto, el Punto 2 permanece abierto. La corrección de objetivos y escenarios está aplicada, pero la alineación semántica de todo el vocabulario aún no está certificada.
+
+
+## Correcciones semánticas adicionales aplicadas
+
+Después de crear la matriz de 640 términos, se realizaron reasignaciones de grupos completos donde el desajuste era claro y la correspondencia podía corregirse sin duplicar entradas:
+- Módulo 7: se sustituyó el vocabulario de “Abandon ship” por cinco términos específicos de abandono y muster; el grupo de inundación se trasladó a “Flooding”.
+- Módulo 8: se intercambiaron los grupos de “Cargo handling” y “Crane operations” para alinear los términos de ángulo/radio de grúa con la lección de grúa y los términos de trincaje con manipulación de carga.
+- Módulo 9: se intercambiaron los grupos de “DP terminology” y “Reference systems”; también los grupos de “DP alarms” y “Loss of position”, para mejorar la correspondencia con los contenidos y diálogos.
+- Módulo 13: se intercambiaron los grupos de “Firefighting equipment” y “LSA inspection” para que los términos EPIRB, SART, motor de bote salvavidas y equipos de rescate queden en la lección de LSA.
+
+### Verificación después de las reasignaciones
+- 640 entradas de vocabulario.
+- 640 términos únicos normalizados.
+- 0 grupos duplicados.
+- 5 términos por cada una de las 128 lecciones.
+- 640 preguntas de quiz, 5 por lección.
+- 0 registros inválidos en las preguntas del quiz.
+- Objetivos, escenarios y lecturas presentes en las 128 lecciones.
+
+Se creó `OEA-P2-VOCABULARY-ALIGNMENT-MATRIX-2026-12-22.csv` con las 640 entradas, sus traducciones, ejemplos y estado de revisión pendiente, para continuar la auditoría término por término.
+
+## Desajustes semánticos que siguen pendientes de revisión
+La matriz no se debe marcar como aprobada todavía. Permanecen candidatos de desalineación que requieren revisión individual y una decisión sin duplicar ni perder vocabulario. Entre ellos:
+- Módulo 10: términos de COLREGs frente a términos de contornos/UKC; y términos de Radar/ECDIS frente a VTS, separación de tráfico y órdenes de timón.
+- Módulo 12: vocabulario de “Disembarkation” centrado en límites meteorológicos, y vocabulario de “Arrival reports” que contiene principalmente equipo de transferencia.
+- Módulo 13: verificar si los términos de “Safety rounds” y “Inspection reports” corresponden exactamente a las tareas y no solo al ámbito general de seguridad.
+
+Estos elementos quedan pendientes de revisión semántica. No se declara completado el Punto 2 ni se certifica el contenido técnico hasta resolverlos y volver a validar el conjunto.
