@@ -157,3 +157,16 @@ Verificación estructural global después de las últimas correcciones:
 - 640 preguntas de quiz; 5 por lección.
 - 0 lecciones con cantidad de quiz distinta de cinco.
 - Se mantiene pendiente la revisión pedagógica y semántica, que no queda demostrada por estos controles estructurales.
+
+
+## Nueva revisión semántica — módulos 11 y 14
+
+Se inspeccionaron títulos, vocabulario y fragmentos de lectura y diálogo de las ocho lecciones de cada módulo.
+
+Hallazgos pendientes:
+- M11 L8 “Operational reports”: el grupo actual (tank vent head, cargo sample bottle, bulk tank valve, hose pressure certificate, cargo segregation plan) describe equipos y control de carga, no informes operacionales. No se reasignó porque no se identificó todavía un grupo alternativo de cinco términos que encaje íntegramente y sin crear un nuevo desbalance.
+- M14 L8 “Speaking naturally”: el grupo actual (leave pass, cabin inspection, laundry token, mess-room duty rota, rest-hour exception report) se concentra en trámites y administración de la vida a bordo, no en recursos lingüísticos para hablar con naturalidad. Se mantiene pendiente hasta definir vocabulario funcional de fluidez y comunicación.
+- M11 L7 “Client communication” sí contiene términos de comunicación e informes al cliente; no se intercambió con L8 porque los grupos no forman una correspondencia equivalente de cinco términos.
+- M14 L3 “Meetings” tiene vocabulario de turnos, descanso y horas extra, relacionado con asuntos que pueden tratarse en reuniones, pero requiere comprobar que los ejemplos y actividades practiquen efectivamente ese uso.
+
+No se declara completada la alineación semántica de estos módulos. La inspección de fragmentos no sustituye una validación didáctica completa de cada ejemplo, diálogo y actividad.
