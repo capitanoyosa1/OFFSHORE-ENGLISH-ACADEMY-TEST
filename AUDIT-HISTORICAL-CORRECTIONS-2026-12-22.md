@@ -221,3 +221,11 @@ Se sustituyó el grupo genérico orientado a entrevistas por cinco términos pro
 Se actualizaron las dos preguntas de quiz basadas en vocabulario para que coincidan con los nuevos términos. Se mantuvieron objetivo, lectura, escenario y diálogo, que ya describían experiencia DP, revisión de ASOG/CAM y respuesta a degradación de estado.
 
 La terminología se ha usado como vocabulario de formación; su aplicación exacta debe contrastarse con la documentación aprobada y la nomenclatura de cada buque/empresa. No se certifica equivalencia normativa universal de ASOG/CAM.
+
+
+## Correcciones adicionales — módulos 11 y 14
+
+- M11 L8 “Operational reports”: se sustituyó vocabulario de componentes y equipos de carga por términos de cierre y reporte de operación: cargo completion report, quantity discrepancy record, transfer completion time, cargo receipt confirmation y outstanding work list. Se actualizaron traducciones, ejemplos y preguntas de vocabulario.
+- M14 L8 “Speaking naturally”: se sustituyó vocabulario administrativo por expresiones funcionales para mantener una conversación natural: to be honest, as far as I know, what I mean is, let me put it another way e I see your point. Se actualizaron traducciones, ejemplos y preguntas de vocabulario.
+
+Estas correcciones mejoran la correspondencia con los títulos; aún falta una revisión didáctica integral de la progresión y de todos los usos en actividades.
