@@ -240,3 +240,16 @@ Estas correcciones mejoran la correspondencia con los títulos; aún falta una r
 - M13 L2 “Firefighting equipment”: incorporado vocabulario específico de extintor portátil, conjunto de manguera, salida de hidrante, boquilla y presión de la red contra incendios.
 
 Se actualizaron traducciones, ejemplos y preguntas de vocabulario asociadas a cada grupo. Estas modificaciones mantienen cinco términos por lección; la verificación global posterior se registra por separado.
+
+
+### Verificación estructural tras la tanda M10–M13
+
+La primera comprobación detectó una colisión de término (“radar range scale”) entre M10 L4 y M10 L5. Se sustituyó en M10 L4 por “radar presentation mode”, con traducción, ejemplo y pregunta de quiz actualizados.
+
+Verificación global repetida sobre los 16 archivos:
+- 128 lecciones.
+- 640 entradas de vocabulario.
+- 640 términos únicos; 0 duplicados.
+- 640 preguntas de quiz; cinco por lección.
+- 0 quizzes con estructura inválida en los controles ejecutados.
+- 0 lecciones con cantidad de vocabulario distinta de cinco.
