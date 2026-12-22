@@ -84,3 +84,26 @@ La nota SMCP permanece idéntica en las 128 lecciones porque es una instrucción
 
 ### Límite de esta validación
 La comprobación demuestra integridad estructural y eliminación de plantillas repetidas identificadas; no certifica por sí sola la exactitud técnica de cada procedimiento, la progresión de dificultad entre los 16 módulos, la naturalidad de cada diálogo ni la calidad pedagógica mediante prueba con alumnos. Esas comprobaciones siguen pendientes dentro del Punto 2.
+
+
+## Nuevo hallazgo del Punto 2 — Correspondencia entre vocabulario y lección
+
+La inspección conjunta de títulos, vocabulario, lectura y diálogo detectó indicios claros de asignación semántica incorrecta de algunos grupos de vocabulario. No basta con que los 640 términos sean únicos: los cinco términos de cada lección deben corresponder al objetivo y a la situación didáctica.
+
+Ejemplos confirmados en el contenido actual:
+- Módulo 7, lección 3 “Abandon ship”: el grupo de vocabulario contiene `bilge alarm`, `watertight door`, `flooding rate` y `damage-control team`, mientras la lectura y el diálogo tratan de abandono del buque y muster.
+- Módulo 7, lección 4 “Flooding”: el grupo contiene `medical evacuation`, `first-aid kit` y `stretcher party`, aunque la lectura y el diálogo tratan de inundación.
+- Módulo 8, lección 2 “Cargo handling”: términos como `boom angle` y `crane radius` corresponden más directamente a operaciones de grúa que al conjunto de manipulación de carga; en la lección 3 “Crane operations” aparecen términos de trincaje como `lashing rod` y `turnbuckle`.
+- Módulo 8, lección 8 “Deck reports”: el vocabulario está formado por componentes de aparejos y elementos de izaje (`wire-rope sling`, `master link`, `bow shackle`, `lifting beam`, `container twistlock`), no por lenguaje de informes de cubierta.
+
+Se han identificado además posibles desajustes en los módulos 9 a 13 que requieren cotejo término por término.
+
+### Decisión de control
+No se han movido ni reemplazado estos términos en esta tanda. Reasignarlos sin revisar los 640 registros podría crear nuevos duplicados, dejar lecciones sin vocabulario o romper la correspondencia entre traducción, ejemplo e imagen. El siguiente bloque correctivo debe:
+1. construir una matriz de los 640 términos con módulo, lección, título, traducción y ejemplo;
+2. clasificar cada término como alineado, dudoso o desalineado con la lectura y el diálogo;
+3. reasignar grupos completos cuando exista correspondencia demostrable;
+4. crear sustitutos técnicos únicos solo cuando sea imprescindible;
+5. volver a verificar 640 términos únicos, 5 por lección y ejemplos naturales.
+
+Por tanto, el Punto 2 permanece abierto. La corrección de objetivos y escenarios está aplicada, pero la alineación semántica de todo el vocabulario aún no está certificada.
