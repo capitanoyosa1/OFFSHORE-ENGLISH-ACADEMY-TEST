@@ -207,3 +207,17 @@ Pendiente:
 - La alineación semántica global no está certificada. Permanecen pendientes discrepancias documentadas en módulos 10, 11, 12, 13, 14 y 15, además de la revisión integral de progresión pedagógica y consistencia entre todas las secciones.
 - M15 L4 “DP experience” aún requiere reemplazar el vocabulario de entrevista por términos DP específicos y únicos, o demostrar su pertinencia con ejemplos y tareas.
 - No se ha ejecutado una prueba funcional de la aplicación ni una validación humana de competencia marítima de cada término.
+
+
+## Corrección de M15 L4 — vocabulario DP específico
+
+Se sustituyó el grupo genérico orientado a entrevistas por cinco términos propios de operaciones DP, con traducciones y ejemplos:
+- ASOG
+- CAM
+- DP FMEA
+- DP capability plot
+- position-reference voting
+
+Se actualizaron las dos preguntas de quiz basadas en vocabulario para que coincidan con los nuevos términos. Se mantuvieron objetivo, lectura, escenario y diálogo, que ya describían experiencia DP, revisión de ASOG/CAM y respuesta a degradación de estado.
+
+La terminología se ha usado como vocabulario de formación; su aplicación exacta debe contrastarse con la documentación aprobada y la nomenclatura de cada buque/empresa. No se certifica equivalencia normativa universal de ASOG/CAM.
