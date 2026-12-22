@@ -229,3 +229,14 @@ La terminología se ha usado como vocabulario de formación; su aplicación exac
 - M14 L8 “Speaking naturally”: se sustituyó vocabulario administrativo por expresiones funcionales para mantener una conversación natural: to be honest, as far as I know, what I mean is, let me put it another way e I see your point. Se actualizaron traducciones, ejemplos y preguntas de vocabulario.
 
 Estas correcciones mejoran la correspondencia con los títulos; aún falta una revisión didáctica integral de la progresión y de todos los usos en actividades.
+
+
+## Correcciones semánticas adicionales — módulos 10, 12 y 13
+
+- M10 L3 “COLREGs”: sustituido el vocabulario de contornos/UKC por risk of collision, stand-on vessel, give-way vessel, safe speed y action to avoid collision.
+- M10 L4 “Radar and ECDIS”: sustituido el grupo de aproximación portuaria por chart scale, sensor alignment, ARPA target vector, ECDIS safety contour y radar range scale. M10 L8 conserva el grupo de VTS, separación de tráfico, velocidad de fairway, embarque de práctico y órdenes de timón, que corresponde mejor a Port approach.
+- M12 L8 “Arrival reports”: incorporado vocabulario de cierre y reporte de llegada: arrival time confirmation, passenger count reconciliation, disembarkation completion report, lost property record y transfer close-out checklist.
+- M13 L1 “Safety rounds”: incorporado vocabulario de obstrucciones, tropiezos, barandillas, housekeeping y lista de ronda.
+- M13 L2 “Firefighting equipment”: incorporado vocabulario específico de extintor portátil, conjunto de manguera, salida de hidrante, boquilla y presión de la red contra incendios.
+
+Se actualizaron traducciones, ejemplos y preguntas de vocabulario asociadas a cada grupo. Estas modificaciones mantienen cinco términos por lección; la verificación global posterior se registra por separado.
