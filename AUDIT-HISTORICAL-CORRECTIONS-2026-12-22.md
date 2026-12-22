@@ -135,3 +135,25 @@ La matriz no se debe marcar como aprobada todavía. Permanecen candidatos de des
 - Módulo 13: verificar si los términos de “Safety rounds” y “Inspection reports” corresponden exactamente a las tareas y no solo al ámbito general de seguridad.
 
 Estos elementos quedan pendientes de revisión semántica. No se declara completado el Punto 2 ni se certifica el contenido técnico hasta resolverlos y volver a validar el conjunto.
+
+
+## Continuación de conciliación semántica — 22-12-2026
+
+Se revisaron los vocabularios y contextos operacionales de los módulos 10, 12 y 13.
+
+Correcciones aplicadas:
+- Módulo 10: intercambio de los cinco términos entre L4 “Radar and ECDIS” y L8 “Port approach”. El grupo que contiene VTS reporting point, traffic separation zone, fairway speed, pilot boarding speed y wheel order queda ahora en Port approach; el grupo de eco-sonda, error giroscópico, desviación de compás y líneas de índice paralelo queda en L4 para revisión contextual adicional. Esta reasignación mejora el encaje de aproximación portuaria, pero L4 aún requiere revisión terminológica fina.
+- Módulo 12: intercambio de los cinco términos entre L3 “Disembarkation” y L6 “Weather limitations”. Los términos de límites meteorológicos quedan ahora en Weather limitations y no en Disembarkation.
+
+Pendientes detectados:
+- M10 L3 “COLREGs” conserva términos de contorno de seguridad, aguas someras, UKC y squat; su ubicación debe revisarse frente a Passage planning y Port approach. No se han reasignado por falta de una correspondencia completa y verificada.
+- M12 L8 “Arrival reports” conserva vocabulario de equipos/puntos de transferencia; se requiere definir un grupo específico de informes y cierre de llegada antes de cambiarlo.
+- M13 L1 “Safety rounds” y L2 “Firefighting equipment” requieren revisión fina para separar vocabulario de rondas generales, equipos contra incendios y equipos de salvamento. M13 L3 “LSA inspection” sí contiene términos de salvamento, pero no se certifica el resto del módulo como alineado.
+- La revisión de alineación semántica de los módulos 10, 12 y 13 no está cerrada; tampoco se declara completo el Punto 2.
+
+Verificación estructural global después de las últimas correcciones:
+- 16 módulos, 128 lecciones.
+- 640 términos, 640 únicos, 0 duplicados.
+- 640 preguntas de quiz; 5 por lección.
+- 0 lecciones con cantidad de quiz distinta de cinco.
+- Se mantiene pendiente la revisión pedagógica y semántica, que no queda demostrada por estos controles estructurales.
