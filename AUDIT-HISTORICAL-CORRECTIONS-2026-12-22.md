@@ -170,3 +170,18 @@ Hallazgos pendientes:
 - M14 L3 “Meetings” tiene vocabulario de turnos, descanso y horas extra, relacionado con asuntos que pueden tratarse en reuniones, pero requiere comprobar que los ejemplos y actividades practiquen efectivamente ese uso.
 
 No se declara completada la alineación semántica de estos módulos. La inspección de fragmentos no sustituye una validación didáctica completa de cada ejemplo, diálogo y actividad.
+
+
+## Nueva revisión semántica — módulos 15 y 16
+
+Se inspeccionaron los ocho títulos, grupos de vocabulario y comienzos de lectura de cada módulo.
+
+Hallazgos que requieren conciliación:
+- M15 L4 “DP experience”: el vocabulario actual (command assessment, competency interview, operational decision, emergency leadership, crew development plan) parece orientado a evaluación/entrevista y no a describir experiencia DP. Se mantiene pendiente; no se intercambió porque no hay un grupo alternativo confirmado.
+- M16 L5 “Conflict management”: la lectura disponible trata del primer reporte después de una lesión, mientras que el vocabulario trata de instrucciones conflictivas, fallos de comunicación y desafío asertivo. Es una discrepancia de contenido entre lectura y objetivo de lección, no solo una cuestión de vocabulario.
+- M16 L6 “Decision communication”: la lectura disponible trata de una disputa de contratista sobre una instrucción de stop-work; el vocabulario es de umbrales y registro de decisiones. Hay relación parcial, pero falta validar diálogo, speaking y writing.
+- M16 L3 “Unexpected problems” y L4 “Rapid reporting” necesitan comprobación cruzada de vocabulario, lectura y actividades: los temas de lectura son problema de maquinaria y aclaración de instrucciones, respectivamente, y no se certifica aún que todo el conjunto didáctico corresponda.
+- M16 L7 “Complex scenarios” presenta un escenario de límite meteorológico de transferencia de personal; se debe comprobar que speaking, writing y evaluación practiquen el mismo escenario.
+- M15 L8 “Mock interview” tiene vocabulario de entrevista y evaluación que sí parece pertinente al título, pero queda pendiente la revisión completa de coherencia y progresión.
+
+No se modificaron estos módulos en esta pasada porque las discrepancias requieren revisar y armonizar varias secciones de cada lección, no solo intercambiar términos.
