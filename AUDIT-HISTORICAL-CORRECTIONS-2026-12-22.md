@@ -51,3 +51,36 @@ Estas comprobaciones son estructurales; no equivalen a una evaluación humana de
 
 ## Continuación pendiente
 Continuar la auditoría histórica con el Punto 2: validar semántica, calidad y progresión de contenidos; después revisar los puntos 3 a 7, contrastando los hallazgos con el código y pruebas reales. No trasladar cambios a producción sin la verificación integral y la revisión correspondiente.
+
+
+## Punto 2 — Contenido, estructura y progresión pedagógica: revisión y corrección adicional
+
+Se inspeccionaron los 128 registros de lección de los 16 archivos de datos de esta rama. La validación inicial encontró que 60 objetivos de aprendizaje repetían una misma fórmula genérica (“identify the situation, exchange essential information, confirm responsibilities and agree on the next action”) y que 23 escenarios repetían tres plantillas genéricas de inspección, operación de cubierta o emergencia. Aunque los títulos cambiaban, el objetivo o el escenario no especificaban suficientemente la competencia de la lección.
+
+### Corrección aplicada
+Se reescribieron objetivos y escenarios para hacerlos específicos en:
+- Módulo 7: 8 lecciones de emergencias marítimas.
+- Módulo 8: 8 lecciones de operaciones de cubierta.
+- Módulo 9: 8 lecciones de DP.
+- Módulo 10: 8 lecciones de navegación y guardia.
+- Módulo 11: 8 lecciones de operaciones PSV/offshore.
+- Módulo 12: 8 lecciones de fast crew boat y transporte de personal.
+- Módulo 13: 8 lecciones de inspecciones y seguridad.
+- Módulo 14: 8 lecciones de conversación a bordo.
+
+Los nuevos objetivos identifican acciones observables propias de cada lección. Los escenarios incluyen situaciones marítimas concretas, decisiones, comunicaciones o comprobaciones relacionadas con el tema.
+
+### Verificación posterior
+- 128/128 lecciones conservan objetivo, escenario, lectura, escritura, respuesta modelo, nota SMCP y tarea de diálogo.
+- 0 objetivos duplicados exactamente.
+- 0 escenarios duplicados exactamente.
+- 0 lecturas duplicadas exactamente.
+- 0 tareas de escritura duplicadas exactamente.
+- 0 respuestas modelo duplicadas exactamente.
+- 0 tareas de diálogo duplicadas exactamente.
+- Ya no aparecen las 60 fórmulas genéricas de objetivos ni las 23 plantillas genéricas de escenarios detectadas en la primera revisión.
+
+La nota SMCP permanece idéntica en las 128 lecciones porque es una instrucción transversal de comunicación marítima (uso de fraseología estándar, repetición de información crítica y procedimientos radiotelefónicos). Se conserva deliberadamente como regla común, no se contabiliza como contenido específico de lección ni se presenta como 128 notas distintas.
+
+### Límite de esta validación
+La comprobación demuestra integridad estructural y eliminación de plantillas repetidas identificadas; no certifica por sí sola la exactitud técnica de cada procedimiento, la progresión de dificultad entre los 16 módulos, la naturalidad de cada diálogo ni la calidad pedagógica mediante prueba con alumnos. Esas comprobaciones siguen pendientes dentro del Punto 2.
