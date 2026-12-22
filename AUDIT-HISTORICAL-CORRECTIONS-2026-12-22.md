@@ -185,3 +185,25 @@ Hallazgos que requieren conciliación:
 - M15 L8 “Mock interview” tiene vocabulario de entrevista y evaluación que sí parece pertinente al título, pero queda pendiente la revisión completa de coherencia y progresión.
 
 No se modificaron estos módulos en esta pasada porque las discrepancias requieren revisar y armonizar varias secciones de cada lección, no solo intercambiar términos.
+
+
+## Correcciones de contenido y vocabulario — Módulo 16
+
+Se realizó una revisión de coherencia entre título, objetivo, escenario, vocabulario, lectura, diálogo, escritura, speaking y evaluación.
+
+Cambios aplicados:
+- M16 L3 “Unexpected problems”: reemplazado el vocabulario genérico de comunicaciones por términos directamente vinculados al escenario de fuga de agua de refrigeración y estado de maquinaria: cooling-water leak, standby pump, machinery isolation, auxiliary engine cooler y equipment status. Se actualizaron traducciones y ejemplos.
+- M16 L4 “Rapid reporting”: reemplazado el vocabulario que se centraba en decisiones e informes genéricos por términos del escenario de instrucción ambigua y aislamiento: unclear instruction, equipment identifier, isolation boundary, verified read-back e instruction correction. Se actualizaron traducciones y ejemplos.
+- M16 L5 “Conflict management”: armonizados objetivo, escenario, frases, diálogo, lectura, comprensión, escritura, speaking, tarea, respuesta modelo, examen de diálogo y preguntas de evaluación. El tema ahora es la gestión de instrucciones contradictorias y el desacuerdo operacional; se eliminó la lectura y evaluación de lesión que no correspondían al título ni al vocabulario.
+- Se mantuvo el enfoque de comunicación cerrada, desafío asertivo, escalamiento y confirmación de la instrucción final.
+
+Verificación estructural posterior a estas correcciones:
+- 16 módulos y 128 lecciones.
+- 640 términos y 640 términos únicos; no se detectaron duplicados.
+- 640 preguntas de quiz; cinco por lección.
+- 0 lecciones con quiz inválido según los controles de cantidad de opciones, índice de respuesta y explicación.
+
+Pendiente:
+- La alineación semántica global no está certificada. Permanecen pendientes discrepancias documentadas en módulos 10, 11, 12, 13, 14 y 15, además de la revisión integral de progresión pedagógica y consistencia entre todas las secciones.
+- M15 L4 “DP experience” aún requiere reemplazar el vocabulario de entrevista por términos DP específicos y únicos, o demostrar su pertinencia con ejemplos y tareas.
+- No se ha ejecutado una prueba funcional de la aplicación ni una validación humana de competencia marítima de cada término.
