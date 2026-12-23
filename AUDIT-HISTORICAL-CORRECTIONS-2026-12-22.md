@@ -363,3 +363,15 @@ Further source cross-check:
 - From the award rules, a learner can earn at most 30 quiz points per lesson (five correct answers × six) plus 20 completion points, for a theoretical maximum of 6,400 points across 128 lessons. This exceeds the 4,200 required to unlock all 21 ranks. It is a theoretical ceiling only.
 
 No arithmetic inconsistency was found in rank thresholds or progress calculations. No runtime UI test was performed. No code changes were made.
+
+## 2026-12-23 — Session checkpoint, restore and restart review (point 6)
+
+Inspected `captureSession`, `saveCurrentCheckpoint`, `restoreCurrentCheckpoint`, `resumeSavedSession`, `restartSessionScope` and the session controls:
+- Checkpoints are keyed by module/lesson and capture fields across the lesson, the active tab, and exam state. Save operations return false and show a failure notice if localStorage writes fail.
+- Pause checks the save result before showing the paused overlay. Continue attempts to reopen an unfinished exam and retries restoration for up to 20 × 100 ms; incomplete restoration leaves the saved checkpoint intact and reports the issue.
+- Restart writes the revised checkpoint store before clearing visible inputs. If storage fails, the function returns without clearing the visible fields. Earned points, ship parts and completed lessons are not intentionally deleted by the restart scopes.
+- Section restart filters saved fields by the active section's field names/IDs. Because this matching is based on names and IDs rather than a stable per-section field identity, it is a potential collision surface if the same name/ID is reused in different sections. The inspected section-test renderer prefixes radio names with its test ID, which reduces collisions for those tests. No concrete cross-section collision was demonstrated in this source-only pass.
+- Checkpoint capture records values and checked state but does not version the snapshot against the lesson's generated form structure. If the UI/data schema changes between save and restore, some fields may fail to match; the code reports partial restoration and keeps the checkpoint.
+- The `beforeunload` save is best-effort; browser shutdown does not provide an absolute persistence guarantee.
+
+Classification: no confirmed data-loss defect found in the inspected control flow; potential field-identity/schema compatibility limitations remain. No browser runtime, reload, offline, quota-failure or interrupted-exam test was performed. No code changes were made.
