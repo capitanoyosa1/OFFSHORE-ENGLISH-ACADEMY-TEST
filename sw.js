@@ -2,7 +2,7 @@
    Cache V4 audit repair: expanded section assessments, listening checks and current course assets.
    Does not access or clear localStorage (progress, points, reviews or translations). */
 
-const CACHE = "oea-course-v5-offline-visual-audit-20261218-image-display-3s";
+const CACHE = "oea-course-v6-offline-cache-deduplicated-20261223";
 
 const MODULES = Array.from({ length: 16 }, (_, i) => "./course-data" + (i + 1) + ".js");
 const MODULE_IMAGES = [
@@ -113,7 +113,8 @@ self.addEventListener("install", event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
     // All scene images used by lessons are required for a complete offline install.
-    await cache.addAll([...CORE, ...OPTIONAL_SCENES]);
+    const requiredResources = [...new Set([...CORE, ...OPTIONAL_SCENES])];
+    await cache.addAll(requiredResources);
     await self.skipWaiting();
   })());
 });
