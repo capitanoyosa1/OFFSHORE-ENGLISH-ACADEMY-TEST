@@ -323,3 +323,9 @@ Cross-checked the current `index.html`, `assessment-engine.js` and the V29 gate 
 - Rank thresholds are arithmetically reachable from the implemented award scheme: up to 30 quiz points per five-question lesson plus 20 completion points gives a theoretical 50 points per lesson, 6,400 across 128 lessons; 21 ranks at 200 points each require 4,200 points. This is a theoretical ceiling, not a prediction of learner performance.
 
 No contradictory source condition was found in this cross-check. No browser test, storage-failure injection, multi-tab test or learner usability test was performed. No code or course data was changed in this pass.
+
+## 2026-12-23 — Cross-tab UI synchronization finding (point 6)
+
+Source inspection confirms that `oea-update.js` registers a `storage` listener only for `oea_done`. It does not respond to `oea_stats` or `oea_ship_parts_v1` changes from another browser tab. Since rank rendering reads points from `stats()` and ship rendering reads the saved parts list, an already-open tab can display stale points/rank/ship-component information after another tab changes those keys, until another UI refresh occurs.
+
+Classification: confirmed cross-tab display synchronization gap; not evidence by itself of lost persisted data. No runtime multi-tab test was performed. No code change was made in this pass because a safe listener needs to coordinate refresh behavior and avoid conflicting writes when simultaneous tabs complete modules. Add this to point 6's remaining runtime/robustness work.
