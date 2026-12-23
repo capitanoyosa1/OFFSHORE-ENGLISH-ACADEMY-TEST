@@ -348,24 +348,32 @@ function restartSessionScope(){
  if(!key){sessionNotice('Open a lesson before restarting an activity.');return;}
  const names={section:'the current section',exam:'the current exam',lesson:'this lesson activity',module:'all saved activities in this module'};
  if(!confirm('Restart '+(names[scope]||'this activity')+'? Unsaved answers will be cleared. Earned points, ship parts and completed lessons will be preserved.'))return;
+ const active=document.querySelector('#lesson .content.active');
  if(scope==='module'){
   COURSE_MODULES[mi].lessons.forEach(l=>delete all[mi+'-'+l.id]);
-  document.querySelectorAll('#lesson input,#lesson textarea,#lesson select').forEach(el=>{if(el.type==='radio'||el.type==='checkbox')el.checked=false;else if('value'in el)el.value='';});
  }else if(scope==='lesson'){
-  delete all[key];document.querySelectorAll('#lesson input,#lesson textarea,#lesson select').forEach(el=>{if(el.type==='radio'||el.type==='checkbox')el.checked=false;else if('value'in el)el.value='';});
+  delete all[key];
+ }else if(scope==='exam'){
+  if(all[key]){delete all[key].examDraft;all[key].examDraftActive=false;all[key].examActive=false;}
+ }else{
+  const snap=all[key]||captureSession();
+  const activeNames=[...document.querySelectorAll('#lesson .content.active [name],#lesson .content.active [id]')].map(el=>el.name||el.id);
+  snap.fields=snap.fields.filter(item=>!activeNames.includes(item.name)&&!activeNames.includes(item.id));
+  if(active?.id==='c-exam'){delete snap.examDraft;snap.examDraftActive=false;snap.examActive=false;}
+  all[key]=snap;
+ }
+ try{localStorage.setItem(OEA_SESSION_KEY,JSON.stringify(all));}
+ catch(_){sessionNotice('Could not restart: saved progress was not changed. Check device storage and try again.');return;}
+ if(scope==='module'||scope==='lesson'){
+  document.querySelectorAll('#lesson input,#lesson textarea,#lesson select').forEach(el=>{if(el.type==='radio'||el.type==='checkbox')el.checked=false;else if('value'in el)el.value='';});
  }else if(scope==='exam'){
   const exam=$('#examContent');if(exam){exam.replaceChildren();delete exam.dataset.oeaExit;}
   if(typeof currentExamData!=='undefined')currentExamData=null;window.currentExamData=null;
   if(typeof examMode!=='undefined')examMode=false;
-  if(all[key]){delete all[key].examDraft;all[key].examDraftActive=false;all[key].examActive=false;}
- }else{
-  const active=document.querySelector('#lesson .content.active');
-  if(active)active.querySelectorAll('input,textarea,select').forEach(el=>{if(el.type==='radio'||el.type==='checkbox')el.checked=false;else if('value'in el)el.value='';});
-  const snap=all[key];if(snap){const activeNames=[...document.querySelectorAll('#lesson .content.active [name],#lesson .content.active [id]')].map(el=>el.name||el.id);snap.fields=snap.fields.filter(item=>!activeNames.includes(item.name)&&!activeNames.includes(item.id));if(active?.id==='c-exam'){delete snap.examDraft;snap.examDraftActive=false;snap.examActive=false;}}
-  all[key]=snap||captureSession();
+  $('#tabs')?.classList.remove('hidden');$('.translation-tools')?.classList.remove('hidden');$('.audio-tools')?.classList.remove('hidden');$('#completionPanel')?.classList.remove('hidden');
+ }else if(active){
+  active.querySelectorAll('input,textarea,select').forEach(el=>{if(el.type==='radio'||el.type==='checkbox')el.checked=false;else if('value'in el)el.value='';});
  }
- try{localStorage.setItem(OEA_SESSION_KEY,JSON.stringify(all));}catch(_){}
- if(scope==='exam'){$('#tabs')?.classList.remove('hidden');$('.translation-tools')?.classList.remove('hidden');$('.audio-tools')?.classList.remove('hidden');$('#completionPanel')?.classList.remove('hidden');}
  sessionNotice('Activity restarted. Your earned achievements remain safe.');
  $('#oeaSessionPanel')?.classList.add('hidden');
 }
