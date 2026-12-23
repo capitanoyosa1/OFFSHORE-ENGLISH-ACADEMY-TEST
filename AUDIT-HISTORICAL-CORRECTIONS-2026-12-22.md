@@ -476,3 +476,13 @@ Se corrigió el riesgo documentado en la tanda anterior. `submitComprehensiveExa
 Se releyó el archivo desde GitHub y se verificó la presencia del guard, la desactivación del botón y el restablecimiento en `finally`. La comprobación de llaves de la función extraída quedó equilibrada. No equivale a ejecución de JavaScript en navegador ni a prueba de doble clic real.
 
 Commit final de código: `52c08364fb2cd01b5f1b8ebfd6abe9282812aa19`. El commit intermedio de edición fue seguido por una corrección inmediata de la secuencia de cierre; el contenido actual de la rama se verificó después de esa corrección.
+
+## Punto 6 — reinicio del examen y limpieza de campos persistidos (23-12-2026)
+
+Se detectó otro defecto en `restartSessionScope()`, opción `exam`: borraba `examDraft` y sus indicadores, pero conservaba en `snap.fields` los campos que tenían `container === 'exam'`. Si posteriormente se reabría un examen, `restoreCurrentCheckpoint()` podía restaurar esos valores antiguos aunque el borrador figurase como reiniciado.
+
+**Corrección aplicada en `oea-update.js`:** al reiniciar el examen, además de eliminar el borrador y desactivar sus flags, se filtran del checkpoint los campos cuyo contenedor sea `exam`. Los demás campos de sesión permanecen intactos.
+
+**Verificación:** archivo releído desde GitHub; se confirmó la eliminación de `examDraft` y el filtro de campos de examen. No se ha realizado una prueba runtime de reiniciar, cerrar y volver a abrir el examen.
+
+Commit de código: `488dbd122af76bbc8bbccf46404d1580746e7cb9`.
