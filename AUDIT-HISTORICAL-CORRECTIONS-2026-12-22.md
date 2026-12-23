@@ -486,3 +486,23 @@ Se detectó otro defecto en `restartSessionScope()`, opción `exam`: borraba `ex
 **Verificación:** archivo releído desde GitHub; se confirmó la eliminación de `examDraft` y el filtro de campos de examen. No se ha realizado una prueba runtime de reiniciar, cerrar y volver a abrir el examen.
 
 Commit de código: `488dbd122af76bbc8bbccf46404d1580746e7cb9`.
+
+## Punto 6 — revisión estática de checkpoints, pausa y reanudación (23-12-2026)
+
+Se revisaron `captureSession()`, `saveCurrentCheckpoint()`, `restoreSessionField()`, `restoreCurrentCheckpoint()`, `resumeSavedSession()`, `restartSessionScope()` y sus manejadores de pausa, entrada, cambio y salida.
+
+**Comportamientos confirmados por lectura:**
+- El checkpoint guarda pestaña activa y valores/estados de inputs, textareas y selects.
+- La pausa solo muestra el estado pausado cuando `saveCurrentCheckpoint(false)` devuelve éxito.
+- La reanudación de examen intenta reconstruir el examen y restaurar el borrador con hasta 20 reintentos separados por 100 ms.
+- Si no logra restaurar todos los campos, conserva el checkpoint y comunica que se puede intentar CONTINUE otra vez.
+- Los cambios de entrada y selección disparan guardado; `beforeunload` también intenta guardar, pero es best-effort y no garantiza escritura ante cierre abrupto del navegador.
+- La restauración prioriza ID; para controles con name usa coincidencia de valor en radios y como alternativa índice dentro de controles con el mismo name.
+
+**Riesgos / límites pendientes:**
+- El fallback por índice puede ser frágil si cambia dinámicamente el orden o la cantidad de controles con el mismo name. No se demostró pérdida concreta; requiere prueba con controles repetidos y regeneración de DOM.
+- El checkpoint no está versionado. Cambios futuros en estructura, IDs, names o pestañas pueden dejar campos sin correspondencia.
+- La persistencia depende de localStorage; no hay garantía de guardado cuando el navegador termina el proceso de forma abrupta.
+- No se han ejecutado pruebas runtime de pausa, recarga, modo offline, cuota agotada, restauración de examen ni cambios de estructura.
+
+No se hizo modificación de código en esta revisión. Punto 6 continúa abierto.
