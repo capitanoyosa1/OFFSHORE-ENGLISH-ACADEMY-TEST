@@ -506,3 +506,19 @@ Se revisaron `captureSession()`, `saveCurrentCheckpoint()`, `restoreSessionField
 - No se han ejecutado pruebas runtime de pausa, recarga, modo offline, cuota agotada, restauración de examen ni cambios de estructura.
 
 No se hizo modificación de código en esta revisión. Punto 6 continúa abierto.
+
+## Punto 6 — progresión de rangos y piezas del barco (23-12-2026)
+
+Se inspeccionaron `rankLevels`, `rankState()`, `updateRank()`, `getParts()`, `setParts()`, `awardParts()`, `updateShip()`, `renderShipQuickView()`, `installModuleLocks()` e `installLessonLock()`.
+
+**Reglas confirmadas por lectura:**
+- Hay 21 rangos y cada rango requiere 200 puntos; el umbral total teórico es 4.200 puntos.
+- El rango se calcula a partir de `oea_stats.points`; los puntos no dependen del número de piezas del barco.
+- Se conceden hasta 16 piezas, una por módulo, cuando las ocho lecciones de ese módulo figuran completadas.
+- La concesión se puede reintentar al volver a ejecutar `awardParts()` si la escritura de piezas falla.
+- El desbloqueo de módulos/lecciones se basa en `oea_done`; los rangos y piezas son recompensas separadas.
+- La vista rápida calcula lecciones y módulos completados directamente desde `oea_done`, pero muestra las piezas desde `oea_ship_parts_v1`.
+
+**Riesgo pendiente:** `getParts()` normaliza índices válidos y elimina duplicados, pero no reconcilia una lista válida aunque esté desactualizada con las lecciones realmente completadas. Por ello, una lista de piezas incompleta o inconsistente puede hacer que la vista de barco no refleje el estado de `oea_done` hasta que se ejecute una reconciliación mediante `awardParts()`. Además, el texto de siguiente pieza usa `parts.length` como índice, lo que presupone una secuencia sin huecos. Es un riesgo de representación ante datos inconsistentes, no una pérdida demostrada.
+
+No se modificó código en esta revisión. No se han ejecutado pruebas de manipulación de localStorage ni pruebas de interfaz. Punto 6 continúa abierto.
