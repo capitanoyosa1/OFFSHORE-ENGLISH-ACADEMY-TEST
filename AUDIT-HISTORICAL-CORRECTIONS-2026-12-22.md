@@ -546,3 +546,13 @@ En el manejador de `#done` se encontró una comprobación inconsistente: `if(!d[
 **Verificación posterior:** se recuperó de GitHub el `index.html` actualizado y se confirmó que contiene la condición estricta y que ya no contiene la condición anterior. No se ejecutó una prueba runtime con localStorage manipulado ni con fallo de escritura.
 
 Commit de código: `8a4236543359d78091b0e2ac53697437f74ae200`. Punto 6 permanece abierto.
+
+## Punto 6 — actualización cross-tab de puntos y rango (23-12-2026)
+
+Se había identificado que `oea-update.js` solo escuchaba cambios de `oea_done`; cuando otra pestaña modificaba `oea_stats`, el contador de puntos del encabezado y el panel de rango podían permanecer obsoletos hasta refrescar la página.
+
+**Corrección aplicada:** el listener de `storage` ahora trata también `oea_stats`: vuelve a leer los puntos mediante `stats()`, actualiza el nodo `#points` y llama a `updateRank()`. Se mantuvo intacto el tratamiento existente de `oea_done`. No se alteró la lógica ni la representación de piezas del barco.
+
+**Verificación posterior:** archivo recuperado de GitHub y presencia exacta del nuevo branch `else if(e.key==='oea_stats')` confirmada. No se ha ejecutado prueba runtime con dos pestañas reales; el evento `storage` y el refresco visual quedan pendientes de validación en navegador.
+
+Commit de código: `e98b1697af45a27179390ce6e4e01b3644125094`. Punto 6 permanece abierto.
