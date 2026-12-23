@@ -263,3 +263,17 @@ Verificación global repetida sobre los 16 archivos:
 - Static repository-tree verification: 76 unique precache resource paths checked; 0 missing paths. The source now calls `cache.addAll(requiredResources)` after deduplication.
 - Scope: service-worker source and this audit record only. No vocabulary-term image files, mappings, or assignments were modified.
 - Validation limitation: this is a source and repository-path check, not a live browser/PWA installation or offline reload test. Runtime offline behaviour remains unverified until tested in a browser after deployment.
+
+## 2026-12-23 — Spanish visibility and module glossary navigation
+
+- Found that the module glossary displayed Spanish meanings immediately and exposed all 15 terms at once, contrary to the agreed five-at-a-time learning pattern and optional Spanish support.
+- The module glossary now displays five terms per page with Previous/Next controls. Spanish meanings are hidden initially and can be revealed individually with a translation control.
+- Found the same default-visible Spanish meaning in each lesson's vocabulary cards and phrase list. These meanings are now hidden initially and revealed only when the learner taps the corresponding translation control.
+- Static source verification confirms the 5-term slice, page controls, hidden translation markup and delegated reveal handlers. The former always-visible Spanish spans in those views are absent.
+- No course-data content, vocabulary terms, vocabulary images, image assignments, or asset files were changed.
+
+## 2026-12-23 — Gamification implementation gap reconfirmed
+
+- A source scan of the current application confirms sequential lesson/module unlocking and point awards exist, but no rank progression implementation and no ship-piece/building reward state or interface were found in `index.html`.
+- This is an outstanding non-vocabulary-image finding, not a completed correction. The rank ladder and ship-piece reward should be integrated with the approved Saavedra Tide model rather than inventing a substitute vessel representation before the ship design is approved.
+- Runtime browser checks, including PWA install/offline reload, remain outstanding. The service-worker change above has only passed static path and source checks.
