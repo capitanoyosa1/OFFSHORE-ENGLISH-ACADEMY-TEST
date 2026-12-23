@@ -465,3 +465,14 @@ Se encontró un defecto en `exitComprehensiveExam()`: aunque el botón indicaba 
 **Verificación:** el archivo se volvió a leer desde GitHub y se confirmó que la función contiene la eliminación del borrador, el filtrado de campos y la protección ante fallo de almacenamiento. No se ha ejecutado todavía una prueba real de navegador que guarde, descarte y pulse CONTINUE; la corrección está confirmada en el source, no en runtime.
 
 Commit de código: `d617db327c3cb92987f65d92e2030d677f112389`.
+
+## Punto 6 — protección contra envíos concurrentes del examen (23-12-2026)
+
+Se corrigió el riesgo documentado en la tanda anterior. `submitComprehensiveExam()` ahora:
+- Comprueba una bandera global `oeaComprehensiveSubmitRunning` y rechaza un segundo envío mientras el primero está en curso.
+- Deshabilita el botón de envío antes de iniciar la revisión asíncrona.
+- Restablece la bandera y vuelve a habilitar el botón en un bloque `finally`, tanto en la ruta de éxito como en la de error o validación temprana.
+
+Se releyó el archivo desde GitHub y se verificó la presencia del guard, la desactivación del botón y el restablecimiento en `finally`. La comprobación de llaves de la función extraída quedó equilibrada. No equivale a ejecución de JavaScript en navegador ni a prueba de doble clic real.
+
+Commit final de código: `52c08364fb2cd01b5f1b8ebfd6abe9282812aa19`. El commit intermedio de edición fue seguido por una corrección inmediata de la secuencia de cierre; el contenido actual de la rama se verificó después de esa corrección.
