@@ -321,27 +321,41 @@ function sessionNotice(message){
 function restoreSessionField(item){
  let el=item.id?document.getElementById(item.id):null;
  if(!el&&item.name){const candidates=[...document.querySelectorAll('#lesson [name]')].filter(x=>x.name===item.name);el=candidates.find(x=>x.type==='radio'&&x.value===item.value)||candidates[item.index]||null;}
- if(!el)return;
+ if(!el)return false;
  if(el.type==='radio'||el.type==='checkbox')el.checked=!!item.checked;
  else if('value'in el)el.value=item.value??'';
+ else return false;
+ return true;
 }
 function restoreCurrentCheckpoint(){
  const key=currentSessionKey(),snap=readSessionStore()[key];if(!snap)return false;
  const examOpen=!!document.querySelector('#examContent')?.children.length;
- if(snap.examDraftActive&&!examOpen){snap.fields.filter(x=>x.container!=='exam').forEach(item=>restoreSessionField(item));sessionNotice('An unfinished exam is saved. Press CONTINUE to reopen it.');return true;}
+ if(snap.examDraftActive&&!examOpen){snap.fields.filter(x=>x.container!=='exam').forEach(item=>restoreSessionField(item));sessionNotice('An unfinished exam is saved. Press CONTINUE to reopen it.');return false;}
  if(snap.activeTab&&typeof window.switchTab==='function')window.switchTab(snap.activeTab);
  const fields=examOpen?[...snap.fields.filter(x=>x.container!=='exam'),...(snap.examDraft||snap.fields.filter(x=>x.container==='exam'))]:snap.fields.filter(x=>x.container!=='exam');
- fields.forEach(restoreSessionField);
+ const restored=fields.reduce((count,item)=>count+(restoreSessionField(item)?1:0),0);
  if(snap.activeTab){const tab=document.querySelector('[data-tab="'+CSS.escape(snap.activeTab)+'"]');tab?.click();}
- return true;
+ return fields.length===0||restored===fields.length;
 }
 function resumeSavedSession(){
  const key=currentSessionKey(),snap=readSessionStore()[key];if(!snap){sessionNotice('There is no saved activity for this lesson yet.');return;}
- if(snap.examDraftActive&&!document.querySelector('#examContent')?.children.length){
-  if(typeof startComprehensiveExam==='function')startComprehensiveExam();
-  setTimeout(()=>{restoreCurrentCheckpoint();sessionNotice('Saved exam restored. Continue where you stopped.');},120);
- }else{restoreCurrentCheckpoint();sessionNotice('Saved activity restored.');}
- $('#oeaSessionPanel')?.classList.add('hidden');
+ const reopenExam=!!snap.examDraftActive&&!document.querySelector('#examContent')?.children.length;
+ if(reopenExam){
+  if(typeof startComprehensiveExam!=='function'){sessionNotice('Could not reopen the saved exam. Your saved answers remain on this device.');return;}
+  startComprehensiveExam();
+  let attempts=0;
+  const retry=()=>{
+   attempts++;
+   const examOpen=!!document.querySelector('#examContent')?.children.length;
+   if(examOpen&&restoreCurrentCheckpoint()){sessionNotice('Saved exam restored. Continue where you stopped.');$('#oeaSessionPanel')?.classList.add('hidden');return;}
+   if(attempts<20){setTimeout(retry,100);return;}
+   sessionNotice('The saved exam could not be fully restored. Your saved answers remain on this device; try CONTINUE again.');
+  };
+  setTimeout(retry,100);
+  return;
+ }
+ if(restoreCurrentCheckpoint()){sessionNotice('Saved activity restored.');$('#oeaSessionPanel')?.classList.add('hidden');}
+ else sessionNotice('Some saved answers could not be restored. Your saved checkpoint remains on this device.');
 }
 function restartSessionScope(){
  const scope=$('#oeaRestartScope')?.value||'section',key=currentSessionKey(),all=readSessionStore();
