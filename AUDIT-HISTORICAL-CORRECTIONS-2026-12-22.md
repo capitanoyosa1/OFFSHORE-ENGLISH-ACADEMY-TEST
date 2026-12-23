@@ -329,3 +329,15 @@ No contradictory source condition was found in this cross-check. No browser test
 Source inspection confirms that `oea-update.js` registers a `storage` listener only for `oea_done`. It does not respond to `oea_stats` or `oea_ship_parts_v1` changes from another browser tab. Since rank rendering reads points from `stats()` and ship rendering reads the saved parts list, an already-open tab can display stale points/rank/ship-component information after another tab changes those keys, until another UI refresh occurs.
 
 Classification: confirmed cross-tab display synchronization gap; not evidence by itself of lost persisted data. No runtime multi-tab test was performed. No code change was made in this pass because a safe listener needs to coordinate refresh behavior and avoid conflicting writes when simultaneous tabs complete modules. Add this to point 6's remaining runtime/robustness work.
+
+## 2026-12-23 — Ship-component persistence and award logic (point 6)
+
+Inspected the exact `getParts`, `setParts`, `allLessonsDone`, `unlocked` and `awardParts` implementations in `oea-update.js`:
+- Stored component data is parsed defensively. Only unique integer indices from 0 through 15 are retained, then sorted.
+- The award scan checks all 16 modules against the actual completion map. A module's component is eligible only when all its lessons are complete and the module is unlocked; an already-present index is not appended again.
+- If the component write fails, the page displays a storage warning. The award scan runs again during page initialization/refresh, so a later successful refresh can retry based on the persisted completion map.
+- Malformed JSON is treated as an empty component list; a subsequent award scan can reconstruct components for modules whose completion data is still present.
+- Valid but stale component indices are not reconciled against the completion map. The code intentionally avoids deleting possibly legitimate historical progress, but this means component data alone is not proof that every corresponding completion record still exists.
+- The storage write is a single localStorage value, so a successful `setItem` replaces the full normalized list. No atomic cross-tab transaction or locking mechanism is implemented; concurrent multi-tab behavior remains untested.
+
+Classification: source-level award eligibility and duplicate filtering are present; stale-state reconciliation and real multi-tab behavior remain limitations. No source change or runtime test was performed in this pass.
