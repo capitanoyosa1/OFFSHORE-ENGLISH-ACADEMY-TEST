@@ -277,3 +277,25 @@ Verificación global repetida sobre los 16 archivos:
 - A source scan of the current application confirms sequential lesson/module unlocking and point awards exist, but no rank progression implementation and no ship-piece/building reward state or interface were found in `index.html`.
 - This is an outstanding non-vocabulary-image finding, not a completed correction. The rank ladder and ship-piece reward should be integrated with the approved Saavedra Tide model rather than inventing a substitute vessel representation before the ship design is approved.
 - Runtime browser checks, including PWA install/offline reload, remain outstanding. The service-worker change above has only passed static path and source checks.
+
+## 2026-12-23 — Correction to the gamification audit record
+
+The preceding section titled “Gamification implementation gap reconfirmed” is stale and incorrect for the current branch. It must not be treated as the current implementation state.
+
+A direct source inspection of `oea-update.js` on `non-image-corrections-2026-12-23` confirms:
+- Ship-piece persistence uses `oea_ship_parts_v1`.
+- The piece list is normalized to unique integer indices from 0 through 15.
+- There are 16 piece labels and the award routine checks that every lesson in a module is completed before awarding that module's piece.
+- Rank progression contains 21 named levels and uses a 200-point threshold per level.
+- The rank panel and ship-piece progress are rendered and refreshed by the add-on.
+
+This confirms source-level implementation, not successful browser runtime behaviour. It does not validate the final vessel artwork or its correspondence to the approved Saavedra Tide model. No vessel artwork was changed in this check.
+
+Additional source-level observations:
+- Quiz rewards are guarded by both `oea_stats.quizAwards` and `oea_quiz_awarded_v1`; the primary stats write is checked before the secondary marker is attempted.
+- Lesson completion writes the 20-point award before writing `oea_done`. If the completion write fails, the UI warns the learner and the award key prevents a duplicate award on retry. This can leave points recorded before completion state is persisted, but the retry path is designed not to award the points twice.
+- `refreshOverall()` calls `saveStats(stats())` even when only refreshing the display. This rewrites the existing stats value; no separate defect was established from source inspection alone.
+
+Validation boundary: no browser runtime test was performed. GitHub Actions push-run lookup for commits `315f9149df5f2b5f3c49200a132cd012fdcc232e` and `96e6a4d9acbaf4a55976f29e2f0bb3cdeba42b08` returned no workflow runs. Do not report these changes as CI-tested.
+
+Status: gamification source implementation confirmed; runtime reward/rank behaviour and Saavedra Tide visual integration remain pending.
