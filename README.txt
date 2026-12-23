@@ -8,7 +8,7 @@ COURSE CONTENTS
 
 - 16 progressive training modules.
 - 128 practical maritime and offshore lessons.
-- 315 distinct lesson vocabulary terms.
+- 640 distinct lesson vocabulary terms (five unique terms in each of 128 lessons).
 - Five new vocabulary terms per lesson.
 - 128 different practical grammar focuses.
 - Six-turn operational dialogues.
@@ -70,6 +70,8 @@ Each lesson includes an integrated assessment covering:
 
 The final lesson includes a cumulative Master interview assessment.
 
+Each lesson also includes five-question section tests for vocabulary, listening, dialogue, reading and grammar. The section tests require at least 80% and review of missed items. The comprehensive exam requires at least 85%, plus completed online writing and speaking reviews.
+
 PROGRESS AND COMPLETION
 
 Opening a lesson does not automatically mark it complete.
@@ -86,7 +88,7 @@ Existing local progress and points are preserved.
 TECHNICAL FILES
 
 - "index.html": Main application and learning interface.
-- "assessment-engine.js": Additional assessment helper file; not currently confirmed as integrated into the active lesson assessment workflow.
+- "assessment-engine.js": Integrated assessment helper used to render the five section tests (vocabulary, listening, dialogue, reading and grammar).
 - "sw.js": Service worker and offline application cache.
 - "manifest.webmanifest": Installable PWA configuration.
 - "course-data1.js" through "course-data16.js": Training content.
