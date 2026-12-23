@@ -522,3 +522,17 @@ Se inspeccionaron `rankLevels`, `rankState()`, `updateRank()`, `getParts()`, `se
 **Riesgo pendiente:** `getParts()` normaliza índices válidos y elimina duplicados, pero no reconcilia una lista válida aunque esté desactualizada con las lecciones realmente completadas. Por ello, una lista de piezas incompleta o inconsistente puede hacer que la vista de barco no refleje el estado de `oea_done` hasta que se ejecute una reconciliación mediante `awardParts()`. Además, el texto de siguiente pieza usa `parts.length` como índice, lo que presupone una secuencia sin huecos. Es un riesgo de representación ante datos inconsistentes, no una pérdida demostrada.
 
 No se modificó código en esta revisión. No se han ejecutado pruebas de manipulación de localStorage ni pruebas de interfaz. Punto 6 continúa abierto.
+
+## Punto 6 — coherencia entre navegación, desbloqueos y recompensas (23-12-2026)
+
+Se contrastaron las reglas del archivo principal `index.html` con los wrappers de `oea-update.js` y el flujo delegado de navegación:
+
+- `moduleUnlocked()` valida el índice y abre el primer módulo; los módulos posteriores requieren que todas las lecciones de los módulos anteriores estén completadas con valor booleano `true` en `oea_done`.
+- `lessonUnlocked()` valida módulo y lección, exige que el módulo esté abierto y, salvo la primera lección, exige la finalización de la lección inmediatamente anterior.
+- El manejador principal de clics vuelve a comprobar `moduleUnlocked()` y `lessonUnlocked()` antes de cambiar de módulo o renderizar una lección; por tanto, el bloqueo no se limita al atributo visual `disabled`.
+- Los wrappers de `oea-update.js` reconstruyen la lista de módulos y vuelven a aplicar el bloqueo de lecciones. Sus reglas de prerequisitos observadas coinciden con las del archivo principal.
+- `awardParts()` concede una pieza únicamente cuando el módulo está desbloqueado y todas sus lecciones constan completadas. No se encontró una ruta de concesión que contradiga la secuencia de desbloqueo.
+
+**Resultado:** no se identificó una contradicción nueva entre navegación, desbloqueos y recompensas en la fuente inspeccionada. Los índices inválidos son rechazados por las funciones principales y el manejador de navegación. Los wrappers auxiliares se invocan con índices internos procedentes de la navegación validada; no se encontró una ruta de usuario ordinaria que les entregue un índice inválido.
+
+**Límites pendientes:** no se ejecutaron pruebas de navegador, manipulación manual de `oea_done`, DOM alterado, clics programáticos, concurrencia entre pestañas ni escenarios de almacenamiento inconsistente. Se mantienen los riesgos previamente registrados sobre piezas válidas pero desactualizadas y la actualización cross-tab incompleta. No se modificó código funcional. Punto 6 permanece abierto.
