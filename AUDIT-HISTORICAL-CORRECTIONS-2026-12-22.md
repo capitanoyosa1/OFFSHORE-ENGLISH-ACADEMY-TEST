@@ -253,3 +253,13 @@ Verificación global repetida sobre los 16 archivos:
 - 640 preguntas de quiz; cinco por lección.
 - 0 quizzes con estructura inválida en los controles ejecutados.
 - 0 lecciones con cantidad de vocabulario distinta de cinco.
+
+## 2026-12-23 — Offline precache deduplication (non-vocabulary-image correction)
+
+- Reviewed the service-worker precache manifest in `sw.js` against the complete repository tree on branch `non-image-corrections-2026-12-23`.
+- Found that `CORE` and `OPTIONAL_SCENES` repeated scene-image URLs. Passing the concatenated arrays directly to `cache.addAll()` can reject the install batch when duplicate request URLs are present.
+- Changed the cache version to `oea-course-v6-offline-cache-deduplicated-20261223` so clients can install the corrected worker as a new cache generation.
+- Changed installation to build `requiredResources = [...new Set([...CORE, ...OPTIONAL_SCENES])]` and pass that deduplicated list to `cache.addAll()`.
+- Static repository-tree verification: 76 unique precache resource paths checked; 0 missing paths. The source now calls `cache.addAll(requiredResources)` after deduplication.
+- Scope: service-worker source and this audit record only. No vocabulary-term image files, mappings, or assignments were modified.
+- Validation limitation: this is a source and repository-path check, not a live browser/PWA installation or offline reload test. Runtime offline behaviour remains unverified until tested in a browser after deployment.
