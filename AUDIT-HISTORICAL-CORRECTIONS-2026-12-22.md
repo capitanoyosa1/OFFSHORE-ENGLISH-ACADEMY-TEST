@@ -299,3 +299,16 @@ Additional source-level observations:
 Validation boundary: no browser runtime test was performed. GitHub Actions push-run lookup for commits `315f9149df5f2b5f3c49200a132cd012fdcc232e` and `96e6a4d9acbaf4a55976f29e2f0bb3cdeba42b08` returned no workflow runs. Do not report these changes as CI-tested.
 
 Status: gamification source implementation confirmed; runtime reward/rank behaviour and Saavedra Tide visual integration remain pending.
+
+## 2026-12-23 — Further source audit: reward rendering and persistence boundaries
+
+A further direct inspection of `oea-update.js` confirms:
+- The ship progress panel is created on the home screen and the “MY SHIP” quick-access dialog derives its lesson, module, point and piece totals from stored course state.
+- The 16 reward shapes are currently a generic inline SVG silhouette assembled from 16 path fragments. It is not the approved Saavedra Tide exterior model and must not be represented as the finished official vessel.
+- The module-piece award routine is called during add-on initialization and after the lesson-completion click handler. It checks the completion map and awards a module piece only when all lessons in that module are marked complete and preceding modules are complete.
+- The piece store normalizes duplicate and invalid indices, but the current storage format does not itself reconcile a pre-existing piece record against the completion map. A stale or manually altered local storage value could therefore display a piece without independently proving its completion history. No automatic destructive repair was made because this could erase legitimate learner progress.
+- The rank display is calculated from the persisted point total. The point thresholds and 21-level ladder are internally consistent at 200 points per level; this is source-level arithmetic validation, not an assessment of whether the rank ladder is pedagogically calibrated.
+
+No reproducible runtime defect was established from source inspection alone. No browser execution, localStorage fault injection, multi-tab test, or offline runtime test was performed. No code or visual asset was changed in this pass.
+
+Status: reward and rank source paths reviewed; generic ship reward silhouette explicitly marked as a placeholder pending the user's approved Saavedra Tide model. Runtime validation remains outstanding.
