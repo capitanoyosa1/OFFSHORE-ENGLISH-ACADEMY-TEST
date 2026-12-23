@@ -390,3 +390,11 @@ Se releyó en la rama `non-image-corrections-2026-12-23` el flujo completo de co
 **Resultado de esta tanda:** no se ha demostrado un defecto adicional que justifique modificar el código. Persisten límites ya registrados: `beforeunload` es best-effort; la restauración depende de que los identificadores/nombres de campos sigan siendo compatibles; y no se han ejecutado pruebas reales de navegador, almacenamiento lleno, recarga durante examen, ni múltiples pestañas. Por tanto, esta revisión es de código estático, no certifica el comportamiento runtime.
 
 **Estado:** punto 6 continúa abierto. No se inicia el punto 7 ni la auditoría visual de vocabulario. No se modificó código funcional en esta tanda.
+
+## Punto 6 — defecto de renderizado de la primera lección (23-12-2026)
+
+Se contrastó el código de renderizado de lecciones contra los 16 archivos `course-data1.js` a `course-data16.js` de la rama `non-image-corrections-2026-12-23`. El análisis estructural confirmó 16 módulos y 128 lecciones; los 16 glosarios de módulo contienen 15 términos y no se detectaron campos obligatorios ausentes en los demás arreglos revisados. Se encontró una excepción concreta: **Módulo 1, Lección 1** no define `content.grammar.cumulative`, pero el renderizador leía `.length` directamente al construir el encabezado de gramática. Aunque el listado inferior ya usaba un fallback `|| []`, el acceso previo podía lanzar un error y detener la construcción del contenido de la lección.
+
+**Corrección aplicada:** `index.html` ahora calcula el contador con `(c.grammar.cumulative || []).length`, manteniendo el arreglo vacío como comportamiento válido para la primera lección. Commit de código: `e93f0e5ccabb34ae53642ca2979942650a5d556b`.
+
+**Verificación posterior:** el archivo fue recuperado de GitHub y se confirmó la presencia de la expresión corregida y la ausencia de la expresión insegura anterior. No se ejecutó todavía la lección en un navegador; la corrección queda verificada a nivel de fuente, no de runtime.
