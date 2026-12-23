@@ -312,3 +312,14 @@ A further direct inspection of `oea-update.js` confirms:
 No reproducible runtime defect was established from source inspection alone. No browser execution, localStorage fault injection, multi-tab test, or offline runtime test was performed. No code or visual asset was changed in this pass.
 
 Status: reward and rank source paths reviewed; generic ship reward silhouette explicitly marked as a placeholder pending the user's approved Saavedra Tide model. Runtime validation remains outstanding.
+
+## 2026-12-23 — Point and completion gate cross-check
+
+Cross-checked the current `index.html`, `assessment-engine.js` and the V29 gate in `oea-update.js`:
+- Quiz rewards are one-time per lesson and based on the number of correct answers multiplied by six; zero-score and incomplete attempts do not receive points.
+- Lesson completion awards 20 points once per lesson, guarded by `completionAwards`. If the `oea_done` write fails after the points write, the UI warns the learner and a retry is designed not to award the same 20 points twice.
+- The section-test engine accepts five or more questions and retains the best percentage score while separately updating the latest mastery history. The page gate requires at least five questions and a score ratio of at least 80%.
+- The comprehensive-exam V29 gate validates a 15-question result and requires an exact ratio of at least 85% (13/15 is the first passing whole-question score). It intercepts the lesson-completion click before the original handler if a current passed result is not present.
+- Rank thresholds are arithmetically reachable from the implemented award scheme: up to 30 quiz points per five-question lesson plus 20 completion points gives a theoretical 50 points per lesson, 6,400 across 128 lessons; 21 ranks at 200 points each require 4,200 points. This is a theoretical ceiling, not a prediction of learner performance.
+
+No contradictory source condition was found in this cross-check. No browser test, storage-failure injection, multi-tab test or learner usability test was performed. No code or course data was changed in this pass.
