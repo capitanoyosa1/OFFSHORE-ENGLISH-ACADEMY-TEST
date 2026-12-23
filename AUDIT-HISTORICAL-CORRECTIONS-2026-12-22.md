@@ -352,3 +352,14 @@ Compared the primary navigation functions in `index.html` with the wrappers in `
 - Completion state is read from the local `done()` map; truthy non-boolean values do not unlock content.
 
 No conflicting unlock rule was identified in the inspected source. This remains a source-level review only: no browser interaction, altered localStorage state, malformed completion map, or direct function invocation was executed. The review does not prove resistance to manual localStorage editing or script-console manipulation. No code changes were made.
+
+## 2026-12-23 — Points, rank and progress-display consistency (point 6)
+
+Further source cross-check:
+- The main `stats()` reader normalizes stored points to a finite, non-negative integer, so rank calculations do not directly consume a string, negative value, NaN or infinity from the saved points field.
+- Rank count is `floor(points / 200)`, capped at 21; the current rank, next rank and progress percentage derive from that same count. At 4,200 points all 21 ranks are unlocked and progress is 100%.
+- Rank display is refreshed when the points node changes through the installed MutationObserver. The quick-access vessel view recalculates points, rank, lesson and module counts when opened.
+- Main vessel progress uses the stored unique component count out of 16. Quick view independently calculates completed lessons and modules from `oea_done`, and displays stored components separately. These indicators can therefore visibly disagree if stale component data exists; this is consistent with the stale-state limitation recorded above, not evidence of a calculation error in either counter.
+- From the award rules, a learner can earn at most 30 quiz points per lesson (five correct answers × six) plus 20 completion points, for a theoretical maximum of 6,400 points across 128 lessons. This exceeds the 4,200 required to unlock all 21 ranks. It is a theoretical ceiling only.
+
+No arithmetic inconsistency was found in rank thresholds or progress calculations. No runtime UI test was performed. No code changes were made.
