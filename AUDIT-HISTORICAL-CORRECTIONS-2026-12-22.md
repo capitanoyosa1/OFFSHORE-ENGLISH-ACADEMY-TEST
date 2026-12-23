@@ -398,3 +398,20 @@ Se contrastó el código de renderizado de lecciones contra los 16 archivos `cou
 **Corrección aplicada:** `index.html` ahora calcula el contador con `(c.grammar.cumulative || []).length`, manteniendo el arreglo vacío como comportamiento válido para la primera lección. Commit de código: `e93f0e5ccabb34ae53642ca2979942650a5d556b`.
 
 **Verificación posterior:** el archivo fue recuperado de GitHub y se confirmó la presencia de la expresión corregida y la ausencia de la expresión insegura anterior. No se ejecutó todavía la lección en un navegador; la corrección queda verificada a nivel de fuente, no de runtime.
+
+## Punto 6 — integridad de pruebas por sección y examen integral (23-12-2026)
+
+Se revisó la generación de los cinco tests en `assessment-engine.js` y se contrastó con los 128 registros de lección de los 16 archivos de datos.
+
+- Vocabulary: 5 preguntas por lección en las 128.
+- Listening: 5 preguntas por lección en las 128.
+- Dialogue: 5 preguntas en 125 lecciones y 6 preguntas en Módulo 1, lecciones 4–6.
+- Reading: 5 preguntas en las 128.
+- Grammar: 5 preguntas en las 128.
+- No se detectaron generadores con menos de cinco preguntas en el barrido estático.
+- El examen integral genera 5 preguntas de vocabulario desde `content.vocabulary`, 5 de gramática y 5 de lectura; total objetivo: 15. Incluye además seis turnos de diálogo, un informe oral final y cinco respuestas escritas, según los datos de cada lección.
+- El guardado de la puntuación integral valida un total de 15 y la puerta de finalización exige al menos 85%; las pruebas de sección exigen al menos 80% y que no queden puntos débiles pendientes de mastery.
+
+**Resultado:** no se encontró otro defecto estructural en los conteos revisados. Se confirmó que las tres lecciones con seis preguntas de diálogo están contempladas por el motor y por el umbral flexible de cinco o más preguntas. No se modificó código en esta tanda.
+
+**Límite:** la comprobación fue estática sobre archivos recuperados de la rama; no ejecuta los cuestionarios, no comprueba la calidad pedagógica de cada distractor y no sustituye pruebas de navegador ni de persistencia real. El punto 6 sigue abierto.
