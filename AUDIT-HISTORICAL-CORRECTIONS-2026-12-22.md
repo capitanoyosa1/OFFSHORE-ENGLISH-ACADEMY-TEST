@@ -415,3 +415,22 @@ Se revisó la generación de los cinco tests en `assessment-engine.js` y se cont
 **Resultado:** no se encontró otro defecto estructural en los conteos revisados. Se confirmó que las tres lecciones con seis preguntas de diálogo están contempladas por el motor y por el umbral flexible de cinco o más preguntas. No se modificó código en esta tanda.
 
 **Límite:** la comprobación fue estática sobre archivos recuperados de la rama; no ejecuta los cuestionarios, no comprueba la calidad pedagógica de cada distractor y no sustituye pruebas de navegador ni de persistencia real. El punto 6 sigue abierto.
+
+## Punto 6 — validación ampliada de estructura didáctica y campos de evaluación (23-12-2026)
+
+Se ejecutó un segundo barrido de los 16 archivos de datos con los nombres de campo reales del esquema (el primer chequeo exploratorio usó supuestos incorrectos sobre la forma de `reading` y `grammar`; esos falsos positivos se descartaron tras inspeccionar el esquema real).
+
+**Resultado del barrido corregido:**
+- 16 módulos y 128 lecciones.
+- Cada lección contiene 5 términos de vocabulario con campos inglés/español no vacíos.
+- Cada lección contiene pasaje de lectura en texto no vacío.
+- Cada lección contiene gramática con título, explicación y ejemplos.
+- Cada lección contiene 5 preguntas de comprensión y 5 preguntas de gramática del examen integral.
+- Cada lección contiene 5 preguntas de lectura del examen integral.
+- Cada lección contiene 6 turnos de diálogo para la parte oral del examen y 5 consignas escritas.
+- Los índices de respuesta correcta de las preguntas revisadas son enteros y están dentro de los límites de las opciones; las preguntas tienen enunciado y al menos dos opciones.
+- No se detectaron campos ausentes, preguntas con estructura inválida ni consignas vacías en los conjuntos examinados.
+
+**Nota de esquema:** el diálogo didáctico tiene 6 o 7 líneas; el generador crea 5 o 6 preguntas de continuación tomando pares de líneas consecutivas. Esto es distinto de los seis turnos de respuesta del examen integral.
+
+**Resultado:** no se justifica otra corrección de datos en esta tanda. Verificación estática únicamente; no certifica calidad pedagógica, pertinencia de distractores, accesibilidad ni ejecución en navegador. Punto 6 permanece abierto.
