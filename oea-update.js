@@ -368,7 +368,7 @@ function restartSessionScope(){
  }else if(scope==='lesson'){
   delete all[key];
  }else if(scope==='exam'){
-  if(all[key]){delete all[key].examDraft;all[key].examDraftActive=false;all[key].examActive=false;}
+  if(all[key]){delete all[key].examDraft;all[key].examDraftActive=false;all[key].examActive=false;if(Array.isArray(all[key].fields))all[key].fields=all[key].fields.filter(item=>item.container!=='exam');}
  }else{
   const snap=all[key]||captureSession();
   const activeNames=[...document.querySelectorAll('#lesson .content.active [name],#lesson .content.active [id]')].map(el=>el.name||el.id);
