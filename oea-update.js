@@ -427,7 +427,7 @@ document.addEventListener('click',e=>{
 const observer=new MutationObserver(()=>{installExamExit();});
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>{checkAndRefresh();observer.observe(document.body,{childList:true,subtree:true});},{once:true});
 else {checkAndRefresh();observer.observe(document.body,{childList:true,subtree:true});}
-window.addEventListener('storage',e=>{if(e.key==='oea_done'){awardParts();modules();}});
+window.addEventListener('storage',e=>{if(e.key==='oea_done'){awardParts();modules();}else if(e.key==='oea_stats'){const pointsNode=$('#points');if(pointsNode){const value=stats();pointsNode.textContent=value.points+' PTS';}updateRank();}});
 window.addEventListener('online',()=>updateAssistant('Connection restored. Ready to continue studying.'));
 
 // OEA V4 — single image bubble and context-aware word translation.
