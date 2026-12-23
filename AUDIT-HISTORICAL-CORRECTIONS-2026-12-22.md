@@ -375,3 +375,18 @@ Inspected `captureSession`, `saveCurrentCheckpoint`, `restoreCurrentCheckpoint`,
 - The `beforeunload` save is best-effort; browser shutdown does not provide an absolute persistence guarantee.
 
 Classification: no confirmed data-loss defect found in the inspected control flow; potential field-identity/schema compatibility limitations remain. No browser runtime, reload, offline, quota-failure or interrupted-exam test was performed. No code changes were made.
+
+## Punto 6 — continuación: controles de sesión y recuperación (23-12-2026)
+
+Se releyó en la rama `non-image-corrections-2026-12-23` el flujo completo de controles de sesión en `oea-update.js` (bloque aproximado de líneas 301–430 del archivo recuperado):
+
+- **SAVE PROGRESS:** captura campos de entrada, selección/checkbox, pestaña activa y estado del examen; persiste el snapshot bajo la clave módulo-lección en `oea_session_checkpoint_v1`. Los fallos de escritura devuelven `false` y muestran aviso.
+- **PAUSE:** solo presenta la pantalla de pausa después de confirmar que el checkpoint se guardó. Al continuar, intenta reanudar el checkpoint.
+- **CONTINUE:** reabre un examen pendiente y reintenta la restauración hasta 20 veces con intervalo de 100 ms; si no logra restaurarlo, conserva el checkpoint y muestra aviso.
+- **RESTART:** separa alcance sección/examen/lección/módulo; persiste la eliminación del checkpoint antes de limpiar los campos visibles. No elimina deliberadamente puntos, piezas ni lecciones completadas.
+- **Guardado automático:** escucha eventos `input` y `change` dentro de `#lesson`, además de `beforeunload` como respaldo no garantizado. El checkpoint se guarda durante navegación de lecciones.
+- **Salida de examen:** el control adicional guarda antes de pedir confirmación; la salida conserva el borrador para CONTINUE. La salida destructiva del examen integral, en cambio, confirma que la tentativa se descarta.
+
+**Resultado de esta tanda:** no se ha demostrado un defecto adicional que justifique modificar el código. Persisten límites ya registrados: `beforeunload` es best-effort; la restauración depende de que los identificadores/nombres de campos sigan siendo compatibles; y no se han ejecutado pruebas reales de navegador, almacenamiento lleno, recarga durante examen, ni múltiples pestañas. Por tanto, esta revisión es de código estático, no certifica el comportamiento runtime.
+
+**Estado:** punto 6 continúa abierto. No se inicia el punto 7 ni la auditoría visual de vocabulario. No se modificó código funcional en esta tanda.
