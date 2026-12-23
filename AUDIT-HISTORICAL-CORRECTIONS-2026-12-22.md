@@ -452,3 +452,16 @@ Se inspeccionaron los flujos de `startComprehensiveExam()`, `submitComprehensive
 El manejador `submitComprehensiveExam()` no establece un bloqueo de envío en curso ni deshabilita el botón antes de sus operaciones asíncronas. Dos clics rápidos pueden iniciar revisiones paralelas, generar identificadores de intento diferentes y competir al guardar resultados y revisiones de escritura/speaking. No se ha demostrado pérdida de datos ni se ha reproducido en navegador; se clasifica como riesgo de concurrencia confirmado por inspección estática, pendiente de corrección y prueba runtime.
 
 **No se modificó código fuente.** La inspección no ejecutó el examen en navegador ni simuló doble clic, desconexión durante la petición o fallos de cuota de almacenamiento. Punto 6 permanece abierto.
+
+## Punto 6 — corrección del borrado de examen descartado (23-12-2026)
+
+Se encontró un defecto en `exitComprehensiveExam()`: aunque el botón indicaba que descartaría el intento, el guardado automático de sesión podía dejar `examDraft` y sus campos en `oea_session_checkpoint_v1`. Al volver a la lección, CONTINUE podía reabrir un examen que el alumno había descartado.
+
+**Corrección aplicada en `index.html`:**
+- Antes de cerrar el examen, elimina `examDraft`, `examDraftActive` y `examActive` del checkpoint de la lección.
+- Retira del checkpoint los campos cuyo contenedor sea el examen, conservando los campos no relacionados.
+- Si no puede persistir la eliminación, mantiene el examen abierto y avisa al usuario; no afirma que se haya descartado.
+
+**Verificación:** el archivo se volvió a leer desde GitHub y se confirmó que la función contiene la eliminación del borrador, el filtrado de campos y la protección ante fallo de almacenamiento. No se ha ejecutado todavía una prueba real de navegador que guarde, descarte y pulse CONTINUE; la corrección está confirmada en el source, no en runtime.
+
+Commit de código: `d617db327c3cb92987f65d92e2030d677f112389`.
