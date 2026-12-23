@@ -341,3 +341,14 @@ Inspected the exact `getParts`, `setParts`, `allLessonsDone`, `unlocked` and `aw
 - The storage write is a single localStorage value, so a successful `setItem` replaces the full normalized list. No atomic cross-tab transaction or locking mechanism is implemented; concurrent multi-tab behavior remains untested.
 
 Classification: source-level award eligibility and duplicate filtering are present; stale-state reconciliation and real multi-tab behavior remain limitations. No source change or runtime test was performed in this pass.
+
+## 2026-12-23 — Module and lesson unlock source review (point 6)
+
+Compared the primary navigation functions in `index.html` with the wrappers in `oea-update.js`:
+- Primary `moduleUnlocked` rejects invalid indices, allows module 0, and requires every lesson in every preceding module to have a strict boolean completion value `true`.
+- Primary `lessonUnlocked` rejects invalid module/lesson indices, requires the containing module to be unlocked, allows lesson index 0, and otherwise requires the immediately preceding lesson's completion value to be strict boolean `true`.
+- The primary `modules()` and `lessons()` renderers use those predicates to disable unavailable buttons and display progress.
+- The add-on wrappers apply the same sequential prerequisites when module and lesson lists are rendered. The lesson wrapper also blocks entry into a locked module before calling the original renderer.
+- Completion state is read from the local `done()` map; truthy non-boolean values do not unlock content.
+
+No conflicting unlock rule was identified in the inspected source. This remains a source-level review only: no browser interaction, altered localStorage state, malformed completion map, or direct function invocation was executed. The review does not prove resistance to manual localStorage editing or script-console manipulation. No code changes were made.
