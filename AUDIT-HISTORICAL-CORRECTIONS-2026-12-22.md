@@ -434,3 +434,21 @@ Se ejecutó un segundo barrido de los 16 archivos de datos con los nombres de ca
 **Nota de esquema:** el diálogo didáctico tiene 6 o 7 líneas; el generador crea 5 o 6 preguntas de continuación tomando pares de líneas consecutivas. Esto es distinto de los seis turnos de respuesta del examen integral.
 
 **Resultado:** no se justifica otra corrección de datos en esta tanda. Verificación estática únicamente; no certifica calidad pedagógica, pertinencia de distractores, accesibilidad ni ejecución en navegador. Punto 6 permanece abierto.
+
+## Punto 6 — revisión del envío del examen integral y pruebas de sección (23-12-2026)
+
+Se inspeccionaron los flujos de `startComprehensiveExam()`, `submitComprehensiveExam()`, `saveBestComprehensiveExam()`, `refreshReviewGate()` y el manejador de `CHECK SECTION TEST`.
+
+**Controles confirmados por lectura de código:**
+- El examen integral crea preguntas objetivas de vocabulario, gramática y lectura; comprueba que todas estén respondidas.
+- Exige texto en los seis turnos de diálogo, el informe oral final y las cinco respuestas escritas.
+- Offline: intenta guardar la puntuación objetiva como pendiente y encola por separado escritura y transcripción oral; si falla alguna persistencia, informa que la lección sigue bloqueada.
+- Online: revisa escritura y transcripción oral mediante LanguageTool, registra los resultados y aclara que la revisión oral es de transcripción lingüística, no de pronunciación fonética.
+- Si el servicio online falla, intenta encolar ambos textos para revisión posterior.
+- El gate final comprueba 15 preguntas objetivas y mínimo 85%, además de los requisitos de sección y revisión de writing/speaking.
+- Los tests de sección vuelven a calcular mastery y guardan puntuación; si el guardado falla, informan al alumno y no actualizan el gate.
+
+**Hallazgo pendiente — concurrencia del envío del examen:**
+El manejador `submitComprehensiveExam()` no establece un bloqueo de envío en curso ni deshabilita el botón antes de sus operaciones asíncronas. Dos clics rápidos pueden iniciar revisiones paralelas, generar identificadores de intento diferentes y competir al guardar resultados y revisiones de escritura/speaking. No se ha demostrado pérdida de datos ni se ha reproducido en navegador; se clasifica como riesgo de concurrencia confirmado por inspección estática, pendiente de corrección y prueba runtime.
+
+**No se modificó código fuente.** La inspección no ejecutó el examen en navegador ni simuló doble clic, desconexión durante la petición o fallos de cuota de almacenamiento. Punto 6 permanece abierto.
