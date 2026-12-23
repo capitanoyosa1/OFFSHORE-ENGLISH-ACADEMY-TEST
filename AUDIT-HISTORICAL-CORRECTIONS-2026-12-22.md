@@ -536,3 +536,13 @@ Se contrastaron las reglas del archivo principal `index.html` con los wrappers d
 **Resultado:** no se identificó una contradicción nueva entre navegación, desbloqueos y recompensas en la fuente inspeccionada. Los índices inválidos son rechazados por las funciones principales y el manejador de navegación. Los wrappers auxiliares se invocan con índices internos procedentes de la navegación validada; no se encontró una ruta de usuario ordinaria que les entregue un índice inválido.
 
 **Límites pendientes:** no se ejecutaron pruebas de navegador, manipulación manual de `oea_done`, DOM alterado, clics programáticos, concurrencia entre pestañas ni escenarios de almacenamiento inconsistente. Se mantienen los riesgos previamente registrados sobre piezas válidas pero desactualizadas y la actualización cross-tab incompleta. No se modificó código funcional. Punto 6 permanece abierto.
+
+## Punto 6 — normalización de estado de finalización de lección (23-12-2026)
+
+En el manejador de `#done` se encontró una comprobación inconsistente: `if(!d[k])` trataba cualquier valor truthy como completado, mientras que `completedLessonCount()`, `moduleUnlocked()` y `lessonUnlocked()` exigen `d[k] === true`. Un valor persistido como la cadena `"true"` podía evitar la escritura del booleano y dejar la interfaz en un estado que no contase para el progreso ni para los desbloqueos.
+
+**Corrección aplicada:** se cambió la condición a `if(d[k]!==true)`. El flujo existente de `completionAwards` sigue evitando volver a conceder los 20 puntos si el premio ya quedó registrado; después, el estado de la lección se normaliza a booleano `true` y se intenta guardar.
+
+**Verificación posterior:** se recuperó de GitHub el `index.html` actualizado y se confirmó que contiene la condición estricta y que ya no contiene la condición anterior. No se ejecutó una prueba runtime con localStorage manipulado ni con fallo de escritura.
+
+Commit de código: `8a4236543359d78091b0e2ac53697437f74ae200`. Punto 6 permanece abierto.
