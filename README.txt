@@ -10,6 +10,7 @@ COURSE CONTENTS
 - 128 practical maritime and offshore lessons.
 - 640 distinct lesson vocabulary terms (five unique terms in each of 128 lessons).
 - Five new vocabulary terms per lesson.
+- Module vocabulary is presented in five-term batches; Spanish meanings are revealed on request, not shown by default.
 - 128 different practical grammar focuses.
 - Six-turn operational dialogues.
 - Vocabulary, grammar, reading, speaking and writing practice.
@@ -110,3 +111,6 @@ This is an English-language training application.
 SMCP phrases do not replace the vessel Safety Management System (SMS), Master's orders, company procedures, equipment manuals, emergency plans, COLREGs, ITU radio procedures or applicable regulations.
 
 Never use a language exercise as an operational instruction.
+OFFLINE VALIDATION STATUS
+
+The application includes a service worker and a deduplicated precache list. Source paths have been checked against the repository, but a live browser installation and offline reload test has not yet been completed. Do not treat offline operation as runtime-certified until that test is performed.
